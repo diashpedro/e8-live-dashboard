@@ -1,13 +1,13 @@
 {
- "gerado": "2026-11-30T13:18:05Z",
+ "gerado": "2026-11-30T13:21:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 29,
-   "gaplim": 73
+   "orb5": 27,
+   "gaplim": 11
   },
   "memoria_mib": {
-   "fixa": 1124,
+   "fixa": 1125,
    "total": 3056,
    "teto": 3072
   }
@@ -19,17 +19,17 @@
    "travas": "zera a −R$ 3.000 no dia; para com queda de R$ 10 mil ou 10 dias negativos (e, na conta real, escorregamento acima de 0,5 tick)",
    "medida": "demo",
    "status": {
-    "atualizado": "2026.11.30 10:17:38",
+    "atualizado": "2026.11.30 10:20:38",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 2,
+    "armadas": 1,
     "abertas": 1,
     "encerradas": 0,
-    "resultado_sombra": -18.94,
+    "resultado_sombra": -33.94,
     "resultado_real": 0.0,
     "operacoes": [
      {
@@ -70,7 +70,7 @@
       "gap": 0.02002,
       "vrel": 4.86,
       "rank": 0.724,
-      "estado": "aguardando rompimento",
+      "estado": "cancelada (rompeu o outro lado)",
       "lote": 500,
       "ent": 0.0,
       "stop": 0.0,
@@ -1200,6 +1200,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.11.30 10:19:06",
+     "tipo": "CANCELADA",
+     "msg": "RADL3 -- rompeu o outro lado antes",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.11.30 10:10:04",
      "tipo": "DECISOES",
      "msg": "24 ações avaliadas em 4175 ms, 2 com sinal (ordens enviadas na mesma passada)",
@@ -1672,12 +1678,6 @@
      "tipo": "ARMADA",
      "msg": "AZZA3 venda 500 ações, gatilho 17.99, limite 17.97, stop 18.89 em ordem separada depois da execução (envio 1642 ms)",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:00",
-     "tipo": "GAP",
-     "msg": "ASAI3: gap de +10.5% acima da trava de 10% (abertura 11.86, fechamento de ontem 10.73) -- conferir os dados",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -1693,7 +1693,7 @@
    "travas": "zera a −R$ 5.000 no dia (conta demo); para com queda de R$ 15 mil ou 10 dias negativos (simulação)",
    "medida": "simulacao",
    "status": {
-    "atualizado": "2026.11.30 10:17:46",
+    "atualizado": "2026.11.30 10:20:46",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -1705,8 +1705,8 @@
     "leiloes": 76,
     "sinais": 21,
     "executadas": 35,
-    "resultado_sombra": -102.89,
-    "resultado_real": -496.82,
+    "resultado_sombra": -68.89,
+    "resultado_real": -443.84,
     "operacoes": [
      {
       "ativo": "ABEV3",
