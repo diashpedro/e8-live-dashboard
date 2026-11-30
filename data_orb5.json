@@ -1,14 +1,14 @@
 {
- "gerado": "2026-11-30T13:09:03Z",
+ "gerado": "2026-11-30T13:12:08Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 27,
-   "gaplim": 71
+   "orb5": 34,
+   "gaplim": 78
   },
   "memoria_mib": {
    "fixa": 1123,
-   "total": 3054,
+   "total": 3055,
    "teto": 3072
   }
  },
@@ -19,25 +19,57 @@
    "travas": "zera a −R$ 3.000 no dia; para com queda de R$ 10 mil ou 10 dias negativos (e, na conta real, escorregamento acima de 0,5 tick)",
    "medida": "demo",
    "status": {
-    "atualizado": "2026.11.30 10:08:36",
+    "atualizado": "2026.11.30 10:11:36",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 1,
+    "armadas": 3,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
     "resultado_real": 0.0,
     "operacoes": [
      {
+      "ativo": "B3SA3",
+      "lado": -1,
+      "gap": 0.01953,
+      "vrel": 2.07,
+      "rank": 0.618,
+      "estado": "aguardando rompimento",
+      "lote": 0,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "a outra estratégia está do lado oposto",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
       "ativo": "MBRF3",
       "lado": -1,
       "gap": 0.00546,
       "vrel": 3.54,
       "rank": 0.776,
+      "estado": "aguardando rompimento",
+      "lote": 500,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "venda (gap de alta)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "RADL3",
+      "lado": -1,
+      "gap": 0.02002,
+      "vrel": 4.86,
+      "rank": 0.724,
       "estado": "aguardando rompimento",
       "lote": 500,
       "ent": 0.0,
@@ -1168,6 +1200,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.11.30 10:10:04",
+     "tipo": "DECISOES",
+     "msg": "24 ações avaliadas em 4175 ms, 2 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.11.30 10:10:04",
+     "tipo": "ARMADA",
+     "msg": "RADL3 venda 500 ações, gatilho 17.03, limite 17.01, stop 17.76 em ordem separada depois da execução (envio 4147 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.11.30 10:10:00",
+     "tipo": "FORA",
+     "msg": "B3SA3: a outra estratégia está do lado oposto",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.11.30 10:05:00",
      "tipo": "DECISOES",
      "msg": "52 ações avaliadas em 33 ms, 1 com sinal (ordens enviadas na mesma passada)",
@@ -1628,24 +1678,6 @@
      "tipo": "GAP",
      "msg": "ASAI3: gap de +10.5% acima da trava de 10% (abertura 11.86, fechamento de ontem 10.73) -- conferir os dados",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:05:00",
-     "tipo": "DECISOES",
-     "msg": "8 ações avaliadas em 3 ms, 0 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:04:32",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 8 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:04:03",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 8 de 76 ações prontas, leitura em 386 ms",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -1661,7 +1693,7 @@
    "travas": "zera a −R$ 5.000 no dia (conta demo); para com queda de R$ 15 mil ou 10 dias negativos (simulação)",
    "medida": "simulacao",
    "status": {
-    "atualizado": "2026.11.30 10:08:46",
+    "atualizado": "2026.11.30 10:11:46",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -1673,8 +1705,8 @@
     "leiloes": 76,
     "sinais": 21,
     "executadas": 35,
-    "resultado_sombra": 249.11,
-    "resultado_real": -87.7,
+    "resultado_sombra": -23.89,
+    "resultado_real": -323.62,
     "operacoes": [
      {
       "ativo": "ABEV3",
