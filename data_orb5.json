@@ -1,14 +1,14 @@
 {
- "gerado": "2026-11-30T12:33:04Z",
+ "gerado": "2026-11-30T12:36:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 28,
-   "gaplim": 73
+   "orb5": 27,
+   "gaplim": 12
   },
   "memoria_mib": {
-   "fixa": 833,
-   "total": 3061,
+   "fixa": 854,
+   "total": 3064,
    "teto": 3072
   }
  },
@@ -19,7 +19,7 @@
    "travas": "zera a −R$ 3.000 no dia; para com queda de R$ 10 mil ou 10 dias negativos (e, na conta real, escorregamento acima de 0,5 tick)",
    "medida": "demo",
    "status": {
-    "atualizado": "2026.11.30 09:32:36",
+    "atualizado": "2026.11.30 09:35:36",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pré-abertura",
@@ -1644,11 +1644,11 @@
    "travas": "zera a −R$ 5.000 no dia (conta demo); para com queda de R$ 15 mil ou 10 dias negativos (simulação)",
    "medida": "simulacao",
    "status": {
-    "atualizado": "2026.11.30 09:25:51",
+    "atualizado": "2026.11.30 09:35:46",
     "modo": "demo",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "mercado_pct": null,
@@ -10460,6 +10460,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.11.30 09:33:15",
+     "tipo": "DIA",
+     "msg": "pregão 2026.11.30 preparado: 76 de 76 ações com histórico, 285 pregões de WIN até 2026.11.27, modo DEMO (ordens), saída 10 min antes do call",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 09:33:15",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ 2356, queda R$ -2923, dias negativos seguidos 0",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 09:33:15",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.11.30 00:30:50",
      "tipo": "INIT",
      "msg": "EA_GAPLIM iniciada: modo DEMO, 76 ações, magic 885099, WIN WIN$, 5000 R$ por ordem, negociação automática liberada",
@@ -10919,24 +10937,6 @@
      "quando": "2026.11.27 10:09:12",
      "tipo": "LEILAO",
      "msg": "ALOS3 abriu 29.18 às 10:09 (limites 28.96 / 29.33): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:12",
-     "tipo": "LEILAO",
-     "msg": "YDUQ3 abriu 11.78 às 10:09 (limites 11.58 / 11.75): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:12",
-     "tipo": "LEILAO",
-     "msg": "VBBR3 abriu 36.25 às 10:09 (limites 35.45 / 35.96): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:12",
-     "tipo": "LEILAO",
-     "msg": "VAMO3 abriu 3.50 às 10:09 (limites 3.25 / 3.35): simulação venda",
      "estrategia": "gaplim"
     }
    ],
