@@ -1,14 +1,14 @@
 {
- "gerado": "2026-11-30T13:00:04Z",
+ "gerado": "2026-11-30T13:03:05Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 88,
-   "gaplim": 73
+   "orb5": 89,
+   "gaplim": 74
   },
   "memoria_mib": {
-   "fixa": 868,
-   "total": 3064,
+   "fixa": 1129,
+   "total": 3060,
    "teto": 3072
   }
  },
@@ -19,10 +19,10 @@
    "travas": "zera a −R$ 3.000 no dia; para com queda de R$ 10 mil ou 10 dias negativos (e, na conta real, escorregamento acima de 0,5 tick)",
    "medida": "demo",
    "status": {
-    "atualizado": "2026.11.30 09:59:36",
+    "atualizado": "2026.11.30 10:02:36",
     "modo": "demo",
     "saida": "10 min antes do call",
-    "fase": "pré-abertura",
+    "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -1151,6 +1151,42 @@
    },
    "eventos": [
     {
+     "quando": "2026.11.30 10:03:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 18 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.11.30 10:02:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 11 de 76 ações prontas, leitura em 1 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.11.30 10:02:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 9 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.11.30 10:01:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 9 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.11.30 10:01:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 3 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.11.30 10:00:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.11.30 10:00:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 18 ms",
@@ -1593,42 +1629,6 @@
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:01:06",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 5567 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:00:33",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 1900 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:00:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 09:59:31",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 09:59:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 09:58:31",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -1644,21 +1644,78 @@
    "travas": "zera a −R$ 5.000 no dia (conta demo); para com queda de R$ 15 mil ou 10 dias negativos (simulação)",
    "medida": "simulacao",
    "status": {
-    "atualizado": "2026.11.30 09:59:46",
+    "atualizado": "2026.11.30 10:02:46",
     "modo": "demo",
     "saida": "10 min antes do call",
-    "fase": "pré-leilão (ordens no livro)",
+    "fase": "pregão",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "mercado_pct": 0.469,
     "ordens_enviadas": 76,
-    "leiloes": 0,
-    "sinais": 0,
-    "executadas": 0,
-    "resultado_sombra": 0.0,
-    "resultado_real": 0.0,
-    "operacoes": []
+    "leiloes": 11,
+    "sinais": 1,
+    "executadas": 4,
+    "resultado_sombra": 9.9,
+    "resultado_real": -59.11,
+    "operacoes": [
+     {
+      "ativo": "CMIG4",
+      "lado": -1,
+      "ref": 11.36,
+      "lim_c": 11.32,
+      "lim_v": 11.4,
+      "abertura": 11.43,
+      "lote": 400,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 11.4
+     },
+     {
+      "ativo": "CURY3",
+      "lado": 0,
+      "ref": 29.78,
+      "lim_c": 29.53,
+      "lim_v": 30.02,
+      "abertura": 29.54,
+      "lote": 100,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 29.53
+     },
+     {
+      "ativo": "TIMS3",
+      "lado": 0,
+      "ref": 22.01,
+      "lim_c": 21.93,
+      "lim_v": 22.09,
+      "abertura": 21.96,
+      "lote": 200,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 22.09
+     },
+     {
+      "ativo": "VIVT3",
+      "lado": 0,
+      "ref": 35.07,
+      "lim_c": 34.9,
+      "lim_v": 35.23,
+      "abertura": 35.0,
+      "lote": 100,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 35.23
+     }
+    ]
    },
    "resumo": {
     "dias": 7,
@@ -10460,6 +10517,54 @@
    },
    "eventos": [
     {
+     "quando": "2026.11.30 10:03:01",
+     "tipo": "LEILAO",
+     "msg": "ABEV3 abriu 16.19 às 10:03 (limites 16.22 / 16.37): simulação compra",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 10:03:01",
+     "tipo": "LEILAO",
+     "msg": "WEGE3 abriu 49.98 às 10:03 (limites 49.67 / 50.18): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 10:03:01",
+     "tipo": "LEILAO",
+     "msg": "TEND3 abriu 18.66 às 10:03 (limites 18.69 / 18.94): simulação compra",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 10:03:00",
+     "tipo": "LEILAO",
+     "msg": "BPAC11 abriu 60.05 às 10:03 (limites 60.37 / 61.21): simulação compra",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 10:01:07",
+     "tipo": "LEILAO",
+     "msg": "VIVT3 abriu 35.00 às 10:01 (limites 34.90 / 35.23): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 10:01:07",
+     "tipo": "LEILAO",
+     "msg": "TIMS3 abriu 21.96 às 10:01 (limites 21.93 / 22.09): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 10:01:07",
+     "tipo": "LEILAO",
+     "msg": "CURY3 abriu 29.54 às 10:01 (limites 29.53 / 30.02): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 10:01:07",
+     "tipo": "LEILAO",
+     "msg": "CMIG4 abriu 11.43 às 10:01 (limites 11.32 / 11.40): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.11.30 09:45:10",
      "tipo": "ORDENS",
      "msg": "76 de 76 ações com as duas ordens no livro (8963 ms)",
@@ -10889,54 +10994,6 @@
      "quando": "2026.11.27 10:30:01",
      "tipo": "CANCELADA",
      "msg": "ISAE4 -- 10h30: leilão de abertura não visto",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:12:14",
-     "tipo": "LEILAO",
-     "msg": "MULT3 abriu 31.33 às 10:12 (limites 30.59 / 30.97): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:14",
-     "tipo": "LEILAO",
-     "msg": "CMIG4 abriu 11.57 às 10:09 (limites 11.50 / 11.59): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:13",
-     "tipo": "LEILAO",
-     "msg": "BRAP4 abriu 17.50 às 10:09 (limites 16.87 / 17.11): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:13",
-     "tipo": "LEILAO",
-     "msg": "BPAC11 abriu 63.30 às 10:09 (limites 62.28 / 63.04): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:13",
-     "tipo": "LEILAO",
-     "msg": "BEEF3 abriu 3.98 às 10:09 (limites 3.98 / 4.06): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:13",
-     "tipo": "LEILAO",
-     "msg": "BBDC4 abriu 16.55 às 10:09 (limites 16.40 / 16.59): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:13",
-     "tipo": "LEILAO",
-     "msg": "BBDC3 abriu 14.83 às 10:09 (limites 14.53 / 14.70): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:12",
-     "tipo": "LEILAO",
-     "msg": "BBAS3 abriu 17.45 às 10:09 (limites 17.29 / 17.47): simulação nada",
      "estrategia": "gaplim"
     }
    ],
