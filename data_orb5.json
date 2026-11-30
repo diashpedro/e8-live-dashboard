@@ -1,10 +1,10 @@
 {
- "gerado": "2026-11-30T20:45:05Z",
+ "gerado": "2026-11-30T20:48:04Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 29,
-   "gaplim": 73
+   "orb5": 28,
+   "gaplim": 72
   },
   "memoria_mib": {
    "fixa": 1135,
@@ -19,17 +19,17 @@
    "travas": "zera a −R$ 3.000 no dia; para com queda de R$ 10 mil ou 10 dias negativos (e, na conta real, escorregamento acima de 0,5 tick)",
    "medida": "demo",
    "status": {
-    "atualizado": "2026.11.30 17:44:38",
+    "atualizado": "2026.11.30 17:47:38",
     "modo": "demo",
     "saida": "10 min antes do call",
-    "fase": "pregão (só saídas)",
+    "fase": "saída",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
     "abertas": 1,
     "encerradas": 1,
-    "resultado_sombra": -510.41,
+    "resultado_sombra": -500.41,
     "resultado_real": -414.32,
     "operacoes": [
      {
@@ -1693,10 +1693,10 @@
    "travas": "zera a −R$ 5.000 no dia (conta demo); para com queda de R$ 15 mil ou 10 dias negativos (simulação)",
    "medida": "simulacao",
    "status": {
-    "atualizado": "2026.11.30 17:44:46",
+    "atualizado": "2026.11.30 17:47:46",
     "modo": "demo",
     "saida": "10 min antes do call",
-    "fase": "pregão",
+    "fase": "saída",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -1705,8 +1705,8 @@
     "leiloes": 76,
     "sinais": 21,
     "executadas": 35,
-    "resultado_sombra": -437.89,
-    "resultado_real": -1187.99,
+    "resultado_sombra": -454.39,
+    "resultado_real": -1235.99,
     "operacoes": [
      {
       "ativo": "ABEV3",
@@ -1716,9 +1716,9 @@
       "lim_v": 16.37,
       "abertura": 16.19,
       "lote": 300,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 16.1,
+      "liq": -0.006328,
       "real": true,
       "ent_real": 16.22
      },
@@ -1730,9 +1730,9 @@
       "lim_v": 29.22,
       "abertura": 29.42,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 29.7,
+      "liq": -0.009807,
       "real": true,
       "ent_real": 29.22
      },
@@ -1744,9 +1744,9 @@
       "lim_v": 11.31,
       "abertura": 11.15,
       "lote": 400,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 11.32,
+      "liq": 0.015235,
       "real": true,
       "ent_real": 11.16
      },
@@ -1772,9 +1772,9 @@
       "lim_v": 17.52,
       "abertura": 17.23,
       "lote": 200,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 17.34,
+      "liq": 0.005634,
       "real": true,
       "ent_real": 17.26
      },
@@ -1800,9 +1800,9 @@
       "lim_v": 61.21,
       "abertura": 60.05,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 61.66,
+      "liq": 0.026434,
       "real": true,
       "ent_real": 60.37
      },
@@ -1828,9 +1828,9 @@
       "lim_v": 11.4,
       "abertura": 11.43,
       "lote": 400,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 11.52,
+      "liq": -0.007897,
       "real": true,
       "ent_real": 11.4
      },
@@ -1856,9 +1856,9 @@
       "lim_v": 3.95,
       "abertura": 3.97,
       "lote": 1200,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 4.04,
+      "liq": -0.019352,
       "real": true,
       "ent_real": 3.95
      },
@@ -1898,9 +1898,9 @@
       "lim_v": 102.58,
       "abertura": 102.91,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 106.57,
+      "liq": -0.036074,
       "real": true,
       "ent_real": 102.58
      },
@@ -1912,9 +1912,9 @@
       "lim_v": 55.99,
       "abertura": 55.03,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 56.32,
+      "liq": 0.023073,
       "real": true,
       "ent_real": 55.08
      },
@@ -1940,9 +1940,9 @@
       "lim_v": 25.25,
       "abertura": 25.26,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 25.21,
+      "liq": 0.001321,
       "real": true,
       "ent_real": 25.25
      },
@@ -1968,9 +1968,9 @@
       "lim_v": 10.57,
       "abertura": 10.35,
       "lote": 400,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 10.38,
+      "liq": 0.001955,
       "real": true,
       "ent_real": 10.38
      },
@@ -1982,9 +1982,9 @@
       "lim_v": 18.08,
       "abertura": 17.79,
       "lote": 200,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 17.66,
+      "liq": -0.008049,
       "real": true,
       "ent_real": 17.8
      },
@@ -1996,9 +1996,9 @@
       "lim_v": 30.57,
       "abertura": 30.76,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 31.02,
+      "liq": -0.009075,
       "real": true,
       "ent_real": 30.57
      },
@@ -2010,9 +2010,9 @@
       "lim_v": 43.91,
       "abertura": 45.01,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 45.53,
+      "liq": -0.011902,
       "real": true,
       "ent_real": 43.91
      },
@@ -2024,9 +2024,9 @@
       "lim_v": 17.24,
       "abertura": 17.32,
       "lote": 200,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 17.68,
+      "liq": -0.021534,
       "real": true,
       "ent_real": 17.24
      },
@@ -2038,9 +2038,9 @@
       "lim_v": 40.16,
       "abertura": 39.5,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 39.86,
+      "liq": 0.008781,
       "real": true,
       "ent_real": 39.54
      },
@@ -2052,9 +2052,9 @@
       "lim_v": 27.91,
       "abertura": 27.43,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 27.64,
+      "liq": 0.007378,
       "real": true,
       "ent_real": 27.47
      },
@@ -2080,9 +2080,9 @@
       "lim_v": 21.42,
       "abertura": 21.05,
       "lote": 200,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 21.41,
+      "liq": 0.016405,
       "real": true,
       "ent_real": 21.06
      },
@@ -2094,9 +2094,9 @@
       "lim_v": 18.94,
       "abertura": 18.66,
       "lote": 200,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 18.3,
+      "liq": -0.019485,
       "real": true,
       "ent_real": 18.69
      },
@@ -2136,9 +2136,9 @@
       "lim_v": 57.58,
       "abertura": 57.79,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 57.87,
+      "liq": -0.001758,
       "real": true,
       "ent_real": 57.58
      },
@@ -2192,9 +2192,9 @@
       "lim_v": 12.01,
       "abertura": 11.81,
       "lote": 400,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 11.47,
+      "liq": -0.028826,
       "real": true,
       "ent_real": 11.84
      }
@@ -11000,6 +11000,102 @@
    },
    "eventos": [
     {
+     "quando": "2026.11.30 17:45:06",
+     "tipo": "ZERADA",
+     "msg": "YDUQ3: 400 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:06",
+     "tipo": "ZERADA",
+     "msg": "WEGE3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:06",
+     "tipo": "ZERADA",
+     "msg": "VIVT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:06",
+     "tipo": "ZERADA",
+     "msg": "VBBR3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "VALE3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "USIM5: 1000 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "TIMS3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "TEND3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "SMFT3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "SBSP3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "SANB11: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "RDOR3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "RADL3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "PSSA3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "MULT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.11.30 17:45:05",
+     "tipo": "ZERADA",
+     "msg": "MOTV3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.11.30 17:45:05",
      "tipo": "ZERADA",
      "msg": "LREN3: 400 ações nossas -- saída 10 min antes do call (tentativa 1)",
@@ -11381,102 +11477,6 @@
      "quando": "2026.11.27 18:05:00",
      "tipo": "FIM",
      "msg": "pregão encerrado",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "YDUQ3: 400 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "VIVT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "VBBR3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "VAMO3: 1500 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "VALE3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "USIM5: 900 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "UGPA3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "TOTS3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "TIMS3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "TEND3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "TAEE11: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "SUZB3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "SMFT3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "SBSP3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "SANB11: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 17:45:08",
-     "tipo": "ZERADA",
-     "msg": "RENT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
      "estrategia": "gaplim"
     }
    ],
