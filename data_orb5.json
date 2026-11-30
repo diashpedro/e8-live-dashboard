@@ -1,10 +1,10 @@
 {
- "gerado": "2026-11-30T14:36:04Z",
+ "gerado": "2026-11-30T14:39:04Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 29,
-   "gaplim": 73
+   "orb5": 28,
+   "gaplim": 72
   },
   "memoria_mib": {
    "fixa": 1131,
@@ -19,7 +19,7 @@
    "travas": "zera a −R$ 3.000 no dia; para com queda de R$ 10 mil ou 10 dias negativos (e, na conta real, escorregamento acima de 0,5 tick)",
    "medida": "demo",
    "status": {
-    "atualizado": "2026.11.30 11:35:38",
+    "atualizado": "2026.11.30 11:38:38",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -29,8 +29,8 @@
     "armadas": 0,
     "abertas": 2,
     "encerradas": 0,
-    "resultado_sombra": -58.18,
-    "resultado_real": 0.0,
+    "resultado_sombra": -63.18,
+    "resultado_real": 5.77,
     "operacoes": [
      {
       "ativo": "B3SA3",
@@ -61,8 +61,8 @@
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
-      "real": false,
-      "ent_real": 0.0
+      "real": true,
+      "ent_real": 18.39
      },
      {
       "ativo": "RADL3",
@@ -1200,6 +1200,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.11.30 11:36:25",
+     "tipo": "STOP",
+     "msg": "MBRF3 stop 19.19 (limite 19.21) com 500 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.11.30 10:19:06",
      "tipo": "CANCELADA",
      "msg": "RADL3 -- rompeu o outro lado antes",
@@ -1672,12 +1678,6 @@
      "tipo": "ARMADA",
      "msg": "B3SA3 venda 500 ações, gatilho 17.37, limite 17.35, stop 18.00 em ordem separada depois da execução (envio 2704 ms)",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:02",
-     "tipo": "ARMADA",
-     "msg": "AZZA3 venda 500 ações, gatilho 17.99, limite 17.97, stop 18.89 em ordem separada depois da execução (envio 1642 ms)",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -1693,7 +1693,7 @@
    "travas": "zera a −R$ 5.000 no dia (conta demo); para com queda de R$ 15 mil ou 10 dias negativos (simulação)",
    "medida": "simulacao",
    "status": {
-    "atualizado": "2026.11.30 11:35:46",
+    "atualizado": "2026.11.30 11:38:46",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -1705,8 +1705,8 @@
     "leiloes": 76,
     "sinais": 21,
     "executadas": 35,
-    "resultado_sombra": -68.89,
-    "resultado_real": -571.85,
+    "resultado_sombra": -109.89,
+    "resultado_real": -581.84,
     "operacoes": [
      {
       "ativo": "ABEV3",
