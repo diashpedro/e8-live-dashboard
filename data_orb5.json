@@ -1,14 +1,14 @@
 {
- "gerado": "2026-11-30T12:42:06Z",
+ "gerado": "2026-11-30T12:45:04Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 30,
-   "gaplim": 15
+   "orb5": 89,
+   "gaplim": 74
   },
   "memoria_mib": {
-   "fixa": 854,
-   "total": 3064,
+   "fixa": 858,
+   "total": 3067,
    "teto": 3072
   }
  },
@@ -19,7 +19,7 @@
    "travas": "zera a −R$ 3.000 no dia; para com queda de R$ 10 mil ou 10 dias negativos (e, na conta real, escorregamento acima de 0,5 tick)",
    "medida": "demo",
    "status": {
-    "atualizado": "2026.11.30 09:41:36",
+    "atualizado": "2026.11.30 09:44:36",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pré-abertura",
@@ -1644,7 +1644,7 @@
    "travas": "zera a −R$ 5.000 no dia (conta demo); para com queda de R$ 15 mil ou 10 dias negativos (simulação)",
    "medida": "simulacao",
    "status": {
-    "atualizado": "2026.11.30 09:41:46",
+    "atualizado": "2026.11.30 09:44:46",
     "modo": "demo",
     "saida": "10 min antes do call",
     "fase": "pré-abertura",
@@ -10460,6 +10460,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.11.30 09:45:01",
+     "tipo": "SINAL",
+     "msg": "WIN às 9h45 178710, no fechamento das ações de ontem 177875: mercado +0.47%",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.11.30 09:33:15",
      "tipo": "DIA",
      "msg": "pregão 2026.11.30 preparado: 76 de 76 ações com histórico, 285 pregões de WIN até 2026.11.27, modo DEMO (ordens), saída 10 min antes do call",
@@ -10931,12 +10937,6 @@
      "quando": "2026.11.27 10:09:12",
      "tipo": "LEILAO",
      "msg": "B3SA3 abriu 17.50 às 10:09 (limites 17.12 / 17.35): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.11.27 10:09:12",
-     "tipo": "LEILAO",
-     "msg": "ALOS3 abriu 29.18 às 10:09 (limites 28.96 / 29.33): simulação nada",
      "estrategia": "gaplim"
     }
    ],
