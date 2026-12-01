@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-01T12:57:03Z",
+ "gerado": "2026-12-01T13:00:05Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 62
+   "orb5": 64
   },
   "memoria_mib": {
-   "fixa": 751,
-   "total": 3008,
+   "fixa": 791,
+   "total": 3048,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.01 09:57:01",
+    "atualizado": "2026.12.01 10:00:01",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "pré-abertura",
+    "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -54,6 +54,42 @@
     "motivos": {}
    },
    "eventos": [
+    {
+     "quando": "2026.12.01 10:00:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:59:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:59:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:58:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:58:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:57:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.01 09:57:01",
      "tipo": "AQUECE",
@@ -496,42 +532,6 @@
      "quando": "2026.11.27 10:10:11",
      "tipo": "LENTO",
      "msg": "decisões (passo 1) levou 10403 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "ARMADA",
-     "msg": "VIVA3 venda 500 ações, gatilho 17.24, limite 17.22, stop 17.82 em ordem separada depois da execução (envio 11 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "GAP",
-     "msg": "VAMO3: gap de +13.3% acima da trava de 10% (abertura 3.50, fechamento de ontem 3.09) -- conferir os dados",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "FORA",
-     "msg": "TOTS3: a outra estratégia está do lado oposto",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "ARMADA",
-     "msg": "TEND3 venda 500 ações, gatilho 17.58, limite 17.56, stop 18.46 em ordem separada depois da execução (envio 13 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "ARMADA",
-     "msg": "SMFT3 venda 400 ações, gatilho 22.12, limite 22.10, stop 23.14 em ordem separada depois da execução (envio 51 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "GAP",
-     "msg": "RENT3: gap de +11.8% acima da trava de 10% (abertura 37.75, fechamento de ontem 33.77) -- conferir os dados",
      "estrategia": "orb5"
     }
    ],
