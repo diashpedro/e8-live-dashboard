@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T12:54:02Z",
+ "gerado": "2026-12-01T12:57:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.01 09:54:01",
+    "atualizado": "2026.12.01 09:57:01",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pré-abertura",
@@ -54,6 +54,36 @@
     "motivos": {}
    },
    "eventos": [
+    {
+     "quando": "2026.12.01 09:57:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:56:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:56:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:55:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 09:55:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.01 09:31:58",
      "tipo": "DIA",
@@ -502,36 +532,6 @@
      "quando": "2026.11.27 10:10:11",
      "tipo": "GAP",
      "msg": "RENT3: gap de +11.8% acima da trava de 10% (abertura 37.75, fechamento de ontem 33.77) -- conferir os dados",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "FORA",
-     "msg": "RADL3: a outra estratégia está do lado oposto",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "ARMADA",
-     "msg": "POMO4 venda 2600 ações, gatilho 3.72, limite 3.70, stop 3.86 em ordem separada depois da execução (envio 13 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "ARMADA",
-     "msg": "NATU3 venda 1800 ações, gatilho 5.32, limite 5.30, stop 5.59 em ordem separada depois da execução (envio 29 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "GAP",
-     "msg": "MRVE3: gap de +11.8% acima da trava de 10% (abertura 5.96, fechamento de ontem 5.33) -- conferir os dados",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "FORA",
-     "msg": "HAPV3: a outra estratégia está do lado oposto",
      "estrategia": "orb5"
     }
    ],
