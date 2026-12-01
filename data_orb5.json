@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-01T21:03:02Z",
+ "gerado": "2026-12-01T21:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 61
+   "orb5": 62
   },
   "memoria_mib": {
    "fixa": 1031,
-   "total": 2961,
+   "total": 2962,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.01 18:03:01",
+    "atualizado": "2026.12.01 18:06:01",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "saída",
+    "fase": "encerrado",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -66,9 +66,9 @@
     ]
    },
    "resumo": {
-    "dias": 0,
+    "dias": 1,
     "operacoes": 0,
-    "operacoes_por_dia": 0,
+    "operacoes_por_dia": 0.0,
     "acerto_pct": null,
     "por_operacao_pct": null,
     "resultado": 0.0,
@@ -77,16 +77,63 @@
     "escorregamento_ticks": null,
     "escorregamento_rs": null,
     "operacoes_demo": 0,
-    "perdidas": 0,
+    "perdidas": 1,
     "so_na_demo": 0
    },
-   "dias": [],
-   "operacoes": [],
+   "dias": [
+    {
+     "data": "2026-12-01",
+     "operacoes": 1,
+     "ganhos": 0,
+     "rs": 0.0,
+     "rs_sombra": 61.03,
+     "rs_real": 0.0,
+     "modo": "real",
+     "acumulado": 0.0
+    }
+   ],
+   "operacoes": [
+    {
+     "data": "2026-12-01",
+     "ativo": "SMFT3",
+     "lado": -1,
+     "modo": "real",
+     "gap_pct": 0.8,
+     "vrel": 3.392,
+     "lote": 200,
+     "entrada": 21.45,
+     "saida": 21.13,
+     "ent_real": 0.0,
+     "saida_real": 0.0,
+     "motivo": "horário",
+     "liq_pct": 1.422,
+     "liq_real_pct": 0.0,
+     "rs_sombra": 61.03,
+     "rs_real": 0.0,
+     "executada": false,
+     "simulada": true,
+     "escorregamento_ticks": null,
+     "usa_demo": true,
+     "rs": 0.0,
+     "conta": false
+    }
+   ],
    "decisoes_ultimo_dia": {
-    "data": null,
-    "motivos": {}
+    "data": "2026-12-01",
+    "motivos": {
+     "volume": 60,
+     "volatilidade": 11,
+     "gap pequeno": 3,
+     "ordem recusada": 2
+    }
    },
    "eventos": [
+    {
+     "quando": "2026.12.01 18:05:01",
+     "tipo": "FIM",
+     "msg": "pregão encerrado",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.01 10:15:01",
      "tipo": "DECISOES",
@@ -560,12 +607,6 @@
      "tipo": "CANCELADA",
      "msg": "BPAC11 -- saída 10 min antes do call (tentativa 1)",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 17:45:03",
-     "tipo": "CANCELADA",
-     "msg": "COGN3 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -652,15 +693,23 @@
   }
  },
  "todas": {
-  "dias": [],
+  "dias": [
+   {
+    "data": "2026-12-01",
+    "operacoes": 1,
+    "rs": 0.0,
+    "orb5": 0.0,
+    "acumulado": 0.0
+   }
+  ],
   "resumo": {
-   "dias": 0,
+   "dias": 1,
    "operacoes": 0,
    "resultado": 0.0,
    "maior_queda": 0.0,
    "dias_negativos_seguidos": 0,
    "acerto_pct": null,
-   "dias_positivos_pct": null
+   "dias_positivos_pct": 0.0
   }
  }
 }
