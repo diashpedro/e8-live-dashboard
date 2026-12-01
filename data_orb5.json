@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-01T13:03:02Z",
+ "gerado": "2026-12-01T13:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 61
+   "orb5": 63
   },
   "memoria_mib": {
-   "fixa": 1024,
-   "total": 3061,
+   "fixa": 1026,
+   "total": 3063,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.01 10:03:01",
+    "atualizado": "2026.12.01 10:06:01",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -54,6 +54,30 @@
     "motivos": {}
    },
    "eventos": [
+    {
+     "quando": "2026.12.01 10:05:01",
+     "tipo": "DECISOES",
+     "msg": "41 ações avaliadas em 2 ms, 0 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 10:04:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 41 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 10:04:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 41 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 10:03:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 22 de 76 ações prontas, leitura em 1 ms",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.01 10:03:01",
      "tipo": "AQUECE",
@@ -508,30 +532,6 @@
      "quando": "2026.11.27 10:11:39",
      "tipo": "STOP",
      "msg": "BPAC11 stop 65.51 (limite 65.53) com 100 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:11:07",
-     "tipo": "STOP",
-     "msg": "SMFT3 stop 23.12 (limite 23.14) com 400 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:31",
-     "tipo": "CANCELADA",
-     "msg": "TEND3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:27",
-     "tipo": "CANCELADA",
-     "msg": "VIVA3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:25",
-     "tipo": "CANCELADA",
-     "msg": "NATU3 -- rompeu o outro lado antes",
      "estrategia": "orb5"
     }
    ],
