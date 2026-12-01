@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-01T13:00:05Z",
+ "gerado": "2026-12-01T13:03:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 64
+   "orb5": 61
   },
   "memoria_mib": {
-   "fixa": 791,
-   "total": 3048,
+   "fixa": 1024,
+   "total": 3061,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.01 10:00:01",
+    "atualizado": "2026.12.01 10:03:01",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -54,6 +54,42 @@
     "motivos": {}
    },
    "eventos": [
+    {
+     "quando": "2026.12.01 10:03:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 21 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 10:02:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 13 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 10:02:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 13 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 10:01:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 9 de 76 ações prontas, leitura em 1 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 10:01:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 9 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.01 10:00:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.01 10:00:01",
      "tipo": "AQUECE",
@@ -496,42 +532,6 @@
      "quando": "2026.11.27 10:10:25",
      "tipo": "CANCELADA",
      "msg": "NATU3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:23",
-     "tipo": "CANCELADA",
-     "msg": "CSNA3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:23",
-     "tipo": "STOP",
-     "msg": "BRAV3 stop 14.28 (limite 14.30) com 700 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:19",
-     "tipo": "CANCELADA",
-     "msg": "POMO4 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "CANCELADA",
-     "msg": "AZZA3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "DECISOES",
-     "msg": "66 ações avaliadas em 10403 ms, 19 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.27 10:10:11",
-     "tipo": "LENTO",
-     "msg": "decisões (passo 1) levou 10403 ms",
      "estrategia": "orb5"
     }
    ],
