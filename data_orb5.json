@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T20:48:03Z",
+ "gerado": "2026-12-01T20:51:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.01 17:48:01",
+    "atualizado": "2026.12.01 17:51:01",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "saída",
@@ -26,9 +26,9 @@
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
-    "abertas": 1,
-    "encerradas": 0,
-    "resultado_sombra": 68.03,
+    "abertas": 0,
+    "encerradas": 1,
+    "resultado_sombra": 61.03,
     "resultado_real": 0.0,
     "operacoes": [
      {
@@ -53,13 +53,13 @@
       "gap": 0.00796,
       "vrel": 3.39,
       "rank": 0.75,
-      "estado": "aberta",
+      "estado": "encerrada",
       "lote": 200,
       "ent": 21.45,
       "stop": 22.35,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "ordem recusada",
+      "saida": 21.13,
+      "liq": 0.014225,
+      "motivo": "horário",
       "real": false,
       "ent_real": 0.0
      }
