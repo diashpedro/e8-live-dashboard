@@ -58,11 +58,6 @@
 <main>
   <h1>Day trade na B3 — acompanhamento diário</h1>
   <p class="sub" id="subtitulo"></p>
-  <div class="filtro" role="group" aria-label="Estratégia">
-    <button type="button" data-sel="todas">Todas</button>
-    <button type="button" data-sel="orb5"><i class="chave" style="background:var(--orb)"></i>ORB 5 min</button>
-    <button type="button" data-sel="gaplim"><i class="chave" style="background:var(--gap)"></i>Gap limitado no leilão</button>
-  </div>
   <div class="linha" id="topo"></div>
 
   <h2>Saúde do sistema</h2>
@@ -74,7 +69,7 @@
   <h2>Acumulado</h2>
   <div class="grade" id="acum"></div>
   <div class="duas" style="margin-top:10px">
-    <div class="cartao"><div class="rot">Resultado acumulado (R$)</div><div class="legenda" id="legenda"></div><svg id="curva" width="100%" height="200" role="img" aria-label="Resultado acumulado"></svg></div>
+    <div class="cartao"><div class="rot">Curva de capital (R$), a partir de R$ 2.500</div><div class="legenda" id="legenda"></div><svg id="curva" width="100%" height="200" role="img" aria-label="Curva de capital"></svg></div>
     <div class="cartao"><div class="rot" id="rot-barras">Resultado por dia (R$)</div><svg id="barras" width="100%" height="200" role="img" aria-label="Resultado por dia"></svg></div>
   </div>
 
@@ -90,7 +85,7 @@
   <footer id="rodape"></footer>
 </main>
 <script>
-const CHAVES = ["orb5", "gaplim"], COR = {orb5: "var(--orb)", gaplim: "var(--gap)", total: "var(--total)"};
+const CHAVES = ["orb5"], COR = {orb5: "var(--orb)", gaplim: "var(--gap)", total: "var(--total)"};   // 01/12/2026: só o ORB no painel
 const R$ = v => (v < 0 ? "−" : "") + "R$ " + Math.abs(v).toLocaleString("pt-BR", {maximumFractionDigits: 0});
 const pct = (v, c = 2) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c}) + "%";
 const px = v => v ? v.toLocaleString("pt-BR", {minimumFractionDigits: 2, maximumFractionDigits: 2}) : "—";
@@ -99,28 +94,29 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&
 const cartao = (rot, num, nota = "", c = "") => `<div class="cartao"><div class="rot">${rot}</div><div class="num ${c}">${num}</div><div class="nota">${nota}</div></div>`;
 const check = (estado, rot, txt) => `<div class="cartao"><div class="icone ${estado}">${estado === "ok" ? "✓" : estado === "aviso" ? "!" : "✗"}</div><div><div><b>${rot}</b></div><div class="nota">${txt}</div></div></div>`;
 const chave = k => `<i class="chave" style="background:${COR[k]}"></i>`;
-const medida = E => E && E.medida === "simulacao" ? "simulação" : "conta demo";
-let DADOS = null, SEL = "todas";
+const medida = E => E && E.medida === "simulacao" ? "simulação" : E && E.medida === "real" ? "conta real" : "conta demo";
+const comOrdens = m => m === "demo" || m === "real", contaTxt = m => m === "real" ? "conta real" : "conta demo";
+let DADOS = null, SEL = "orb5";
 
 const htmlTabela = (cab, linhas, vazio) => linhas.length
   ? `<tr>${cab.map(([t, n]) => `<th class="${n ? "n" : ""}">${t}</th>`).join("")}</tr>` + linhas.map(l => `<tr>${l.map((v, i) => `<td class="${cab[i][1] ? "n" : ""}">${v}</td>`).join("")}</tr>`).join("")
   : `<tr><td class="vazio">${vazio}</td></tr>`;
 const tabela = (el, cab, linhas, vazio) => { document.getElementById(el).innerHTML = htmlTabela(cab, linhas, vazio); };
 
-// séries = [{nome, cor, pontos: [{data, v}]}], todas nas mesmas datas
-function curva(series) {
+// séries = [{nome, cor, pontos: [{data, v}]}], todas nas mesmas datas; v = null fica sem ponto; base = linha de referência
+function curva(series, base = 0) {
   const svg = document.getElementById("curva"), W = svg.clientWidth || 500, H = 200, m = {l: 58, r: 10, t: 10, b: 24};
   document.getElementById("legenda").innerHTML = series.length > 1 ? series.map(s => `<span><i style="background:${s.cor}"></i>${esc(s.nome)}</span>`).join("") : "";
   const n = series.length ? series[0].pontos.length : 0;
   if (!n) { svg.innerHTML = `<text x="10" y="30">sem dias registrados ainda</text>`; return; }
-  const ys = [0, ...series.flatMap(s => s.pontos.map(p => p.v))], lo = Math.min(...ys), hi = Math.max(...ys), sp = (hi - lo) || 1;
+  const ys = [base, ...series.flatMap(s => s.pontos.filter(p => p.v != null).map(p => p.v))], lo = Math.min(...ys), hi = Math.max(...ys), sp = (hi - lo) || 1;
   const x = i => m.l + (W - m.l - m.r) * (n === 1 ? 0.5 : i / (n - 1)), y = v => m.t + (H - m.t - m.b) * (1 - (v - lo) / sp);
   const datas = series[0].pontos.map(p => p.data);
-  svg.innerHTML = `<line x1="${m.l}" x2="${W - m.r}" y1="${y(0)}" y2="${y(0)}" stroke="var(--borda)"/>
+  svg.innerHTML = `<line x1="${m.l}" x2="${W - m.r}" y1="${y(base)}" y2="${y(base)}" stroke="var(--borda)"/>
     <text x="${m.l - 6}" y="${y(hi) + 4}" text-anchor="end">${R$(hi)}</text><text x="${m.l - 6}" y="${y(lo) + 4}" text-anchor="end">${R$(lo)}</text>
     <text x="${m.l}" y="${H - 6}">${datas[0]}</text><text x="${W - m.r}" y="${H - 6}" text-anchor="end">${datas[n - 1]}</text>` +
-    series.map(s => `<polyline points="${s.pontos.map((p, i) => `${x(i)},${y(p.v)}`).join(" ")}" fill="none" stroke="${s.cor}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>` +
-      s.pontos.map((p, i) => `<circle cx="${x(i)}" cy="${y(p.v)}" r="3" fill="${s.cor}" stroke="var(--cartao)" stroke-width="1.5"><title>${esc(s.nome)} · ${p.data}: ${R$(p.v)} acumulado</title></circle>`).join("")).join("");
+    series.map(s => `<polyline points="${s.pontos.map((p, i) => p.v == null ? "" : `${x(i)},${y(p.v)}`).join(" ")}" fill="none" stroke="${s.cor}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>` +
+      s.pontos.map((p, i) => p.v == null ? "" : `<circle cx="${x(i)}" cy="${y(p.v)}" r="3" fill="${s.cor}" stroke="var(--cartao)" stroke-width="1.5"><title>${esc(s.nome)} · ${p.data}: ${R$(p.v)}</title></circle>`).join("")).join("");
 }
 
 function barras(dias) {
@@ -137,13 +133,13 @@ function barras(dias) {
 }
 
 function hojeOrb(E) {
-  const st = E.status || {}, demo = st.modo === "demo", ops = st.operacoes || [];
+  const st = E.status || {}, demo = comOrdens(st.modo), ops = st.operacoes || [];
   return `<div class="grade">` +
     cartao("Operações do dia", ops.length, `${st.armadas || 0} aguardando · ${st.abertas || 0} abertas · ${st.encerradas || 0} encerradas`) +
     cartao("Resultado do dia (simulação)", R$(st.resultado_sombra || 0), "a conta do backtest sobre as barras de hoje", cls(st.resultado_sombra || 0)) +
-    cartao("Resultado do dia (conta demo)", demo ? R$(st.resultado_real || 0) : "—", demo ? "ordens na conta demo" : "só no modo DEMO", demo ? cls(st.resultado_real || 0) : "") + `</div>` +
+    cartao(`Resultado do dia (${contaTxt(st.modo)})`, demo ? R$(st.resultado_real || 0) : "—", demo ? `ordens na ${contaTxt(st.modo)}` : "só com ordens", demo ? cls(st.resultado_real || 0) : "") + `</div>` +
     `<div class="rolagem" style="margin-top:10px"><table>` + htmlTabela([["Ação"], ["Lado"], ["Gap", 1], ["Volume 1º candle", 1], ["Situação"], ["Entrada", 1], ["Stop", 1], ["Saída", 1], ["Resultado", 1]],
-      ops.map(o => [esc(o.ativo), o.lado > 0 ? "compra" : "venda", pct(100 * o.gap), o.vrel.toLocaleString("pt-BR", {maximumFractionDigits: 1}) + "×", esc(o.estado) + (o.real ? ` · executada na demo a ${px(o.ent_real)}` : ""),
+      ops.map(o => [esc(o.ativo), o.lado > 0 ? "compra" : "venda", pct(100 * o.gap), o.vrel.toLocaleString("pt-BR", {maximumFractionDigits: 1}) + "×", esc(o.estado) + (o.real ? ` · executada na ${contaTxt(st.modo)} a ${px(o.ent_real)}` : ""),
         px(o.ent), px(o.stop), px(o.saida), o.estado === "encerrada" ? `<span class="${cls(o.liq)}">${pct(100 * o.liq)}</span>` : "—"]),
       "nenhuma ação passou nos filtros hoje (ou o 1º candle ainda não fechou)") + `</table></div>`;
 }
@@ -162,14 +158,17 @@ function hojeGap(E) {
 }
 
 function cartoesEstrategia(E) {
-  const rs = E.resumo || {}, ref = E.referencia || {};
-  return cartao(`Resultado acumulado (${medida(E)})`, R$(rs.resultado || 0), `${rs.dias || 0} dias · ${rs.operacoes || 0} operações (${rs.operacoes_por_dia || 0}/dia)`, cls(rs.resultado || 0)) +
+  const rs = E.resumo || {}, ref = E.referencia || {}, cap = E.capital_inicial || 2500, dias = E.dias || [];
+  const sim = dias.reduce((a, d) => a + (d.rs_sombra || 0), 0), hist = (E.simulacao_historico || []).reduce((a, h) => a + h.rs, 0);
+  return cartao(`Capital (${medida(E)})`, R$(cap + (rs.resultado || 0)), `R$ ${cap.toLocaleString("pt-BR")} iniciais + resultado`, cls(rs.resultado || 0)) +
+    cartao("Simulação no mesmo período", R$(sim), `a conta do backtest nos mesmos ${dias.length} dia(s) · antes da conta real (desde 28/10, R$ 5 mil por operação): ${R$(hist)}`, cls(sim)) +
+    cartao(`Resultado acumulado (${medida(E)})`, R$(rs.resultado || 0), `${rs.dias || 0} dias · ${rs.operacoes || 0} operações (${rs.operacoes_por_dia || 0}/dia)`, cls(rs.resultado || 0)) +
     cartao("Acerto", rs.acerto_pct == null ? "—" : rs.acerto_pct.toLocaleString("pt-BR") + "%", "operações com resultado positivo") +
     cartao("Ganho por operação", rs.por_operacao_pct == null ? "—" : pct(rs.por_operacao_pct, 3), `backtest: ${pct(ref.por_operacao_pct || 0, 2)}`, cls(rs.por_operacao_pct || 0)) +
     cartao("Maior queda", R$(rs.maior_queda || 0), esc(E.travas || ""), (rs.maior_queda || 0) < 0 ? "neg" : "") +
     cartao("Dias negativos seguidos", rs.dias_negativos_seguidos ?? 0, "trava em 10") +
-    cartao("Demo × simulação", rs.escorregamento_ticks == null ? "—" : rs.escorregamento_ticks.toLocaleString("pt-BR", {maximumFractionDigits: 2}) + " tick",
-      rs.operacoes_demo ? `por ordem; ${R$(rs.escorregamento_rs)} por operação, em ${rs.operacoes_demo} operações · ${rs.perdidas || 0} só na simulação, ${rs.so_na_demo || 0} só na demo` : "medido no modo DEMO",
+    cartao("Conta × simulação", rs.escorregamento_ticks == null ? "—" : rs.escorregamento_ticks.toLocaleString("pt-BR", {maximumFractionDigits: 2}) + " tick",
+      rs.operacoes_demo ? `por ordem; ${R$(rs.escorregamento_rs)} por operação, em ${rs.operacoes_demo} operações · ${rs.perdidas || 0} só na simulação, ${rs.so_na_demo || 0} só na conta` : "medido nas operações com ordens",
       (rs.escorregamento_ticks || 0) > 0.5 ? "neg" : "");
 }
 
@@ -180,7 +179,7 @@ function render() {
     ? "As duas estratégias na mesma conta demo (netting), lado a lado: na mesma ação e do mesmo lado as posições se somam; do lado oposto o ORB pula. Resultado: o ORB pela conta demo; o gap limitado pela simulação, porque a demo não reproduz o leilão da B3 (a conta demo dele aparece ao lado)."
     : esc(ests[SEL]?.descricao || "");
   document.getElementById("topo").innerHTML = sel.map(k => { const st = ests[k]?.status || {};
-      return `<span class="pilula">${chave(k)} ${nome(k)}: <b>${st.modo === "demo" ? "DEMO" : st.modo === "ensaio" ? "ENSAIO" : "—"}</b> · ${esc(st.fase || "—")} · status ${esc(st.atualizado || "—")}</span>`; }).join("") +
+      return `<span class="pilula">${chave(k)} ${nome(k)}: <b>${st.modo === "real" ? "REAL" : st.modo === "demo" ? "DEMO" : st.modo === "ensaio" ? "ENSAIO" : "—"}</b> · ${esc(st.fase || "—")} · status ${esc(st.atualizado || "—")}</span>`; }).join("") +
     `<span class="pilula">Call previsto: ${esc((ests.orb5?.status || ests.gaplim?.status || {}).call || "—")}</span><span class="pilula">Painel gerado: ${new Date(D.gerado).toLocaleString("pt-BR")}</span>`;
   const hb = sa.heartbeat_s || {}, m = sa.memoria_mib;   // memória fixa do container; o watchdog reinicia o terminal acima de 2.400 MiB fora do pregão
   const mem = m ? ` · memória ${m.fixa.toLocaleString("pt-BR")} MiB de ${(m.teto || 3072).toLocaleString("pt-BR")}` : "";
@@ -207,7 +206,12 @@ function render() {
   } else {
     const E = ests[SEL] || {};
     document.getElementById("acum").innerHTML = cartoesEstrategia(E);
-    curva([{nome: E.nome || SEL, cor: COR[SEL], pontos: (E.dias || []).map(d => ({data: d.data, v: d.acumulado}))}]);
+    const cap = E.capital_inicial || 2500, hist = Object.fromEntries((E.simulacao_historico || []).map(h => [h.data, h.rs])), md = Object.fromEntries((E.dias || []).map(d => [d.data, d]));
+    const datas = [...new Set([...Object.keys(hist), ...Object.keys(md)])].sort();
+    let s = cap, c = null;
+    const pSim = [], pConta = [];
+    datas.forEach(dt => { const d = md[dt]; s += (hist[dt] || 0) + (d ? d.rs_sombra : 0); pSim.push({data: dt, v: s}); if (d) c = (c ?? cap) + d.rs; pConta.push({data: dt, v: c}); });
+    curva([{nome: "Simulação (desde 28/10, R$ 5 mil por operação)", cor: COR.total, pontos: pSim}, {nome: medida(E) === "conta real" ? "Conta real" : medida(E), cor: COR.orb5, pontos: pConta}], cap);
     document.getElementById("rot-barras").textContent = "Resultado por dia (R$)";
     barras(E.dias || []);
   }
@@ -217,21 +221,21 @@ function render() {
           Object.entries(mot).sort((p, q) => q[1] - p[1]).map(([t, v]) => `<div class="linha" style="margin-top:6px"><span style="min-width:240px">${esc(t)}</span><b>${v}</b></div>`).join("")
         : `<div class="vazio">as decisões do dia são gravadas depois do call de fechamento</div>`) + `</div>`; }).join("");
   const ops = sel.flatMap(k => (ests[k]?.operacoes || []).map(o => ({...o, k}))).sort((p, q) => p.data < q.data ? 1 : p.data > q.data ? -1 : 0).slice(0, 60);
-  tabela("tab-ops", [["Data"], ...(SEL === "todas" ? [["Estratégia"]] : []), ["Ação"], ["Lado"], ["Modo"], ["Gap", 1], ["Entrada", 1], ["Saída", 1], ["Motivo"], ["Resultado", 1], ["R$ (simulação)", 1], ["R$ (demo)", 1]],
+  tabela("tab-ops", [["Data"], ...(SEL === "todas" ? [["Estratégia"]] : []), ["Ação"], ["Lado"], ["Modo"], ["Gap", 1], ["Entrada", 1], ["Saída", 1], ["Motivo"], ["Resultado", 1], ["R$ (simulação)", 1], ["R$ (conta)", 1]],
     ops.map(o => [o.data, ...(SEL === "todas" ? [`${chave(o.k)}${nome(o.k)}`] : []), esc(o.ativo), o.lado > 0 ? "compra" : "venda", esc(o.modo), pct(o.gap_pct),
       px(o.entrada), px(o.saida), esc(o.motivo), `<span class="${cls(o.liq_pct)}">${pct(o.liq_pct, 3)}</span>`,
-      `<span class="${cls(o.rs_sombra)}">${R$(o.rs_sombra)}</span>`, o.modo !== "demo" ? "—" : o.executada ? `<span class="${cls(o.rs_real)}">${R$(o.rs_real)}</span>` : "não executada"]),
+      `<span class="${cls(o.rs_sombra)}">${R$(o.rs_sombra)}</span>`, !comOrdens(o.modo) ? "—" : o.executada ? `<span class="${cls(o.rs_real)}">${R$(o.rs_real)}</span>` : "não executada"]),
     "nenhuma operação registrada ainda");
   const evs = sel.flatMap(k => ests[k]?.eventos || []).sort((p, q) => p.quando < q.quando ? 1 : p.quando > q.quando ? -1 : 0).slice(0, 60);
   tabela("tab-eventos", [["Quando"], ...(SEL === "todas" ? [["Estratégia"]] : []), ["Tipo"], ["Mensagem"]],
     evs.map(e => [esc(e.quando), ...(SEL === "todas" ? [`${chave(e.estrategia)}${nome(e.estrategia)}`] : []), esc(e.tipo), esc(e.msg)]), "sem eventos");
   document.getElementById("rodape").innerHTML = sel.map(k => { const ref = ests[k]?.referencia || {};
       return `<p>${chave(k)} <b>${nome(k)}</b> — referência do backtest: ${esc(ref.nota || "")} — ${pct(ref.ao_ano_pct || 0, 1)} ao ano${ref.fora_da_amostra_ao_ano_pct == null ? "" : `, ${pct(ref.fora_da_amostra_ao_ano_pct, 1)} fora da amostra`}.</p>`; }).join("") +
-    `<p>"Simulação" é a conta do backtest feita pela EA sobre os dados do dia; no modo DEMO, a diferença para a conta demo mede a demo. Este painel não mostra dados da conta.</p>`;
+    `<p>"Simulação" é a conta do backtest feita pela EA sobre os dados do dia; a diferença para a conta real mede a execução. Resultados em R$ da conta real a partir de 01/12/2026, com capital inicial de R$ 2.500; antes disso, a simulação da conta demo, refeita com R$ 5 mil por operação. O painel não mostra saldo nem número da conta.</p>`;
 }
 
 function escolhe(s) {
-  SEL = ["todas", ...CHAVES].includes(s) ? s : "todas";
+  SEL = "orb5";
   if (location.hash.slice(1) !== SEL) history.replaceState(null, "", "#" + SEL);
   if (DADOS) render();
 }
