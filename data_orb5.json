@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-02T13:03:02Z",
+ "gerado": "2026-12-02T13:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 71
+   "orb5": 72
   },
   "memoria_mib": {
-   "fixa": 1012,
-   "total": 3044,
+   "fixa": 1010,
+   "total": 3043,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.02 10:02:51",
+    "atualizado": "2026.12.02 10:05:51",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -95,6 +95,30 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.02 10:05:01",
+     "tipo": "DECISOES",
+     "msg": "54 ações avaliadas em 4 ms, 0 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.02 10:04:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 54 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.02 10:04:02",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 54 de 76 ações prontas, leitura em 677 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.02 10:03:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 24 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.02 10:03:01",
      "tipo": "AQUECE",
@@ -549,30 +573,6 @@
      "quando": "2026.11.30 10:00:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 18 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.30 09:59:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.30 09:59:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.30 09:58:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.30 09:58:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
