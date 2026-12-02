@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-02T20:42:04Z",
+ "gerado": "2026-12-02T20:45:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 73
+   "orb5": 71
   },
   "memoria_mib": {
    "fixa": 1023,
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.02 17:41:51",
+    "atualizado": "2026.12.02 17:44:51",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (só saídas)",
@@ -28,8 +28,8 @@
     "armadas": 0,
     "abertas": 1,
     "encerradas": 0,
-    "resultado_sombra": 118.78,
-    "resultado_real": 118.81,
+    "resultado_sombra": 107.78,
+    "resultado_real": 107.81,
     "operacoes": [
      {
       "ativo": "ASAI3",
@@ -176,6 +176,18 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.02 17:45:01",
+     "tipo": "ZERADA",
+     "msg": "NATU3: 1100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.02 17:45:01",
+     "tipo": "CANCELADA",
+     "msg": "NATU3 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.02 10:15:39",
      "tipo": "CANCELADA",
@@ -642,18 +654,6 @@
      "quando": "2026.11.30 10:10:04",
      "tipo": "ARMADA",
      "msg": "RADL3 venda 500 ações, gatilho 17.03, limite 17.01, stop 17.76 em ordem separada depois da execução (envio 4147 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.30 10:10:00",
-     "tipo": "FORA",
-     "msg": "B3SA3: a outra estratégia está do lado oposto",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.30 10:05:00",
-     "tipo": "DECISOES",
-     "msg": "52 ações avaliadas em 33 ms, 1 com sinal (ordens enviadas na mesma passada)",
      "estrategia": "orb5"
     }
    ],
