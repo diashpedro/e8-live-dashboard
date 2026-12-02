@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-02T21:03:02Z",
+ "gerado": "2026-12-02T21:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 11
+   "orb5": 12
   },
   "memoria_mib": {
    "fixa": 1023,
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.02 18:02:51",
+    "atualizado": "2026.12.02 18:05:51",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "saída",
+    "fase": "encerrado",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -114,17 +114,17 @@
     ]
    },
    "resumo": {
-    "dias": 1,
-    "operacoes": 0,
-    "operacoes_por_dia": 0.0,
-    "acerto_pct": null,
-    "por_operacao_pct": null,
-    "resultado": 0.0,
+    "dias": 2,
+    "operacoes": 1,
+    "operacoes_por_dia": 0.5,
+    "acerto_pct": 100.0,
+    "por_operacao_pct": 2.238,
+    "resultado": 107.81,
     "maior_queda": 0.0,
     "dias_negativos_seguidos": 0,
-    "escorregamento_ticks": null,
-    "escorregamento_rs": null,
-    "operacoes_demo": 0,
+    "escorregamento_ticks": -0.5,
+    "escorregamento_rs": 5.53,
+    "operacoes_demo": 1,
     "perdidas": 1,
     "so_na_demo": 0
    },
@@ -138,6 +138,16 @@
      "rs_real": 0.0,
      "modo": "real",
      "acumulado": 0.0
+    },
+    {
+     "data": "2026-12-02",
+     "operacoes": 1,
+     "ganhos": 1,
+     "rs": 107.81,
+     "rs_sombra": 102.28,
+     "rs_real": 107.81,
+     "modo": "real",
+     "acumulado": 107.81
     }
    ],
    "operacoes": [
@@ -164,18 +174,49 @@
      "usa_demo": true,
      "rs": 0.0,
      "conta": false
+    },
+    {
+     "data": "2026-12-02",
+     "ativo": "NATU3",
+     "lado": -1,
+     "modo": "real",
+     "gap_pct": 0.45,
+     "vrel": 2.45,
+     "lote": 1100,
+     "entrada": 4.38,
+     "saida": 4.29,
+     "ent_real": 4.38,
+     "saida_real": 4.28,
+     "motivo": "horário",
+     "liq_pct": 2.123,
+     "liq_real_pct": 2.238,
+     "rs_sombra": 102.28,
+     "rs_real": 107.81,
+     "executada": true,
+     "simulada": true,
+     "escorregamento_ticks": -0.5,
+     "usa_demo": true,
+     "rs": 107.81,
+     "conta": true
     }
    ],
    "decisoes_ultimo_dia": {
-    "data": "2026-12-01",
+    "data": "2026-12-02",
     "motivos": {
-     "volume": 60,
-     "volatilidade": 11,
-     "gap pequeno": 3,
-     "ordem recusada": 2
+     "volume": 64,
+     "compra (gap de baixa)": 4,
+     "volatilidade": 5,
+     "venda (gap de alta)": 1,
+     "gap pequeno": 2
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.02 18:05:01",
+     "tipo": "FIM",
+     "msg": "pregão encerrado",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.02 17:45:01",
      "tipo": "ZERADA",
@@ -649,12 +690,6 @@
      "tipo": "DECISOES",
      "msg": "24 ações avaliadas em 4175 ms, 2 com sinal (ordens enviadas na mesma passada)",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.30 10:10:04",
-     "tipo": "ARMADA",
-     "msg": "RADL3 venda 500 ações, gatilho 17.03, limite 17.01, stop 17.76 em ordem separada depois da execução (envio 4147 ms)",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -748,16 +783,23 @@
     "rs": 0.0,
     "orb5": 0.0,
     "acumulado": 0.0
+   },
+   {
+    "data": "2026-12-02",
+    "operacoes": 1,
+    "rs": 107.81,
+    "orb5": 107.81,
+    "acumulado": 107.81
    }
   ],
   "resumo": {
-   "dias": 1,
-   "operacoes": 0,
-   "resultado": 0.0,
+   "dias": 2,
+   "operacoes": 1,
+   "resultado": 107.81,
    "maior_queda": 0.0,
    "dias_negativos_seguidos": 0,
-   "acerto_pct": null,
-   "dias_positivos_pct": 0.0
+   "acerto_pct": 100.0,
+   "dias_positivos_pct": 50.0
   }
  }
 }
