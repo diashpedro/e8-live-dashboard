@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-02T13:15:03Z",
+ "gerado": "2026-12-02T13:18:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 73
+   "orb5": 72
   },
   "memoria_mib": {
    "fixa": 1013,
-   "total": 3045,
+   "total": 3046,
    "teto": 3072
   }
  },
@@ -18,18 +18,18 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.02 10:14:51",
+    "atualizado": "2026.12.02 10:17:51",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 5,
-    "abertas": 0,
+    "armadas": 1,
+    "abertas": 1,
     "encerradas": 0,
-    "resultado_sombra": 0.0,
-    "resultado_real": 52.8,
+    "resultado_sombra": 30.78,
+    "resultado_real": 30.79,
     "operacoes": [
      {
       "ativo": "ASAI3",
@@ -37,7 +37,7 @@
       "gap": -0.0036,
       "vrel": 2.73,
       "rank": 0.737,
-      "estado": "aguardando rompimento",
+      "estado": "cancelada (rompeu o outro lado)",
       "lote": 500,
       "ent": 0.0,
       "stop": 0.0,
@@ -53,7 +53,7 @@
       "gap": -0.01161,
       "vrel": 3.15,
       "rank": 0.882,
-      "estado": "aguardando rompimento",
+      "estado": "cancelada (rompeu o outro lado)",
       "lote": 600,
       "ent": 0.0,
       "stop": 0.0,
@@ -69,7 +69,7 @@
       "gap": -0.01515,
       "vrel": 3.23,
       "rank": 0.645,
-      "estado": "aguardando rompimento",
+      "estado": "cancelada (rompeu o outro lado)",
       "lote": 500,
       "ent": 0.0,
       "stop": 0.0,
@@ -85,10 +85,10 @@
       "gap": 0.00454,
       "vrel": 2.45,
       "rank": 0.947,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 1100,
-      "ent": 0.0,
-      "stop": 0.0,
+      "ent": 4.38,
+      "stop": 4.6,
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
@@ -176,6 +176,12 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.02 10:15:39",
+     "tipo": "CANCELADA",
+     "msg": "SMFT3 -- rompeu o outro lado antes",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.02 10:11:15",
      "tipo": "STOP",
@@ -648,12 +654,6 @@
      "quando": "2026.11.30 10:05:00",
      "tipo": "DECISOES",
      "msg": "52 ações avaliadas em 33 ms, 1 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.11.30 10:05:00",
-     "tipo": "ARMADA",
-     "msg": "MBRF3 venda 500 ações, gatilho 18.41, limite 18.39, stop 19.21 em ordem separada depois da execução (envio 30 ms)",
      "estrategia": "orb5"
     }
    ],
