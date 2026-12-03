@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T21:03:01Z",
+ "gerado": "2026-12-03T21:06:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.03 18:02:53",
+    "atualizado": "2026.12.03 18:05:53",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "saída",
+    "fase": "encerrado",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -82,18 +82,18 @@
     ]
    },
    "resumo": {
-    "dias": 2,
-    "operacoes": 1,
-    "operacoes_por_dia": 0.5,
-    "acerto_pct": 100.0,
-    "por_operacao_pct": 2.238,
-    "resultado": 107.81,
-    "maior_queda": 0.0,
-    "dias_negativos_seguidos": 0,
+    "dias": 3,
+    "operacoes": 3,
+    "operacoes_por_dia": 1.0,
+    "acerto_pct": 33.3,
+    "por_operacao_pct": -0.636,
+    "resultado": -53.03,
+    "maior_queda": -160.84,
+    "dias_negativos_seguidos": 1,
     "escorregamento_ticks": -0.5,
-    "escorregamento_rs": 5.53,
-    "operacoes_demo": 1,
-    "perdidas": 1,
+    "escorregamento_rs": 6.85,
+    "operacoes_demo": 3,
+    "perdidas": 2,
     "so_na_demo": 0
    },
    "dias": [
@@ -116,6 +116,16 @@
      "rs_real": 107.81,
      "modo": "real",
      "acumulado": 107.81
+    },
+    {
+     "data": "2026-12-03",
+     "operacoes": 3,
+     "ganhos": 0,
+     "rs": -160.84,
+     "rs_sombra": 79.75,
+     "rs_real": -160.84,
+     "modo": "real",
+     "acumulado": -53.03
     }
    ],
    "operacoes": [
@@ -166,19 +176,97 @@
      "usa_demo": true,
      "rs": 107.81,
      "conta": true
+    },
+    {
+     "data": "2026-12-03",
+     "ativo": "BRAV3",
+     "lado": -1,
+     "modo": "real",
+     "gap_pct": 0.31,
+     "vrel": 2.067,
+     "lote": 400,
+     "entrada": 12.91,
+     "saida": 12.27,
+     "ent_real": 0.0,
+     "saida_real": 0.0,
+     "motivo": "horário",
+     "liq_pct": 4.95,
+     "liq_real_pct": 0.0,
+     "rs_sombra": 255.62,
+     "rs_real": 0.0,
+     "executada": false,
+     "simulada": true,
+     "escorregamento_ticks": null,
+     "usa_demo": true,
+     "rs": 0.0,
+     "conta": false
+    },
+    {
+     "data": "2026-12-03",
+     "ativo": "COGN3",
+     "lado": 1,
+     "modo": "real",
+     "gap_pct": -1.67,
+     "vrel": 2.232,
+     "lote": 2700,
+     "entrada": 1.83,
+     "saida": 1.81,
+     "ent_real": 1.83,
+     "saida_real": 1.81,
+     "motivo": "horário",
+     "liq_pct": -1.412,
+     "liq_real_pct": -1.139,
+     "rs_sombra": -69.77,
+     "rs_real": -56.26,
+     "executada": true,
+     "simulada": true,
+     "escorregamento_ticks": 0.0,
+     "usa_demo": true,
+     "rs": -56.26,
+     "conta": true
+    },
+    {
+     "data": "2026-12-03",
+     "ativo": "TOTS3",
+     "lado": 1,
+     "modo": "real",
+     "gap_pct": -0.97,
+     "vrel": 2.968,
+     "lote": 100,
+     "entrada": 34.8,
+     "saida": 33.75,
+     "ent_real": 34.79,
+     "saida_real": 33.76,
+     "motivo": "horário",
+     "liq_pct": -3.049,
+     "liq_real_pct": -3.006,
+     "rs_sombra": -106.1,
+     "rs_real": -104.58,
+     "executada": true,
+     "simulada": true,
+     "escorregamento_ticks": -1.0,
+     "usa_demo": true,
+     "rs": -104.58,
+     "conta": true
     }
    ],
    "decisoes_ultimo_dia": {
-    "data": "2026-12-02",
+    "data": "2026-12-03",
     "motivos": {
-     "volume": 64,
-     "compra (gap de baixa)": 4,
-     "volatilidade": 5,
-     "venda (gap de alta)": 1,
-     "gap pequeno": 2
+     "volume": 66,
+     "volatilidade": 4,
+     "ordem recusada": 1,
+     "compra (gap de baixa)": 2,
+     "gap pequeno": 3
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.03 18:05:01",
+     "tipo": "FIM",
+     "msg": "pregão encerrado",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.03 17:45:01",
      "tipo": "ZERADA",
@@ -652,12 +740,6 @@
      "tipo": "REJEITADA",
      "msg": "SMFT3 tentativa 2: retcode 10006 (rejected), envio 96 ms",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 10:10:01",
-     "tipo": "REJEITADA",
-     "msg": "SMFT3 tentativa 1: retcode 10006 (rejected), envio 26 ms",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -758,16 +840,23 @@
     "rs": 107.81,
     "orb5": 107.81,
     "acumulado": 107.81
+   },
+   {
+    "data": "2026-12-03",
+    "operacoes": 3,
+    "rs": -160.84,
+    "orb5": -160.84,
+    "acumulado": -53.03
    }
   ],
   "resumo": {
-   "dias": 2,
-   "operacoes": 1,
-   "resultado": 107.81,
-   "maior_queda": 0.0,
-   "dias_negativos_seguidos": 0,
-   "acerto_pct": 100.0,
-   "dias_positivos_pct": 50.0
+   "dias": 3,
+   "operacoes": 3,
+   "resultado": -53.03,
+   "maior_queda": -160.84,
+   "dias_negativos_seguidos": 1,
+   "acerto_pct": 33.3,
+   "dias_positivos_pct": 33.3
   }
  }
 }
