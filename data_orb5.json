@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T13:18:02Z",
+ "gerado": "2026-12-03T13:21:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
@@ -7,7 +7,7 @@
   },
   "memoria_mib": {
    "fixa": 1011,
-   "total": 3048,
+   "total": 3049,
    "teto": 3072
   }
  },
@@ -18,18 +18,18 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.03 10:17:53",
+    "atualizado": "2026.12.03 10:20:53",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 1,
-    "abertas": 2,
+    "armadas": 0,
+    "abertas": 3,
     "encerradas": 0,
-    "resultado_sombra": -20.98,
-    "resultado_real": -17.6,
+    "resultado_sombra": -43.25,
+    "resultado_real": -43.86,
     "operacoes": [
      {
       "ativo": "BRAV3",
@@ -53,15 +53,15 @@
       "gap": -0.01667,
       "vrel": 2.23,
       "rank": 0.882,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 2700,
-      "ent": 0.0,
-      "stop": 0.0,
+      "ent": 1.83,
+      "stop": 1.74,
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "compra (gap de baixa)",
-      "real": false,
-      "ent_real": 0.0
+      "real": true,
+      "ent_real": 1.83
      },
      {
       "ativo": "TOTS3",
@@ -179,6 +179,12 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.03 10:18:19",
+     "tipo": "STOP",
+     "msg": "COGN3 stop 1.74 (limite 1.72) com 2700 ações nossas",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.03 10:12:19",
      "tipo": "STOP",
@@ -649,12 +655,6 @@
     },
     {
      "quando": "2026.12.01 10:04:31",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 41 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 10:04:01",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 41 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
