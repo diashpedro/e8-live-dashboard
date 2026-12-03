@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-03T13:09:03Z",
+ "gerado": "2026-12-03T13:12:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "orb5": 70
   },
   "memoria_mib": {
-   "fixa": 1017,
-   "total": 3055,
+   "fixa": 1010,
+   "total": 3047,
    "teto": 3072
   }
  },
@@ -18,17 +18,17 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.03 10:08:53",
+    "atualizado": "2026.12.03 10:11:53",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 1,
-    "abertas": 0,
+    "armadas": 2,
+    "abertas": 1,
     "encerradas": 0,
-    "resultado_sombra": 0.0,
+    "resultado_sombra": 9.62,
     "resultado_real": 0.0,
     "operacoes": [
      {
@@ -37,13 +37,45 @@
       "gap": 0.00306,
       "vrel": 2.07,
       "rank": 0.697,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 400,
+      "ent": 12.91,
+      "stop": 13.56,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "ordem recusada",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "COGN3",
+      "lado": 1,
+      "gap": -0.01667,
+      "vrel": 2.23,
+      "rank": 0.882,
+      "estado": "aguardando rompimento",
+      "lote": 2700,
       "ent": 0.0,
       "stop": 0.0,
       "saida": 0.0,
       "liq": 0.0,
-      "motivo": "ordem recusada",
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "TOTS3",
+      "lado": 1,
+      "gap": -0.00971,
+      "vrel": 2.97,
+      "rank": 0.632,
+      "estado": "aguardando rompimento",
+      "lote": 100,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
       "real": false,
       "ent_real": 0.0
      }
@@ -147,6 +179,24 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.03 10:10:04",
+     "tipo": "DECISOES",
+     "msg": "16 ações avaliadas em 3063 ms, 2 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.03 10:10:04",
+     "tipo": "ARMADA",
+     "msg": "TOTS3 compra 100 ações, gatilho 34.80, limite 34.82, stop 33.66 em ordem separada depois da execução (envio 1783 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.03 10:10:02",
+     "tipo": "ARMADA",
+     "msg": "COGN3 compra 2700 ações, gatilho 1.83, limite 1.85, stop 1.74 em ordem separada depois da execução (envio 1181 ms)",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.03 10:05:01",
      "tipo": "DECISOES",
@@ -607,24 +657,6 @@
      "quando": "2026.12.01 10:03:31",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 22 de 76 ações prontas, leitura em 1 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 10:03:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 21 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 10:02:31",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 13 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 10:02:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 13 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
