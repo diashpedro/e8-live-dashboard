@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T20:48:02Z",
+ "gerado": "2026-12-03T20:51:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.03 17:47:53",
+    "atualizado": "2026.12.03 17:50:53",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "saída",
@@ -26,9 +26,9 @@
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
-    "abertas": 3,
-    "encerradas": 0,
-    "resultado_sombra": 121.75,
+    "abertas": 0,
+    "encerradas": 3,
+    "resultado_sombra": 79.75,
     "resultado_real": -160.84,
     "operacoes": [
      {
@@ -37,13 +37,13 @@
       "gap": 0.00306,
       "vrel": 2.07,
       "rank": 0.697,
-      "estado": "aberta",
+      "estado": "encerrada",
       "lote": 400,
       "ent": 12.91,
       "stop": 13.56,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "ordem recusada",
+      "saida": 12.27,
+      "liq": 0.049501,
+      "motivo": "horário",
       "real": false,
       "ent_real": 0.0
      },
@@ -53,13 +53,13 @@
       "gap": -0.01667,
       "vrel": 2.23,
       "rank": 0.882,
-      "estado": "aberta",
+      "estado": "encerrada",
       "lote": 2700,
       "ent": 1.83,
       "stop": 1.74,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "compra (gap de baixa)",
+      "saida": 1.81,
+      "liq": -0.014121,
+      "motivo": "horário",
       "real": true,
       "ent_real": 1.83
      },
@@ -69,13 +69,13 @@
       "gap": -0.00971,
       "vrel": 2.97,
       "rank": 0.632,
-      "estado": "aberta",
+      "estado": "encerrada",
       "lote": 100,
       "ent": 34.8,
       "stop": 33.66,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "compra (gap de baixa)",
+      "saida": 33.75,
+      "liq": -0.030489,
+      "motivo": "horário",
       "real": true,
       "ent_real": 34.79
      }
