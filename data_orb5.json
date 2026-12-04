@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-04T12:30:04Z",
+ "gerado": "2026-12-04T12:33:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 74
+   "orb5": 46
   },
   "memoria_mib": {
-   "fixa": 374,
-   "total": 2325,
+   "fixa": 742,
+   "total": 2862,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.04 09:25:50",
+    "atualizado": "2026.12.04 09:32:47",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
@@ -212,6 +212,24 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.04 09:32:15",
+     "tipo": "DIA",
+     "msg": "pregão 2026.12.04 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.04 09:32:15",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ -53, queda R$ -161, dias negativos seguidos 1, escorregamento: menos de 20 pregões na conta real",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.04 09:32:15",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.04 00:30:48",
      "tipo": "INIT",
@@ -672,24 +690,6 @@
      "quando": "2026.12.02 03:30:55",
      "tipo": "INIT",
      "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática BLOQUEADA",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 18:05:01",
-     "tipo": "FIM",
-     "msg": "pregão encerrado",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 10:15:01",
-     "tipo": "DECISOES",
-     "msg": "1 ações avaliadas em 0 ms, 0 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 10:10:01",
-     "tipo": "DECISOES",
-     "msg": "34 ações avaliadas em 265 ms, 2 com sinal (ordens enviadas na mesma passada)",
      "estrategia": "orb5"
     }
    ],
