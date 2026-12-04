@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-04T13:15:03Z",
+ "gerado": "2026-12-04T13:18:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 46
+   "orb5": 45
   },
   "memoria_mib": {
-   "fixa": 1014,
-   "total": 3067,
+   "fixa": 1013,
+   "total": 3065,
    "teto": 3072
   }
  },
@@ -18,18 +18,18 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.04 10:14:47",
+    "atualizado": "2026.12.04 10:17:47",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 3,
-    "abertas": 0,
+    "armadas": 0,
+    "abertas": 2,
     "encerradas": 0,
-    "resultado_sombra": 0.0,
-    "resultado_real": -52.34,
+    "resultado_sombra": -127.69,
+    "resultado_real": -142.32,
     "operacoes": [
      {
       "ativo": "BPAC11",
@@ -37,7 +37,7 @@
       "gap": -0.00775,
       "vrel": 2.11,
       "rank": 0.671,
-      "estado": "aguardando rompimento",
+      "estado": "cancelada (rompeu o outro lado)",
       "lote": 100,
       "ent": 0.0,
       "stop": 0.0,
@@ -53,10 +53,10 @@
       "gap": -0.01207,
       "vrel": 46.99,
       "rank": 0.658,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 600,
-      "ent": 0.0,
-      "stop": 0.0,
+      "ent": 9.01,
+      "stop": 8.59,
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "compra (gap de baixa)",
@@ -69,10 +69,10 @@
       "gap": -0.00499,
       "vrel": 4.29,
       "rank": 0.868,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 300,
-      "ent": 0.0,
-      "stop": 0.0,
+      "ent": 15.99,
+      "stop": 15.19,
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "compra (gap de baixa)",
