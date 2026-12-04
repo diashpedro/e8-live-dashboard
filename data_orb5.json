@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-04T21:03:02Z",
+ "gerado": "2026-12-04T21:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 45
+   "orb5": 46
   },
   "memoria_mib": {
    "fixa": 1023,
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.04 18:02:47",
+    "atualizado": "2026.12.04 18:05:47",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "saída",
+    "fase": "encerrado",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -82,19 +82,19 @@
     ]
    },
    "resumo": {
-    "dias": 3,
-    "operacoes": 3,
-    "operacoes_por_dia": 1.0,
-    "acerto_pct": 33.3,
-    "por_operacao_pct": -0.636,
-    "resultado": -53.03,
-    "maior_queda": -160.84,
-    "dias_negativos_seguidos": 1,
-    "escorregamento_ticks": -0.5,
-    "escorregamento_rs": 6.85,
-    "operacoes_demo": 3,
+    "dias": 4,
+    "operacoes": 6,
+    "operacoes_por_dia": 1.5,
+    "acerto_pct": 16.7,
+    "por_operacao_pct": -1.169,
+    "resultado": -318.31,
+    "maior_queda": -426.12,
+    "dias_negativos_seguidos": 2,
+    "escorregamento_ticks": -0.4,
+    "escorregamento_rs": 5.02,
+    "operacoes_demo": 5,
     "perdidas": 2,
-    "so_na_demo": 0
+    "so_na_demo": 1
    },
    "dias": [
     {
@@ -126,6 +126,16 @@
      "rs_real": -160.84,
      "modo": "real",
      "acumulado": -53.03
+    },
+    {
+     "data": "2026-12-04",
+     "operacoes": 3,
+     "ganhos": 0,
+     "rs": -265.28,
+     "rs_sombra": -180.2,
+     "rs_real": -265.28,
+     "modo": "real",
+     "acumulado": -318.31
     }
    ],
    "operacoes": [
@@ -248,19 +258,97 @@
      "usa_demo": true,
      "rs": -104.58,
      "conta": true
+    },
+    {
+     "data": "2026-12-04",
+     "ativo": "BPAC11",
+     "lado": 1,
+     "modo": "real",
+     "gap_pct": -0.78,
+     "vrel": 2.111,
+     "lote": 100,
+     "entrada": 0.0,
+     "saida": 0.0,
+     "ent_real": 57.71,
+     "saida_real": 56.84,
+     "motivo": "simulação: cancelada (rompeu o outro lado)",
+     "liq_pct": 0.0,
+     "liq_real_pct": -1.553,
+     "rs_sombra": 0.0,
+     "rs_real": -89.63,
+     "executada": true,
+     "simulada": false,
+     "escorregamento_ticks": null,
+     "usa_demo": true,
+     "rs": -89.63,
+     "conta": true
+    },
+    {
+     "data": "2026-12-04",
+     "ativo": "LREN3",
+     "lado": 1,
+     "modo": "real",
+     "gap_pct": -1.21,
+     "vrel": 46.987,
+     "lote": 600,
+     "entrada": 9.01,
+     "saida": 8.92,
+     "ent_real": 9.0,
+     "saida_real": 8.93,
+     "motivo": "horário",
+     "liq_pct": -0.989,
+     "liq_real_pct": -0.824,
+     "rs_sombra": -53.49,
+     "rs_real": -44.47,
+     "executada": true,
+     "simulada": true,
+     "escorregamento_ticks": -1.0,
+     "usa_demo": true,
+     "rs": -44.47,
+     "conta": true
+    },
+    {
+     "data": "2026-12-04",
+     "ativo": "TEND3",
+     "lado": 1,
+     "modo": "real",
+     "gap_pct": -0.5,
+     "vrel": 4.294,
+     "lote": 300,
+     "entrada": 15.99,
+     "saida": 15.57,
+     "ent_real": 16.01,
+     "saida_real": 15.58,
+     "motivo": "horário",
+     "liq_pct": -2.641,
+     "liq_real_pct": -2.731,
+     "rs_sombra": -126.71,
+     "rs_real": -131.18,
+     "executada": true,
+     "simulada": true,
+     "escorregamento_ticks": 0.5,
+     "usa_demo": true,
+     "rs": -131.18,
+     "conta": true
     }
    ],
    "decisoes_ultimo_dia": {
-    "data": "2026-12-03",
+    "data": "2026-12-04",
     "motivos": {
-     "volume": 66,
-     "volatilidade": 4,
-     "ordem recusada": 1,
-     "compra (gap de baixa)": 2,
-     "gap pequeno": 3
+     "volume": 67,
+     "compra (gap de baixa)": 3,
+     "gap pequeno": 2,
+     "volatilidade": 3,
+     "sem histórico": 1
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.04 18:05:01",
+     "tipo": "FIM",
+     "msg": "pregão encerrado",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.04 17:45:02",
      "tipo": "ZERADA",
@@ -734,12 +822,6 @@
      "tipo": "CANCELADA",
      "msg": "SMFT3 -- rompeu o outro lado antes",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.02 10:11:15",
-     "tipo": "STOP",
-     "msg": "NATU3 stop 4.60 (limite 4.62) com 1100 ações nossas",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -847,16 +929,23 @@
     "rs": -160.84,
     "orb5": -160.84,
     "acumulado": -53.03
+   },
+   {
+    "data": "2026-12-04",
+    "operacoes": 3,
+    "rs": -265.28,
+    "orb5": -265.28,
+    "acumulado": -318.31
    }
   ],
   "resumo": {
-   "dias": 3,
-   "operacoes": 3,
-   "resultado": -53.03,
-   "maior_queda": -160.84,
-   "dias_negativos_seguidos": 1,
-   "acerto_pct": 33.3,
-   "dias_positivos_pct": 33.3
+   "dias": 4,
+   "operacoes": 6,
+   "resultado": -318.31,
+   "maior_queda": -426.12,
+   "dias_negativos_seguidos": 2,
+   "acerto_pct": 16.7,
+   "dias_positivos_pct": 25.0
   }
  }
 }
