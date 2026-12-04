@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-04T20:42:03Z",
+ "gerado": "2026-12-04T20:45:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 106
+   "orb5": 105
   },
   "memoria_mib": {
    "fixa": 1022,
-   "total": 2956,
+   "total": 2957,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.04 17:41:47",
+    "atualizado": "2026.12.04 17:44:47",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (só saídas)",
@@ -28,8 +28,8 @@
     "armadas": 0,
     "abertas": 2,
     "encerradas": 0,
-    "resultado_sombra": -169.69,
-    "resultado_real": -246.29,
+    "resultado_sombra": -175.69,
+    "resultado_real": -260.29,
     "operacoes": [
      {
       "ativo": "BPAC11",
@@ -261,6 +261,30 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.04 17:45:02",
+     "tipo": "ZERADA",
+     "msg": "BPAC11: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.04 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "TEND3 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.04 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "BPAC11 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.04 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "LREN3 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.04 10:11:37",
      "tipo": "STOP",
@@ -715,30 +739,6 @@
      "quando": "2026.12.02 10:10:35",
      "tipo": "CANCELADA",
      "msg": "LREN3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.02 10:10:13",
-     "tipo": "CANCELADA",
-     "msg": "CEAB3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.02 10:10:02",
-     "tipo": "DECISOES",
-     "msg": "22 ações avaliadas em 1013 ms, 5 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.02 10:10:02",
-     "tipo": "ARMADA",
-     "msg": "SMFT3 compra 200 ações, gatilho 21.00, limite 21.02, stop 20.14 em ordem separada depois da execução (envio 77 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.02 10:10:02",
-     "tipo": "ARMADA",
-     "msg": "NATU3 venda 1100 ações, gatilho 4.38, limite 4.36, stop 4.60 em ordem separada depois da execução (envio 326 ms)",
      "estrategia": "orb5"
     }
    ],
