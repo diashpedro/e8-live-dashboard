@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-03T21:57:03Z",
+ "gerado": "2026-12-04T12:00:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 70
+   "orb5": 72
   },
   "memoria_mib": {
-   "fixa": 1023,
-   "total": 2963,
+   "fixa": 358,
+   "total": 2300,
    "teto": 3072
   }
  },
@@ -18,68 +18,19 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.03 18:56:53",
+    "atualizado": "2026.12.04 08:55:50",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "encerrado",
-    "call": "17:55",
+    "fase": "antes da preparação",
+    "call": "16:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
     "abertas": 0,
-    "encerradas": 3,
-    "resultado_sombra": 79.75,
-    "resultado_real": -160.84,
-    "operacoes": [
-     {
-      "ativo": "BRAV3",
-      "lado": -1,
-      "gap": 0.00306,
-      "vrel": 2.07,
-      "rank": 0.697,
-      "estado": "encerrada",
-      "lote": 400,
-      "ent": 12.91,
-      "stop": 13.56,
-      "saida": 12.27,
-      "liq": 0.049501,
-      "motivo": "horário",
-      "real": false,
-      "ent_real": 0.0
-     },
-     {
-      "ativo": "COGN3",
-      "lado": 1,
-      "gap": -0.01667,
-      "vrel": 2.23,
-      "rank": 0.882,
-      "estado": "encerrada",
-      "lote": 2700,
-      "ent": 1.83,
-      "stop": 1.74,
-      "saida": 1.81,
-      "liq": -0.014121,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 1.83
-     },
-     {
-      "ativo": "TOTS3",
-      "lado": 1,
-      "gap": -0.00971,
-      "vrel": 2.97,
-      "rank": 0.632,
-      "estado": "encerrada",
-      "lote": 100,
-      "ent": 34.8,
-      "stop": 33.66,
-      "saida": 33.75,
-      "liq": -0.030489,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 34.79
-     }
-    ]
+    "encerradas": 0,
+    "resultado_sombra": 0.0,
+    "resultado_real": 0.0,
+    "operacoes": []
    },
    "resumo": {
     "dias": 3,
@@ -261,6 +212,12 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.04 00:30:48",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.03 18:05:01",
      "tipo": "FIM",
@@ -733,12 +690,6 @@
      "quando": "2026.12.01 10:10:01",
      "tipo": "DECISOES",
      "msg": "34 ações avaliadas em 265 ms, 2 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.01 10:10:01",
-     "tipo": "REJEITADA",
-     "msg": "SMFT3 tentativa 2: retcode 10006 (rejected), envio 96 ms",
      "estrategia": "orb5"
     }
    ],
