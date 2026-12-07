@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-04T21:57:02Z",
+ "gerado": "2026-12-07T12:00:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 45
+   "orb5": 75
   },
   "memoria_mib": {
-   "fixa": 1023,
-   "total": 2957,
+   "fixa": 375,
+   "total": 2395,
    "teto": 3072
   }
  },
@@ -18,68 +18,19 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.04 18:56:47",
+    "atualizado": "2026.12.07 08:55:48",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "encerrado",
-    "call": "17:55",
+    "fase": "antes da preparação",
+    "call": "16:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
     "abertas": 0,
-    "encerradas": 2,
-    "resultado_sombra": -180.19,
-    "resultado_real": -265.29,
-    "operacoes": [
-     {
-      "ativo": "BPAC11",
-      "lado": 1,
-      "gap": -0.00775,
-      "vrel": 2.11,
-      "rank": 0.671,
-      "estado": "cancelada (rompeu o outro lado)",
-      "lote": 100,
-      "ent": 0.0,
-      "stop": 0.0,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "compra (gap de baixa)",
-      "real": true,
-      "ent_real": 57.71
-     },
-     {
-      "ativo": "LREN3",
-      "lado": 1,
-      "gap": -0.01207,
-      "vrel": 46.99,
-      "rank": 0.658,
-      "estado": "encerrada",
-      "lote": 600,
-      "ent": 9.01,
-      "stop": 8.59,
-      "saida": 8.92,
-      "liq": -0.009894,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 9.0
-     },
-     {
-      "ativo": "TEND3",
-      "lado": 1,
-      "gap": -0.00499,
-      "vrel": 4.29,
-      "rank": 0.868,
-      "estado": "encerrada",
-      "lote": 300,
-      "ent": 15.99,
-      "stop": 15.19,
-      "saida": 15.57,
-      "liq": -0.026414,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 16.01
-     }
-    ]
+    "encerradas": 0,
+    "resultado_sombra": 0.0,
+    "resultado_real": 0.0,
+    "operacoes": []
    },
    "resumo": {
     "dias": 4,
@@ -343,6 +294,24 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.07 00:30:46",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.06 03:30:56",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática BLOQUEADA",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.05 00:30:45",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.04 18:05:01",
      "tipo": "FIM",
@@ -803,24 +772,6 @@
      "quando": "2026.12.02 18:05:01",
      "tipo": "FIM",
      "msg": "pregão encerrado",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.02 17:45:01",
-     "tipo": "ZERADA",
-     "msg": "NATU3: 1100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.02 17:45:01",
-     "tipo": "CANCELADA",
-     "msg": "NATU3 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.02 10:15:39",
-     "tipo": "CANCELADA",
-     "msg": "SMFT3 -- rompeu o outro lado antes",
      "estrategia": "orb5"
     }
    ],
