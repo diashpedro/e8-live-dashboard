@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-07T13:09:03Z",
+ "gerado": "2026-12-07T13:12:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 75
+   "orb5": 76
   },
   "memoria_mib": {
    "fixa": 1035,
@@ -18,19 +18,52 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.07 10:08:50",
+    "atualizado": "2026.12.07 10:11:50",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 0,
+    "armadas": 2,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
     "resultado_real": 0.0,
-    "operacoes": []
+    "operacoes": [
+     {
+      "ativo": "HAPV3",
+      "lado": -1,
+      "gap": 0.00543,
+      "vrel": 2.23,
+      "rank": 0.974,
+      "estado": "aguardando rompimento",
+      "lote": 0,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "garantia insuficiente",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "POMO4",
+      "lado": -1,
+      "gap": 0.01266,
+      "vrel": 2.8,
+      "rank": 0.711,
+      "estado": "aguardando rompimento",
+      "lote": 0,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "garantia insuficiente",
+      "real": false,
+      "ent_real": 0.0
+     }
+    ]
    },
    "resumo": {
     "dias": 4,
@@ -294,6 +327,24 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.07 10:10:00",
+     "tipo": "DECISOES",
+     "msg": "24 ações avaliadas em 90 ms, 2 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.07 10:10:00",
+     "tipo": "GARANTIA",
+     "msg": "POMO4 fora: margem prevista R$ 5 > patrimônio (oculto)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.07 10:10:00",
+     "tipo": "GARANTIA",
+     "msg": "HAPV3 fora: margem prevista R$ 5 > patrimônio (oculto)",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.07 10:05:00",
      "tipo": "DECISOES",
@@ -754,24 +805,6 @@
      "quando": "2026.12.03 10:10:02",
      "tipo": "ARMADA",
      "msg": "COGN3 compra 2700 ações, gatilho 1.83, limite 1.85, stop 1.74 em ordem separada depois da execução (envio 1181 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.03 10:05:01",
-     "tipo": "DECISOES",
-     "msg": "60 ações avaliadas em 462 ms, 1 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.03 10:05:01",
-     "tipo": "REJEITADA",
-     "msg": "BRAV3 tentativa 2: retcode 10006 (rejected), envio 322 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.03 10:05:01",
-     "tipo": "REJEITADA",
-     "msg": "BRAV3 tentativa 1: retcode 10006 (rejected), envio 127 ms",
      "estrategia": "orb5"
     }
    ],
