@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-08T13:03:02Z",
+ "gerado": "2026-12-08T13:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 9
+   "orb5": 69
   },
   "memoria_mib": {
-   "fixa": 1031,
-   "total": 3063,
+   "fixa": 1027,
+   "total": 3059,
    "teto": 3072
   }
  },
@@ -18,19 +18,52 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.08 10:02:54",
+    "atualizado": "2026.12.08 10:05:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 0,
+    "armadas": 2,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
     "resultado_real": 0.0,
-    "operacoes": []
+    "operacoes": [
+     {
+      "ativo": "BBDC4",
+      "lado": 1,
+      "gap": -0.01068,
+      "vrel": 5.72,
+      "rank": 0.605,
+      "estado": "aguardando rompimento",
+      "lote": 400,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "VIVA3",
+      "lado": 1,
+      "gap": -0.00666,
+      "vrel": 2.13,
+      "rank": 0.632,
+      "estado": "aguardando rompimento",
+      "lote": 300,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     }
+    ]
    },
    "resumo": {
     "dias": 5,
@@ -326,6 +359,42 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.08 10:05:00",
+     "tipo": "DECISOES",
+     "msg": "40 ações avaliadas em 143 ms, 2 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:05:00",
+     "tipo": "ARMADA",
+     "msg": "VIVA3 compra 300 ações, gatilho 14.93, limite 14.95, stop 14.43 em ordem separada depois da execução (envio 34 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:05:00",
+     "tipo": "ARMADA",
+     "msg": "BBDC4 compra 400 ações, gatilho 13.91, limite 13.93, stop 13.42 em ordem separada depois da execução (envio 103 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:04:32",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 40 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:04:02",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 40 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:03:32",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 5 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.08 10:03:02",
      "tipo": "AQUECE",
@@ -768,42 +837,6 @@
      "quando": "2026.12.04 10:05:01",
      "tipo": "DECISOES",
      "msg": "61 ações avaliadas em 0 ms, 0 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:04:31",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 61 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:04:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 61 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:03:31",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 11 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:03:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 10 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:02:31",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 10 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:02:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 10 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
