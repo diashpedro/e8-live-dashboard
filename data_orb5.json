@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-08T15:57:02Z",
+ "gerado": "2026-12-08T16:00:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 8
+   "orb5": 9
   },
   "memoria_mib": {
    "fixa": 1036,
-   "total": 3004,
+   "total": 3005,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.08 12:56:54",
+    "atualizado": "2026.12.08 12:59:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -28,8 +28,8 @@
     "armadas": 1,
     "abertas": 8,
     "encerradas": 0,
-    "resultado_sombra": -396.65,
-    "resultado_real": -391.56,
+    "resultado_sombra": -488.65,
+    "resultado_real": -483.54,
     "operacoes": [
      {
       "ativo": "ASAI3",
@@ -584,6 +584,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.08 12:58:54",
+     "tipo": "CANCELADA",
+     "msg": "DIRR3 -- rompeu o outro lado antes",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.08 10:33:12",
      "tipo": "CANCELADA",
      "msg": "COGN3 -- rompeu o outro lado antes",
@@ -1053,12 +1059,6 @@
     },
     {
      "quando": "2026.12.07 10:00:02",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 09:59:32",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
