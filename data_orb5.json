@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-08T13:12:02Z",
+ "gerado": "2026-12-08T13:15:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 68
+   "orb5": 69
   },
   "memoria_mib": {
-   "fixa": 1028,
-   "total": 3060,
+   "fixa": 1029,
+   "total": 3061,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.08 10:11:54",
+    "atualizado": "2026.12.08 10:14:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -28,8 +28,8 @@
     "armadas": 1,
     "abertas": 1,
     "encerradas": 0,
-    "resultado_sombra": 29.44,
-    "resultado_real": 29.43,
+    "resultado_sombra": 85.44,
+    "resultado_real": 85.42,
     "operacoes": [
      {
       "ativo": "BBDC4",
@@ -359,6 +359,96 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "DECISOES",
+     "msg": "31 ações avaliadas em 1367 ms, 14 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "TOTS3 compra 200 ações, gatilho 32.63, limite 32.65, stop 31.43 em ordem separada depois da execução (envio 155 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "SMFT3 compra 300 ações, gatilho 19.46, limite 19.48, stop 18.61 em ordem separada depois da execução (envio 112 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "RENT3 compra 200 ações, gatilho 27.80, limite 27.82, stop 26.56 em ordem separada depois da execução (envio 64 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "NATU3 compra 1200 ações, gatilho 4.23, limite 4.25, stop 4.02 em ordem separada depois da execução (envio 35 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "MRVE3 compra 900 ações, gatilho 5.39, limite 5.41, stop 5.12 em ordem separada depois da execução (envio 61 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "HAPV3 compra 700 ações, gatilho 7.35, limite 7.37, stop 6.98 em ordem separada depois da execução (envio 63 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "DIRR3 compra 600 ações, gatilho 8.94, limite 8.96, stop 8.53 em ordem separada depois da execução (envio 36 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "CYRE3 compra 200 ações, gatilho 20.01, limite 20.03, stop 19.01 em ordem separada depois da execução (envio 37 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "CSAN3 compra 1400 ações, gatilho 3.64, limite 3.66, stop 3.46 em ordem separada depois da execução (envio 41 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "COGN3 compra 2800 ações, gatilho 1.81, limite 1.83, stop 1.72 em ordem separada depois da execução (envio 39 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:01",
+     "tipo": "ARMADA",
+     "msg": "CEAB3 compra 600 ações, gatilho 7.89, limite 7.91, stop 7.50 em ordem separada depois da execução (envio 90 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:00",
+     "tipo": "ARMADA",
+     "msg": "BPAC11 compra 100 ações, gatilho 54.38, limite 54.40, stop 52.30 em ordem separada depois da execução (envio 175 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:00",
+     "tipo": "ARMADA",
+     "msg": "B3SA3 compra 300 ações, gatilho 15.36, limite 15.38, stop 14.70 em ordem separada depois da execução (envio 247 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:00",
+     "tipo": "ARMADA",
+     "msg": "ASAI3 compra 500 ações, gatilho 10.38, limite 10.40, stop 9.96 em ordem separada depois da execução (envio 125 ms)",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.08 10:10:00",
      "tipo": "DECISOES",
@@ -747,96 +837,6 @@
      "quando": "2026.12.07 00:30:46",
      "tipo": "INIT",
      "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.06 03:30:56",
-     "tipo": "INIT",
-     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática BLOQUEADA",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.05 00:30:45",
-     "tipo": "INIT",
-     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 18:05:01",
-     "tipo": "FIM",
-     "msg": "pregão encerrado",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 17:45:02",
-     "tipo": "ZERADA",
-     "msg": "TEND3: 300 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 17:45:02",
-     "tipo": "ZERADA",
-     "msg": "LREN3: 600 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 17:45:02",
-     "tipo": "ZERADA",
-     "msg": "BPAC11: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 17:45:02",
-     "tipo": "CANCELADA",
-     "msg": "TEND3 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 17:45:02",
-     "tipo": "CANCELADA",
-     "msg": "BPAC11 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 17:45:02",
-     "tipo": "CANCELADA",
-     "msg": "LREN3 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:11:37",
-     "tipo": "STOP",
-     "msg": "LREN3 stop 8.58 (limite 8.56) com 600 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:11:31",
-     "tipo": "STOP",
-     "msg": "BPAC11 stop 55.62 (limite 55.60) com 100 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:10:39",
-     "tipo": "STOP",
-     "msg": "TEND3 stop 15.21 (limite 15.19) com 300 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:10:01",
-     "tipo": "DECISOES",
-     "msg": "15 ações avaliadas em 173 ms, 3 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:10:01",
-     "tipo": "ARMADA",
-     "msg": "TEND3 compra 300 ações, gatilho 15.99, limite 16.01, stop 15.19 em ordem separada depois da execução (envio 39 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:10:01",
-     "tipo": "ARMADA",
-     "msg": "LREN3 compra 600 ações, gatilho 9.01, limite 9.03, stop 8.59 em ordem separada depois da execução (envio 42 ms)",
      "estrategia": "orb5"
     }
    ],
