@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-08T13:15:02Z",
+ "gerado": "2026-12-08T13:18:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "orb5": 69
   },
   "memoria_mib": {
-   "fixa": 1029,
-   "total": 3061,
+   "fixa": 1030,
+   "total": 3062,
    "teto": 3072
   }
  },
@@ -18,19 +18,51 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.08 10:14:54",
+    "atualizado": "2026.12.08 10:17:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 1,
+    "armadas": 15,
     "abertas": 1,
     "encerradas": 0,
-    "resultado_sombra": 85.44,
-    "resultado_real": 85.42,
+    "resultado_sombra": 73.44,
+    "resultado_real": -203.6,
     "operacoes": [
+     {
+      "ativo": "ASAI3",
+      "lado": 1,
+      "gap": -0.03045,
+      "vrel": 2.93,
+      "rank": 0.711,
+      "estado": "aguardando rompimento",
+      "lote": 500,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": true,
+      "ent_real": 10.38
+     },
+     {
+      "ativo": "B3SA3",
+      "lado": 1,
+      "gap": -0.02505,
+      "vrel": 2.7,
+      "rank": 0.75,
+      "estado": "aguardando rompimento",
+      "lote": 300,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": true,
+      "ent_real": 15.35
+     },
      {
       "ativo": "BBDC4",
       "lado": 1,
@@ -46,6 +78,198 @@
       "motivo": "compra (gap de baixa)",
       "real": true,
       "ent_real": 13.91
+     },
+     {
+      "ativo": "BPAC11",
+      "lado": 1,
+      "gap": -0.02083,
+      "vrel": 3.49,
+      "rank": 0.697,
+      "estado": "aguardando rompimento",
+      "lote": 100,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": true,
+      "ent_real": 54.38
+     },
+     {
+      "ativo": "CEAB3",
+      "lado": 1,
+      "gap": -0.02396,
+      "vrel": 5.76,
+      "rank": 0.895,
+      "estado": "aguardando rompimento",
+      "lote": 600,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "COGN3",
+      "lado": 1,
+      "gap": -0.01676,
+      "vrel": 4.02,
+      "rank": 0.855,
+      "estado": "aguardando rompimento",
+      "lote": 2800,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "CSAN3",
+      "lado": 1,
+      "gap": -0.03774,
+      "vrel": 2.32,
+      "rank": 0.908,
+      "estado": "aguardando rompimento",
+      "lote": 1400,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": true,
+      "ent_real": 3.64
+     },
+     {
+      "ativo": "CYRE3",
+      "lado": 1,
+      "gap": -0.02559,
+      "vrel": 3.48,
+      "rank": 0.842,
+      "estado": "aguardando rompimento",
+      "lote": 200,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": true,
+      "ent_real": 20.01
+     },
+     {
+      "ativo": "DIRR3",
+      "lado": 1,
+      "gap": -0.01371,
+      "vrel": 9.73,
+      "rank": 0.684,
+      "estado": "aguardando rompimento",
+      "lote": 600,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "HAPV3",
+      "lado": 1,
+      "gap": -0.01366,
+      "vrel": 3.36,
+      "rank": 0.974,
+      "estado": "aguardando rompimento",
+      "lote": 700,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "MRVE3",
+      "lado": 1,
+      "gap": -0.02597,
+      "vrel": 2.43,
+      "rank": 0.987,
+      "estado": "aguardando rompimento",
+      "lote": 900,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "NATU3",
+      "lado": 1,
+      "gap": -0.02108,
+      "vrel": 3.38,
+      "rank": 0.961,
+      "estado": "aguardando rompimento",
+      "lote": 1200,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": true,
+      "ent_real": 4.23
+     },
+     {
+      "ativo": "RENT3",
+      "lado": 1,
+      "gap": -0.01991,
+      "vrel": 3.51,
+      "rank": 0.882,
+      "estado": "aguardando rompimento",
+      "lote": 200,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": true,
+      "ent_real": 27.79
+     },
+     {
+      "ativo": "SMFT3",
+      "lado": 1,
+      "gap": -0.02038,
+      "vrel": 2.89,
+      "rank": 0.789,
+      "estado": "aguardando rompimento",
+      "lote": 300,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "TOTS3",
+      "lado": 1,
+      "gap": -0.02,
+      "vrel": 4.64,
+      "rank": 0.671,
+      "estado": "aguardando rompimento",
+      "lote": 200,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
      },
      {
       "ativo": "VIVA3",
@@ -359,6 +583,54 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.08 10:16:54",
+     "tipo": "CANCELADA",
+     "msg": "HAPV3 -- rompeu o outro lado antes",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:16:20",
+     "tipo": "STOP",
+     "msg": "CSAN3 stop 3.46 (limite 3.44) com 1400 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:16:04",
+     "tipo": "STOP",
+     "msg": "CYRE3 stop 19.01 (limite 18.99) com 200 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:16:00",
+     "tipo": "STOP",
+     "msg": "NATU3 stop 4.02 (limite 4.00) com 1200 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:26",
+     "tipo": "STOP",
+     "msg": "ASAI3 stop 9.96 (limite 9.94) com 500 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:22",
+     "tipo": "STOP",
+     "msg": "RENT3 stop 26.55 (limite 26.53) com 200 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:18",
+     "tipo": "STOP",
+     "msg": "B3SA3 stop 14.69 (limite 14.67) com 300 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.08 10:15:08",
+     "tipo": "STOP",
+     "msg": "BPAC11 stop 52.30 (limite 52.28) com 100 ações nossas",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.08 10:15:01",
      "tipo": "DECISOES",
@@ -789,54 +1061,6 @@
      "quando": "2026.12.07 09:56:32",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 09:56:02",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 09:55:32",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 09:55:18",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 16590 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 09:31:47",
-     "tipo": "DIA",
-     "msg": "pregão 2026.12.07 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 09:31:47",
-     "tipo": "TRAVAS",
-     "msg": "acumulado R$ -318, queda R$ -426, dias negativos seguidos 2, escorregamento: menos de 20 pregões na conta real",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 09:31:47",
-     "tipo": "CALL",
-     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 09:31:47",
-     "tipo": "FECHAMENTO",
-     "msg": "26 ações: o pregão anterior ficou fora da regra (abertura depois das 10h10)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 00:30:46",
-     "tipo": "INIT",
-     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
      "estrategia": "orb5"
     }
    ],
