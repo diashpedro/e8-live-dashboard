@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-08T13:06:03Z",
+ "gerado": "2026-12-08T13:09:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "orb5": 69
   },
   "memoria_mib": {
-   "fixa": 1027,
-   "total": 3059,
+   "fixa": 1028,
+   "total": 3060,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.08 10:05:54",
+    "atualizado": "2026.12.08 10:08:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -29,7 +29,7 @@
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
-    "resultado_real": 0.0,
+    "resultado_real": 13.44,
     "operacoes": [
      {
       "ativo": "BBDC4",
@@ -44,8 +44,8 @@
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "compra (gap de baixa)",
-      "real": false,
-      "ent_real": 0.0
+      "real": true,
+      "ent_real": 13.91
      },
      {
       "ativo": "VIVA3",
@@ -359,6 +359,12 @@
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.08 10:07:12",
+     "tipo": "STOP",
+     "msg": "BBDC4 stop 13.42 (limite 13.40) com 400 ações nossas",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.08 10:05:00",
      "tipo": "DECISOES",
@@ -831,12 +837,6 @@
      "quando": "2026.12.04 10:10:01",
      "tipo": "ARMADA",
      "msg": "BPAC11 compra 100 ações, gatilho 57.69, limite 57.71, stop 55.60 em ordem separada depois da execução (envio 86 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.04 10:05:01",
-     "tipo": "DECISOES",
-     "msg": "61 ações avaliadas em 0 ms, 0 com sinal (ordens enviadas na mesma passada)",
      "estrategia": "orb5"
     }
    ],
