@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-09T12:30:03Z",
+ "gerado": "2026-12-09T12:33:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 75
+   "orb5": 70
   },
   "memoria_mib": {
-   "fixa": 400,
-   "total": 2446,
+   "fixa": 758,
+   "total": 2831,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.09 09:25:49",
+    "atualizado": "2026.12.09 09:32:52",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
@@ -529,6 +529,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.09 09:31:50",
+     "tipo": "DIA",
+     "msg": "pregão 2026.12.09 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.09 09:31:50",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ -499, queda R$ -607, dias negativos seguidos 1, escorregamento: menos de 20 pregões na conta real",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.09 09:31:50",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.09 03:30:47",
      "tipo": "INIT",
      "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática BLOQUEADA",
@@ -988,24 +1006,6 @@
      "quando": "2026.12.08 09:31:51",
      "tipo": "TRAVAS",
      "msg": "acumulado R$ -318, queda R$ -426, dias negativos seguidos 0, escorregamento: menos de 20 pregões na conta real",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 09:31:51",
-     "tipo": "CALL",
-     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 03:30:42",
-     "tipo": "INIT",
-     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática BLOQUEADA",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.07 20:57:52",
-     "tipo": "FIM",
-     "msg": "pregão encerrado",
      "estrategia": "orb5"
     }
    ],
