@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-10T12:54:02Z",
+ "gerado": "2026-12-10T12:57:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 61
+   "orb5": 60
   },
   "memoria_mib": {
    "fixa": 751,
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.10 09:53:32",
+    "atualizado": "2026.12.10 09:56:32",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pré-abertura",
@@ -529,6 +529,36 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.10 09:57:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:56:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:56:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:55:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:55:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.10 09:32:00",
      "tipo": "DIA",
      "msg": "pregão 2026.12.10 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
@@ -976,36 +1006,6 @@
      "quando": "2026.12.08 10:15:01",
      "tipo": "ARMADA",
      "msg": "DIRR3 compra 600 ações, gatilho 8.94, limite 8.96, stop 8.53 em ordem separada depois da execução (envio 36 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "CYRE3 compra 200 ações, gatilho 20.01, limite 20.03, stop 19.01 em ordem separada depois da execução (envio 37 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "CSAN3 compra 1400 ações, gatilho 3.64, limite 3.66, stop 3.46 em ordem separada depois da execução (envio 41 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "COGN3 compra 2800 ações, gatilho 1.81, limite 1.83, stop 1.72 em ordem separada depois da execução (envio 39 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "CEAB3 compra 600 ações, gatilho 7.89, limite 7.91, stop 7.50 em ordem separada depois da execução (envio 90 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:00",
-     "tipo": "ARMADA",
-     "msg": "BPAC11 compra 100 ações, gatilho 54.38, limite 54.40, stop 52.30 em ordem separada depois da execução (envio 175 ms)",
      "estrategia": "orb5"
     }
    ],
