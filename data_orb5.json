@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-10T12:30:02Z",
+ "gerado": "2026-12-10T12:33:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 79
+   "orb5": 61
   },
   "memoria_mib": {
-   "fixa": 397,
-   "total": 2366,
+   "fixa": 748,
+   "total": 2793,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.10 09:25:44",
+    "atualizado": "2026.12.10 09:33:02",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
@@ -529,6 +529,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.10 09:32:00",
+     "tipo": "DIA",
+     "msg": "pregão 2026.12.10 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:32:00",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ -499, queda R$ -607, dias negativos seguidos 1, escorregamento: menos de 20 pregões na conta real",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:32:00",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.10 00:30:42",
      "tipo": "INIT",
      "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
@@ -988,24 +1006,6 @@
      "quando": "2026.12.08 10:15:00",
      "tipo": "ARMADA",
      "msg": "BPAC11 compra 100 ações, gatilho 54.38, limite 54.40, stop 52.30 em ordem separada depois da execução (envio 175 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:00",
-     "tipo": "ARMADA",
-     "msg": "B3SA3 compra 300 ações, gatilho 15.36, limite 15.38, stop 14.70 em ordem separada depois da execução (envio 247 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:00",
-     "tipo": "ARMADA",
-     "msg": "ASAI3 compra 500 ações, gatilho 10.38, limite 10.40, stop 9.96 em ordem separada depois da execução (envio 125 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:10:00",
-     "tipo": "DECISOES",
-     "msg": "5 ações avaliadas em 0 ms, 0 com sinal (ordens enviadas na mesma passada)",
      "estrategia": "orb5"
     }
    ],
