@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-10T13:00:06Z",
+ "gerado": "2026-12-10T13:03:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 124
+   "orb5": 61
   },
   "memoria_mib": {
-   "fixa": 769,
-   "total": 2814,
+   "fixa": 1017,
+   "total": 3058,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.10 10:00:02",
+    "atualizado": "2026.12.10 10:02:32",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -529,6 +529,42 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.10 10:03:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 25 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:02:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 16 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:02:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 14 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:01:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 14 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:01:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 4 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:00:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 2 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.10 10:00:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 1 de 76 ações prontas, leitura em 0 ms",
@@ -970,42 +1006,6 @@
      "quando": "2026.12.08 10:16:00",
      "tipo": "STOP",
      "msg": "NATU3 stop 4.02 (limite 4.00) com 1200 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:26",
-     "tipo": "STOP",
-     "msg": "ASAI3 stop 9.96 (limite 9.94) com 500 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:22",
-     "tipo": "STOP",
-     "msg": "RENT3 stop 26.55 (limite 26.53) com 200 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:18",
-     "tipo": "STOP",
-     "msg": "B3SA3 stop 14.69 (limite 14.67) com 300 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:08",
-     "tipo": "STOP",
-     "msg": "BPAC11 stop 52.30 (limite 52.28) com 100 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "DECISOES",
-     "msg": "31 ações avaliadas em 1367 ms, 14 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "TOTS3 compra 200 ações, gatilho 32.63, limite 32.65, stop 31.43 em ordem separada depois da execução (envio 155 ms)",
      "estrategia": "orb5"
     }
    ],
