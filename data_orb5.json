@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-10T13:03:03Z",
+ "gerado": "2026-12-10T13:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "orb5": 61
   },
   "memoria_mib": {
-   "fixa": 1017,
-   "total": 3058,
+   "fixa": 1019,
+   "total": 3060,
    "teto": 3072
   }
  },
@@ -18,19 +18,52 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.10 10:02:32",
+    "atualizado": "2026.12.10 10:05:32",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 0,
+    "armadas": 2,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
     "resultado_real": 0.0,
-    "operacoes": []
+    "operacoes": [
+     {
+      "ativo": "CEAB3",
+      "lado": 1,
+      "gap": -0.01277,
+      "vrel": 2.37,
+      "rank": 0.895,
+      "estado": "aguardando rompimento",
+      "lote": 600,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "POMO4",
+      "lado": 1,
+      "gap": -0.00328,
+      "vrel": 3.68,
+      "rank": 0.789,
+      "estado": "aguardando rompimento",
+      "lote": 1600,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     }
+    ]
    },
    "resumo": {
     "dias": 6,
@@ -529,6 +562,42 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.10 10:05:00",
+     "tipo": "DECISOES",
+     "msg": "53 ações avaliadas em 271 ms, 2 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:05:00",
+     "tipo": "ARMADA",
+     "msg": "POMO4 compra 1600 ações, gatilho 3.05, limite 3.07, stop 2.90 em ordem separada depois da execução (envio 161 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:05:00",
+     "tipo": "ARMADA",
+     "msg": "CEAB3 compra 600 ações, gatilho 7.74, limite 7.76, stop 7.35 em ordem separada depois da execução (envio 101 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:04:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 53 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:04:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 53 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 10:03:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 27 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.10 10:03:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 25 de 76 ações prontas, leitura em 0 ms",
@@ -970,42 +1039,6 @@
      "quando": "2026.12.08 10:26:26",
      "tipo": "CANCELADA",
      "msg": "CEAB3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:24:04",
-     "tipo": "CANCELADA",
-     "msg": "TOTS3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:22:44",
-     "tipo": "CANCELADA",
-     "msg": "SMFT3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:16:54",
-     "tipo": "CANCELADA",
-     "msg": "HAPV3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:16:20",
-     "tipo": "STOP",
-     "msg": "CSAN3 stop 3.46 (limite 3.44) com 1400 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:16:04",
-     "tipo": "STOP",
-     "msg": "CYRE3 stop 19.01 (limite 18.99) com 200 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:16:00",
-     "tipo": "STOP",
-     "msg": "NATU3 stop 4.02 (limite 4.00) com 1200 ações nossas",
      "estrategia": "orb5"
     }
    ],
