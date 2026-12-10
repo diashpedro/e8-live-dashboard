@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-10T12:57:02Z",
+ "gerado": "2026-12-10T13:00:06Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 60
+   "orb5": 124
   },
   "memoria_mib": {
-   "fixa": 751,
-   "total": 2795,
+   "fixa": 769,
+   "total": 2814,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.10 09:56:32",
+    "atualizado": "2026.12.10 10:00:02",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "pré-abertura",
+    "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -529,6 +529,42 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.10 10:00:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 1 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:59:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:59:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:58:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:58:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.10 09:57:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.10 09:57:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
@@ -970,42 +1006,6 @@
      "quando": "2026.12.08 10:15:01",
      "tipo": "ARMADA",
      "msg": "TOTS3 compra 200 ações, gatilho 32.63, limite 32.65, stop 31.43 em ordem separada depois da execução (envio 155 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "SMFT3 compra 300 ações, gatilho 19.46, limite 19.48, stop 18.61 em ordem separada depois da execução (envio 112 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "RENT3 compra 200 ações, gatilho 27.80, limite 27.82, stop 26.56 em ordem separada depois da execução (envio 64 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "NATU3 compra 1200 ações, gatilho 4.23, limite 4.25, stop 4.02 em ordem separada depois da execução (envio 35 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "MRVE3 compra 900 ações, gatilho 5.39, limite 5.41, stop 5.12 em ordem separada depois da execução (envio 61 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "HAPV3 compra 700 ações, gatilho 7.35, limite 7.37, stop 6.98 em ordem separada depois da execução (envio 63 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 10:15:01",
-     "tipo": "ARMADA",
-     "msg": "DIRR3 compra 600 ações, gatilho 8.94, limite 8.96, stop 8.53 em ordem separada depois da execução (envio 36 ms)",
      "estrategia": "orb5"
     }
    ],
