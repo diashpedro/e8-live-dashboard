@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-11T13:21:02Z",
+ "gerado": "2026-12-11T13:24:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "orb5": 69
   },
   "memoria_mib": {
-   "fixa": 1030,
+   "fixa": 1031,
    "total": 3045,
    "teto": 3072
   }
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.11 10:20:54",
+    "atualizado": "2026.12.11 10:23:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -28,8 +28,8 @@
     "armadas": 5,
     "abertas": 5,
     "encerradas": 0,
-    "resultado_sombra": -98.08,
-    "resultado_real": -96.1,
+    "resultado_sombra": -173.08,
+    "resultado_real": -167.2,
     "operacoes": [
      {
       "ativo": "AZZA3",
@@ -60,8 +60,8 @@
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
-      "real": false,
-      "ent_real": 0.0
+      "real": true,
+      "ent_real": 15.12
      },
      {
       "ativo": "BBDC4",
@@ -706,6 +706,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.11 10:22:42",
+     "tipo": "STOP",
+     "msg": "B3SA3 stop 15.73 (limite 15.75) com 300 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.11 10:18:26",
      "tipo": "CANCELADA",
      "msg": "CYRE3 -- rompeu o outro lado antes",
@@ -1177,12 +1183,6 @@
      "quando": "2026.12.10 00:30:42",
      "tipo": "INIT",
      "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 18:05:00",
-     "tipo": "FIM",
-     "msg": "pregão encerrado",
      "estrategia": "orb5"
     }
    ],
