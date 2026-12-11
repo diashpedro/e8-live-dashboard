@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-11T13:09:02Z",
+ "gerado": "2026-12-11T13:12:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "orb5": 68
   },
   "memoria_mib": {
-   "fixa": 1028,
-   "total": 3043,
+   "fixa": 1029,
+   "total": 3044,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.11 10:08:54",
+    "atualizado": "2026.12.11 10:11:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -26,10 +26,10 @@
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 1,
-    "abertas": 0,
+    "abertas": 1,
     "encerradas": 0,
-    "resultado_sombra": 0.0,
-    "resultado_real": -2.57,
+    "resultado_sombra": 1.43,
+    "resultado_real": -20.85,
     "operacoes": [
      {
       "ativo": "BBDC4",
@@ -37,15 +37,31 @@
       "gap": 0.01449,
       "vrel": 3.97,
       "rank": 0.605,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 400,
+      "ent": 13.96,
+      "stop": 14.48,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "venda (gap de alta)",
+      "real": true,
+      "ent_real": 13.97
+     },
+     {
+      "ativo": "CURY3",
+      "lado": -1,
+      "gap": 0.02965,
+      "vrel": 2.29,
+      "rank": 0.711,
+      "estado": "aguardando rompimento",
+      "lote": 200,
       "ent": 0.0,
       "stop": 0.0,
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
       "real": true,
-      "ent_real": 13.97
+      "ent_real": 24.71
      }
     ]
    },
@@ -546,6 +562,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.11 10:10:24",
+     "tipo": "STOP",
+     "msg": "CURY3 stop 25.91 (limite 25.93) com 200 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 10:10:00",
+     "tipo": "DECISOES",
+     "msg": "10 ações avaliadas em 509 ms, 1 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 10:10:00",
+     "tipo": "ARMADA",
+     "msg": "CURY3 venda 200 ações, gatilho 24.72, limite 24.70, stop 25.92 em ordem separada depois da execução (envio 508 ms)",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.11 10:08:12",
      "tipo": "STOP",
      "msg": "BBDC4 stop 14.49 (limite 14.51) com 400 ações nossas",
@@ -1003,24 +1037,6 @@
     },
     {
      "quando": "2026.12.09 09:59:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 09:58:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 09:58:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 09:57:30",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
