@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-11T13:18:02Z",
+ "gerado": "2026-12-11T13:21:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 68
+   "orb5": 69
   },
   "memoria_mib": {
    "fixa": 1030,
@@ -18,18 +18,18 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.11 10:17:54",
+    "atualizado": "2026.12.11 10:20:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 9,
-    "abertas": 2,
+    "armadas": 5,
+    "abertas": 5,
     "encerradas": 0,
-    "resultado_sombra": -34.84,
-    "resultado_real": -111.11,
+    "resultado_sombra": -98.08,
+    "resultado_real": -96.1,
     "operacoes": [
      {
       "ativo": "AZZA3",
@@ -37,10 +37,10 @@
       "gap": 0.02274,
       "vrel": 2.89,
       "rank": 0.961,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 400,
-      "ent": 0.0,
-      "stop": 0.0,
+      "ent": 13.8,
+      "stop": 14.49,
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
@@ -101,10 +101,10 @@
       "gap": 0.02329,
       "vrel": 4.44,
       "rank": 0.895,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 700,
-      "ent": 0.0,
-      "stop": 0.0,
+      "ent": 7.42,
+      "stop": 7.79,
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
@@ -149,7 +149,7 @@
       "gap": 0.01717,
       "vrel": 2.47,
       "rank": 0.842,
-      "estado": "aguardando rompimento",
+      "estado": "cancelada (rompeu o outro lado)",
       "lote": 200,
       "ent": 0.0,
       "stop": 0.0,
@@ -197,10 +197,10 @@
       "gap": 0.04029,
       "vrel": 2.05,
       "rank": 0.947,
-      "estado": "aguardando rompimento",
+      "estado": "aberta",
       "lote": 1800,
-      "ent": 0.0,
-      "stop": 0.0,
+      "ent": 2.79,
+      "stop": 2.93,
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
@@ -706,6 +706,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.11 10:18:26",
+     "tipo": "CANCELADA",
+     "msg": "CYRE3 -- rompeu o outro lado antes",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.11 10:16:16",
      "tipo": "STOP",
      "msg": "VAMO3 stop 2.93 (limite 2.95) com 1800 ações nossas",
@@ -1177,12 +1183,6 @@
      "quando": "2026.12.09 18:05:00",
      "tipo": "FIM",
      "msg": "pregão encerrado",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 10:10:20",
-     "tipo": "CANCELADA",
-     "msg": "CSAN3 -- rompeu o outro lado antes",
      "estrategia": "orb5"
     }
    ],
