@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-11T20:45:02Z",
+ "gerado": "2026-12-11T20:48:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 67
+   "orb5": 68
   },
   "memoria_mib": {
-   "fixa": 1041,
-   "total": 3005,
+   "fixa": 1040,
+   "total": 3004,
    "teto": 3072
   }
  },
@@ -18,18 +18,18 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.11 17:44:55",
+    "atualizado": "2026.12.11 17:47:55",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "pregão (só saídas)",
+    "fase": "saída",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
     "abertas": 10,
     "encerradas": 0,
-    "resultado_sombra": 147.52,
-    "resultado_real": 153.89,
+    "resultado_sombra": 118.52,
+    "resultado_real": 137.89,
     "operacoes": [
      {
       "ativo": "AZZA3",
@@ -706,6 +706,78 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.11 17:45:04",
+     "tipo": "ZERADA",
+     "msg": "VAMO3: 1800 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:04",
+     "tipo": "ZERADA",
+     "msg": "RENT3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:03",
+     "tipo": "ZERADA",
+     "msg": "LREN3: 600 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:03",
+     "tipo": "ZERADA",
+     "msg": "CURY3: 200 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:03",
+     "tipo": "ZERADA",
+     "msg": "CEAB3: 700 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:03",
+     "tipo": "ZERADA",
+     "msg": "BBDC4: 400 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:03",
+     "tipo": "ZERADA",
+     "msg": "B3SA3: 300 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:03",
+     "tipo": "ZERADA",
+     "msg": "AZZA3: 400 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "BBDC4 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "CURY3 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "AZZA3 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "CEAB3 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.11 17:45:02",
      "tipo": "CANCELADA",
      "msg": "VAMO3 -- saída 10 min antes do call (tentativa 1)",
@@ -1111,78 +1183,6 @@
      "quando": "2026.12.10 10:02:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 14 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 10:01:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 14 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 10:01:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 4 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 10:00:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 2 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 10:00:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 1 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 09:59:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 09:59:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 09:58:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 09:58:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 09:57:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 09:57:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 09:56:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 09:56:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
