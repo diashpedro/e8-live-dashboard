@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-11T13:00:05Z",
+ "gerado": "2026-12-11T13:03:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 12
+   "orb5": 8
   },
   "memoria_mib": {
-   "fixa": 781,
-   "total": 2795,
+   "fixa": 1030,
+   "total": 3045,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.11 09:59:54",
+    "atualizado": "2026.12.11 10:02:54",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "pré-abertura",
+    "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -529,6 +529,42 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.11 10:03:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 12 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 10:02:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 12 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 10:02:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 10 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 10:01:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 7 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 10:01:00",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 3 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.11 10:00:30",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.11 10:00:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
@@ -970,42 +1006,6 @@
      "quando": "2026.12.09 09:31:50",
      "tipo": "DIA",
      "msg": "pregão 2026.12.09 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 09:31:50",
-     "tipo": "TRAVAS",
-     "msg": "acumulado R$ -499, queda R$ -607, dias negativos seguidos 1, escorregamento: menos de 20 pregões na conta real",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 09:31:50",
-     "tipo": "CALL",
-     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 03:30:47",
-     "tipo": "INIT",
-     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática BLOQUEADA",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 18:05:00",
-     "tipo": "FIM",
-     "msg": "pregão encerrado",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 17:45:08",
-     "tipo": "STOP",
-     "msg": "RENT3: sem volume nosso -- ordem de stop cancelada",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.08 17:45:06",
-     "tipo": "STOP",
-     "msg": "RENT3 stop 26.55 (limite 26.53) com 200 ações nossas",
      "estrategia": "orb5"
     }
    ],
