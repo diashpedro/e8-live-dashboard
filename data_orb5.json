@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-11T13:06:03Z",
+ "gerado": "2026-12-11T13:09:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 69
+   "orb5": 68
   },
   "memoria_mib": {
-   "fixa": 1027,
-   "total": 3042,
+   "fixa": 1028,
+   "total": 3043,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.11 10:05:54",
+    "atualizado": "2026.12.11 10:08:54",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -29,7 +29,7 @@
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
-    "resultado_real": 0.0,
+    "resultado_real": -2.57,
     "operacoes": [
      {
       "ativo": "BBDC4",
@@ -44,8 +44,8 @@
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
-      "real": false,
-      "ent_real": 0.0
+      "real": true,
+      "ent_real": 13.97
      }
     ]
    },
@@ -546,6 +546,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.11 10:08:12",
+     "tipo": "STOP",
+     "msg": "BBDC4 stop 14.49 (limite 14.51) com 400 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.11 10:05:00",
      "tipo": "DECISOES",
      "msg": "38 ações avaliadas em 128 ms, 1 com sinal (ordens enviadas na mesma passada)",
@@ -1015,12 +1021,6 @@
     },
     {
      "quando": "2026.12.09 09:57:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.09 09:57:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
