@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-14T13:15:06Z",
+ "gerado": "2026-12-14T13:18:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 67
+   "orb5": 63
   },
   "memoria_mib": {
    "fixa": 1012,
@@ -18,14 +18,14 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.14 10:14:59",
+    "atualizado": "2026.12.14 10:17:59",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 1,
+    "armadas": 2,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
@@ -44,6 +44,22 @@
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "YDUQ3",
+      "lado": -1,
+      "gap": 0.04402,
+      "vrel": 5.68,
+      "rank": 0.855,
+      "estado": "aguardando rompimento",
+      "lote": 500,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "ordem recusada",
       "real": false,
       "ent_real": 0.0
      }
