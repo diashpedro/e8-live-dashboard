@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-14T13:12:02Z",
+ "gerado": "2026-12-14T13:15:06Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 63
+   "orb5": 67
   },
   "memoria_mib": {
-   "fixa": 1011,
+   "fixa": 1012,
    "total": 3064,
    "teto": 3072
   }
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.14 10:11:59",
+    "atualizado": "2026.12.14 10:14:59",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -798,6 +798,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.14 10:15:01",
+     "tipo": "DECISOES",
+     "msg": "1 ações avaliadas em 90 ms, 1 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.14 10:15:01",
+     "tipo": "REJEITADA",
+     "msg": "YDUQ3 tentativa 2: retcode 10006 (rejected), envio 25 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.14 10:15:01",
+     "tipo": "REJEITADA",
+     "msg": "YDUQ3 tentativa 1: retcode 10006 (rejected), envio 60 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.14 10:10:01",
      "tipo": "DECISOES",
      "msg": "16 ações avaliadas em 0 ms, 0 com sinal (ordens enviadas na mesma passada)",
@@ -1257,24 +1275,6 @@
      "quando": "2026.12.11 10:02:30",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 12 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 10:02:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 10 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 10:01:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 7 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 10:01:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 3 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
