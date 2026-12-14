@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-11T21:57:02Z",
+ "gerado": "2026-12-14T12:00:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 8
+   "orb5": 19
   },
   "memoria_mib": {
-   "fixa": 1040,
-   "total": 3004,
+   "fixa": 367,
+   "total": 2445,
    "teto": 3072
   }
  },
@@ -18,196 +18,19 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.11 18:56:55",
+    "atualizado": "2026.12.14 08:55:44",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "encerrado",
-    "call": "17:55",
+    "fase": "antes da preparação",
+    "call": "16:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
     "abertas": 0,
-    "encerradas": 10,
-    "resultado_sombra": 103.02,
-    "resultado_real": 137.89,
-    "operacoes": [
-     {
-      "ativo": "AZZA3",
-      "lado": -1,
-      "gap": 0.02274,
-      "vrel": 2.89,
-      "rank": 0.961,
-      "estado": "encerrada",
-      "lote": 400,
-      "ent": 13.8,
-      "stop": 14.49,
-      "saida": 13.91,
-      "liq": -0.008069,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 13.8
-     },
-     {
-      "ativo": "B3SA3",
-      "lado": -1,
-      "gap": 0.01672,
-      "vrel": 2.9,
-      "rank": 0.75,
-      "estado": "encerrada",
-      "lote": 300,
-      "ent": 15.12,
-      "stop": 15.73,
-      "saida": 14.9,
-      "liq": 0.014421,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 15.12
-     },
-     {
-      "ativo": "BBDC4",
-      "lado": -1,
-      "gap": 0.01449,
-      "vrel": 3.97,
-      "rank": 0.605,
-      "estado": "encerrada",
-      "lote": 400,
-      "ent": 13.96,
-      "stop": 14.48,
-      "saida": 13.79,
-      "liq": 0.011359,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 13.97
-     },
-     {
-      "ativo": "BRAV3",
-      "lado": 1,
-      "gap": -0.01968,
-      "vrel": 4.89,
-      "rank": 0.737,
-      "estado": "encerrada",
-      "lote": 400,
-      "ent": 11.25,
-      "stop": 10.69,
-      "saida": 10.83,
-      "liq": -0.037349,
-      "motivo": "horário",
-      "real": false,
-      "ent_real": 0.0
-     },
-     {
-      "ativo": "CEAB3",
-      "lado": -1,
-      "gap": 0.02329,
-      "vrel": 4.44,
-      "rank": 0.895,
-      "estado": "encerrada",
-      "lote": 700,
-      "ent": 7.42,
-      "stop": 7.79,
-      "saida": 7.42,
-      "liq": 0.000214,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 7.42
-     },
-     {
-      "ativo": "CSNA3",
-      "lado": -1,
-      "gap": 0.01038,
-      "vrel": 5.88,
-      "rank": 0.908,
-      "estado": "encerrada",
-      "lote": 1700,
-      "ent": 2.9,
-      "stop": 3.05,
-      "saida": 2.8,
-      "liq": 0.032299,
-      "motivo": "horário",
-      "real": false,
-      "ent_real": 0.0
-     },
-     {
-      "ativo": "CURY3",
-      "lado": -1,
-      "gap": 0.02965,
-      "vrel": 2.29,
-      "rank": 0.711,
-      "estado": "encerrada",
-      "lote": 200,
-      "ent": 24.72,
-      "stop": 25.92,
-      "saida": 25.04,
-      "liq": -0.013607,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 24.71
-     },
-     {
-      "ativo": "CYRE3",
-      "lado": -1,
-      "gap": 0.01717,
-      "vrel": 2.47,
-      "rank": 0.842,
-      "estado": "cancelada (rompeu o outro lado)",
-      "lote": 200,
-      "ent": 0.0,
-      "stop": 0.0,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "venda (gap de alta)",
-      "real": false,
-      "ent_real": 0.0
-     },
-     {
-      "ativo": "LREN3",
-      "lado": -1,
-      "gap": 0.02191,
-      "vrel": 2.06,
-      "rank": 0.671,
-      "estado": "encerrada",
-      "lote": 600,
-      "ent": 8.78,
-      "stop": 9.2,
-      "saida": 8.79,
-      "liq": -0.001029,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 8.79
-     },
-     {
-      "ativo": "RENT3",
-      "lado": -1,
-      "gap": 0.02688,
-      "vrel": 4.32,
-      "rank": 0.882,
-      "estado": "encerrada",
-      "lote": 200,
-      "ent": 27.77,
-      "stop": 29.02,
-      "saida": 27.56,
-      "liq": 0.006922,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 27.77
-     },
-     {
-      "ativo": "VAMO3",
-      "lado": -1,
-      "gap": 0.04029,
-      "vrel": 2.05,
-      "rank": 0.947,
-      "estado": "encerrada",
-      "lote": 1800,
-      "ent": 2.79,
-      "stop": 2.93,
-      "saida": 2.75,
-      "liq": 0.012085,
-      "motivo": "horário",
-      "real": true,
-      "ent_real": 2.79
-     }
-    ]
+    "encerradas": 0,
+    "resultado_sombra": 0.0,
+    "resultado_real": 0.0,
+    "operacoes": []
    },
    "resumo": {
     "dias": 7,
@@ -958,6 +781,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.14 00:30:42",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.13 00:30:43",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.12 00:30:50",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.11 18:05:01",
      "tipo": "FIM",
      "msg": "pregão encerrado",
@@ -1417,24 +1258,6 @@
      "quando": "2026.12.10 10:04:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 53 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 10:03:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 27 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 10:03:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 25 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.10 10:02:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 16 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
