@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-14T21:57:02Z",
+ "gerado": "2026-12-15T12:00:05Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 63
+   "orb5": 78
   },
   "memoria_mib": {
-   "fixa": 1017,
-   "total": 3010,
+   "fixa": 367,
+   "total": 2381,
    "teto": 3072
   }
  },
@@ -18,52 +18,19 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.14 18:56:59",
+    "atualizado": "2026.12.15 08:55:47",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "encerrado",
-    "call": "17:55",
+    "fase": "antes da preparação",
+    "call": "16:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
     "abertas": 0,
-    "encerradas": 1,
-    "resultado_sombra": 125.06,
+    "encerradas": 0,
+    "resultado_sombra": 0.0,
     "resultado_real": 0.0,
-    "operacoes": [
-     {
-      "ativo": "ASAI3",
-      "lado": 1,
-      "gap": -0.00303,
-      "vrel": 2.4,
-      "rank": 0.763,
-      "estado": "cancelada (rompeu o outro lado)",
-      "lote": 500,
-      "ent": 0.0,
-      "stop": 0.0,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "compra (gap de baixa)",
-      "real": false,
-      "ent_real": 0.0
-     },
-     {
-      "ativo": "YDUQ3",
-      "lado": -1,
-      "gap": 0.04402,
-      "vrel": 5.68,
-      "rank": 0.855,
-      "estado": "encerrada",
-      "lote": 500,
-      "ent": 10.61,
-      "stop": 11.14,
-      "saida": 10.36,
-      "liq": 0.023574,
-      "motivo": "horário",
-      "real": false,
-      "ent_real": 0.0
-     }
-    ]
+    "operacoes": []
    },
    "resumo": {
     "dias": 8,
@@ -847,6 +814,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.15 00:30:45",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.14 18:05:01",
      "tipo": "FIM",
      "msg": "pregão encerrado",
@@ -1318,12 +1291,6 @@
      "quando": "2026.12.11 10:04:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 38 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 10:03:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 12 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
