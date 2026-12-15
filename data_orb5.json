@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-15T13:09:02Z",
+ "gerado": "2026-12-15T13:12:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 64
+   "orb5": 65
   },
   "memoria_mib": {
-   "fixa": 999,
-   "total": 3057,
+   "fixa": 1000,
+   "total": 3058,
    "teto": 3072
   }
  },
@@ -18,19 +18,52 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.15 10:08:58",
+    "atualizado": "2026.12.15 10:11:58",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 0,
+    "armadas": 2,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
     "resultado_real": 0.0,
-    "operacoes": []
+    "operacoes": [
+     {
+      "ativo": "ASAI3",
+      "lado": -1,
+      "gap": 0.01815,
+      "vrel": 2.31,
+      "rank": 0.724,
+      "estado": "aguardando rompimento",
+      "lote": 500,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "venda (gap de alta)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "NATU3",
+      "lado": 1,
+      "gap": -0.04668,
+      "vrel": 15.17,
+      "rank": 0.974,
+      "estado": "aguardando rompimento",
+      "lote": 1300,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": false,
+      "ent_real": 0.0
+     }
+    ]
    },
    "resumo": {
     "dias": 8,
@@ -814,6 +847,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.15 10:10:00",
+     "tipo": "DECISOES",
+     "msg": "14 ações avaliadas em 146 ms, 2 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.15 10:10:00",
+     "tipo": "ARMADA",
+     "msg": "NATU3 compra 1300 ações, gatilho 3.89, limite 3.91, stop 3.70 em ordem separada depois da execução (envio 29 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.15 10:10:00",
+     "tipo": "ARMADA",
+     "msg": "ASAI3 venda 500 ações, gatilho 9.96, limite 9.94, stop 10.39 em ordem separada depois da execução (envio 106 ms)",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.15 10:05:00",
      "tipo": "DECISOES",
      "msg": "61 ações avaliadas em 1 ms, 0 com sinal (ordens enviadas na mesma passada)",
@@ -1273,24 +1324,6 @@
      "quando": "2026.12.11 17:45:02",
      "tipo": "CANCELADA",
      "msg": "LREN3 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 10:28:00",
-     "tipo": "STOP",
-     "msg": "LREN3 stop 9.21 (limite 9.23) com 600 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 10:27:26",
-     "tipo": "STOP",
-     "msg": "RENT3 stop 29.02 (limite 29.04) com 200 ações nossas",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 10:22:42",
-     "tipo": "STOP",
-     "msg": "B3SA3 stop 15.73 (limite 15.75) com 300 ações nossas",
      "estrategia": "orb5"
     }
    ],
