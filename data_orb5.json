@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-16T20:48:02Z",
+ "gerado": "2026-12-16T20:51:04Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 68
+   "orb5": 69
   },
   "memoria_mib": {
    "fixa": 1015,
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.16 17:47:55",
+    "atualizado": "2026.12.16 17:50:55",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "saída",
@@ -26,9 +26,9 @@
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
-    "abertas": 1,
-    "encerradas": 0,
-    "resultado_sombra": -82.32,
+    "abertas": 0,
+    "encerradas": 1,
+    "resultado_sombra": -58.32,
     "resultado_real": -66.33,
     "operacoes": [
      {
@@ -37,13 +37,13 @@
       "gap": 0.03205,
       "vrel": 2.68,
       "rank": 0.921,
-      "estado": "aberta",
+      "estado": "encerrada",
       "lote": 1600,
       "ent": 3.15,
       "stop": 3.31,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "venda (gap de alta)",
+      "saida": 3.19,
+      "liq": -0.011571,
+      "motivo": "horário",
       "real": true,
       "ent_real": 3.15
      }
