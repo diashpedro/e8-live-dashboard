@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-16T21:03:02Z",
+ "gerado": "2026-12-16T21:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 8
+   "orb5": 68
   },
   "memoria_mib": {
    "fixa": 1015,
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.16 18:02:55",
+    "atualizado": "2026.12.16 18:05:55",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "saída",
+    "fase": "encerrado",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -50,17 +50,17 @@
     ]
    },
    "resumo": {
-    "dias": 8,
-    "operacoes": 22,
-    "operacoes_por_dia": 2.75,
-    "acerto_pct": 45.5,
-    "por_operacao_pct": -0.387,
-    "resultado": -361.02,
+    "dias": 9,
+    "operacoes": 23,
+    "operacoes_por_dia": 2.56,
+    "acerto_pct": 43.5,
+    "por_operacao_pct": -0.428,
+    "resultado": -427.35,
     "maior_queda": -606.72,
-    "dias_negativos_seguidos": 0,
-    "escorregamento_ticks": -0.21,
-    "escorregamento_rs": 2.13,
-    "operacoes_demo": 21,
+    "dias_negativos_seguidos": 1,
+    "escorregamento_ticks": -0.2,
+    "escorregamento_rs": 1.67,
+    "operacoes_demo": 22,
     "perdidas": 6,
     "so_na_demo": 1
    },
@@ -144,6 +144,16 @@
      "rs_real": 0.0,
      "modo": "real",
      "acumulado": -361.02
+    },
+    {
+     "data": "2026-12-16",
+     "operacoes": 1,
+     "ganhos": 0,
+     "rs": -66.33,
+     "rs_sombra": -58.32,
+     "rs_real": -66.33,
+     "modo": "real",
+     "acumulado": -427.35
     }
    ],
    "operacoes": [
@@ -818,21 +828,47 @@
      "usa_demo": true,
      "rs": 0.0,
      "conta": false
+    },
+    {
+     "data": "2026-12-16",
+     "ativo": "CSAN3",
+     "lado": -1,
+     "modo": "real",
+     "gap_pct": 3.21,
+     "vrel": 2.683,
+     "lote": 1600,
+     "entrada": 3.15,
+     "saida": 3.19,
+     "ent_real": 3.15,
+     "saida_real": 3.19,
+     "motivo": "horário",
+     "liq_pct": -1.157,
+     "liq_real_pct": -1.316,
+     "rs_sombra": -58.32,
+     "rs_real": -66.33,
+     "executada": true,
+     "simulada": true,
+     "escorregamento_ticks": -0.0,
+     "usa_demo": true,
+     "rs": -66.33,
+     "conta": true
     }
    ],
    "decisoes_ultimo_dia": {
-    "data": "2026-12-15",
+    "data": "2026-12-16",
     "motivos": {
-     "volume": 66,
-     "venda (gap de alta)": 1,
-     "volatilidade": 5,
-     "abriu depois das 10h10 (fora da regra do backtest)": 1,
-     "sem histórico": 1,
-     "compra (gap de baixa)": 1,
-     "gap pequeno": 1
+     "volume": 65,
+     "volatilidade": 10,
+     "venda (gap de alta)": 1
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.16 18:05:02",
+     "tipo": "FIM",
+     "msg": "pregão encerrado",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.16 17:45:02",
      "tipo": "ZERADA",
@@ -1306,12 +1342,6 @@
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 10:00:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -1454,16 +1484,23 @@
     "rs": 0.0,
     "orb5": 0.0,
     "acumulado": -361.02
+   },
+   {
+    "data": "2026-12-16",
+    "operacoes": 1,
+    "rs": -66.33,
+    "orb5": -66.33,
+    "acumulado": -427.35
    }
   ],
   "resumo": {
-   "dias": 8,
-   "operacoes": 22,
-   "resultado": -361.02,
+   "dias": 9,
+   "operacoes": 23,
+   "resultado": -427.35,
    "maior_queda": -606.72,
-   "dias_negativos_seguidos": 0,
-   "acerto_pct": 45.5,
-   "dias_positivos_pct": 25.0
+   "dias_negativos_seguidos": 1,
+   "acerto_pct": 43.5,
+   "dias_positivos_pct": 22.2
   }
  }
 }
