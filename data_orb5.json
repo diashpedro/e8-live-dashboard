@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-15T21:57:03Z",
+ "gerado": "2026-12-16T12:00:04Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 65
+   "orb5": 26
   },
   "memoria_mib": {
-   "fixa": 1013,
-   "total": 3046,
+   "fixa": 362,
+   "total": 2358,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.15 18:56:58",
+    "atualizado": "2026.12.16 08:55:38",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "encerrado",
-    "call": "17:55",
+    "fase": "antes da preparação",
+    "call": "16:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
@@ -30,40 +30,7 @@
     "encerradas": 0,
     "resultado_sombra": 0.0,
     "resultado_real": 0.0,
-    "operacoes": [
-     {
-      "ativo": "ASAI3",
-      "lado": -1,
-      "gap": 0.01815,
-      "vrel": 2.31,
-      "rank": 0.724,
-      "estado": "cancelada (rompeu o outro lado)",
-      "lote": 500,
-      "ent": 0.0,
-      "stop": 0.0,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "venda (gap de alta)",
-      "real": false,
-      "ent_real": 0.0
-     },
-     {
-      "ativo": "NATU3",
-      "lado": 1,
-      "gap": -0.04668,
-      "vrel": 15.17,
-      "rank": 0.974,
-      "estado": "cancelada (rompeu o outro lado)",
-      "lote": 1300,
-      "ent": 0.0,
-      "stop": 0.0,
-      "saida": 0.0,
-      "liq": 0.0,
-      "motivo": "compra (gap de baixa)",
-      "real": false,
-      "ent_real": 0.0
-     }
-    ]
+    "operacoes": []
    },
    "resumo": {
     "dias": 8,
@@ -850,6 +817,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.16 00:30:36",
+     "tipo": "INIT",
+     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.15 18:05:00",
      "tipo": "FIM",
      "msg": "pregão encerrado",
@@ -1321,12 +1294,6 @@
      "quando": "2026.12.11 17:45:02",
      "tipo": "CANCELADA",
      "msg": "CEAB3 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 17:45:02",
-     "tipo": "CANCELADA",
-     "msg": "VAMO3 -- saída 10 min antes do call (tentativa 1)",
      "estrategia": "orb5"
     }
    ],
