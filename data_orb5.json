@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-16T12:30:03Z",
+ "gerado": "2026-12-16T12:33:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 85
+   "orb5": 67
   },
   "memoria_mib": {
-   "fixa": 381,
-   "total": 2378,
+   "fixa": 740,
+   "total": 2834,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.16 09:25:38",
+    "atualizado": "2026.12.16 09:32:55",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
@@ -817,6 +817,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.16 09:31:53",
+     "tipo": "DIA",
+     "msg": "pregão 2026.12.16 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.16 09:31:53",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ -361, queda R$ -607, dias negativos seguidos 0, escorregamento: menos de 20 pregões na conta real",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.16 09:31:53",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.16 09:31:53",
+     "tipo": "FECHAMENTO",
+     "msg": "1 ações: o pregão anterior ficou fora da regra (abertura depois das 10h10)",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.16 00:30:36",
      "tipo": "INIT",
      "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
@@ -1270,30 +1294,6 @@
      "quando": "2026.12.11 17:45:03",
      "tipo": "ZERADA",
      "msg": "AZZA3: 400 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 17:45:02",
-     "tipo": "CANCELADA",
-     "msg": "BBDC4 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 17:45:02",
-     "tipo": "CANCELADA",
-     "msg": "CURY3 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 17:45:02",
-     "tipo": "CANCELADA",
-     "msg": "AZZA3 -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.11 17:45:02",
-     "tipo": "CANCELADA",
-     "msg": "CEAB3 -- saída 10 min antes do call (tentativa 1)",
      "estrategia": "orb5"
     }
    ],
