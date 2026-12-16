@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T13:09:02Z",
+ "gerado": "2026-12-16T13:12:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
@@ -18,19 +18,36 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.16 10:08:55",
+    "atualizado": "2026.12.16 10:11:55",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 0,
+    "armadas": 1,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
     "resultado_real": 0.0,
-    "operacoes": []
+    "operacoes": [
+     {
+      "ativo": "CSAN3",
+      "lado": -1,
+      "gap": 0.03205,
+      "vrel": 2.68,
+      "rank": 0.921,
+      "estado": "aguardando rompimento",
+      "lote": 1600,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "venda (gap de alta)",
+      "real": false,
+      "ent_real": 0.0
+     }
+    ]
    },
    "resumo": {
     "dias": 8,
@@ -817,6 +834,18 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.16 10:10:02",
+     "tipo": "DECISOES",
+     "msg": "16 ações avaliadas em 220 ms, 1 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.16 10:10:02",
+     "tipo": "ARMADA",
+     "msg": "CSAN3 venda 1600 ações, gatilho 3.15, limite 3.13, stop 3.31 em ordem separada depois da execução (envio 211 ms)",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.16 10:05:01",
      "tipo": "DECISOES",
      "msg": "60 ações avaliadas em 2 ms, 0 com sinal (ordens enviadas na mesma passada)",
@@ -1280,18 +1309,6 @@
     },
     {
      "quando": "2026.12.14 09:58:31",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 09:58:01",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 09:57:31",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
