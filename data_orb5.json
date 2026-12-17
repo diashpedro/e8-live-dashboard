@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-17T21:03:02Z",
+ "gerado": "2026-12-17T21:06:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 58
+   "orb5": 57
   },
   "memoria_mib": {
    "fixa": 1010,
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.17 18:02:35",
+    "atualizado": "2026.12.17 18:05:35",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "saída",
+    "fase": "encerrado",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
@@ -82,17 +82,17 @@
     ]
    },
    "resumo": {
-    "dias": 9,
-    "operacoes": 23,
-    "operacoes_por_dia": 2.56,
-    "acerto_pct": 43.5,
-    "por_operacao_pct": -0.428,
-    "resultado": -427.35,
+    "dias": 10,
+    "operacoes": 25,
+    "operacoes_por_dia": 2.5,
+    "acerto_pct": 44.0,
+    "por_operacao_pct": -0.341,
+    "resultado": -357.02,
     "maior_queda": -606.72,
-    "dias_negativos_seguidos": 1,
-    "escorregamento_ticks": -0.2,
-    "escorregamento_rs": 1.67,
-    "operacoes_demo": 22,
+    "dias_negativos_seguidos": 0,
+    "escorregamento_ticks": -0.21,
+    "escorregamento_rs": 1.97,
+    "operacoes_demo": 24,
     "perdidas": 6,
     "so_na_demo": 1
    },
@@ -186,6 +186,16 @@
      "rs_real": -66.33,
      "modo": "real",
      "acumulado": -427.35
+    },
+    {
+     "data": "2026-12-17",
+     "operacoes": 2,
+     "ganhos": 1,
+     "rs": 70.33,
+     "rs_sombra": 59.81,
+     "rs_real": 70.33,
+     "modo": "real",
+     "acumulado": -357.02
     }
    ],
    "operacoes": [
@@ -884,17 +894,72 @@
      "usa_demo": true,
      "rs": -66.33,
      "conta": true
+    },
+    {
+     "data": "2026-12-17",
+     "ativo": "BRAV3",
+     "lado": -1,
+     "modo": "real",
+     "gap_pct": 1.13,
+     "vrel": 2.027,
+     "lote": 500,
+     "entrada": 10.66,
+     "saida": 10.52,
+     "ent_real": 10.66,
+     "saida_real": 10.51,
+     "motivo": "horário",
+     "liq_pct": 1.314,
+     "liq_real_pct": 1.362,
+     "rs_sombra": 70.05,
+     "rs_real": 72.57,
+     "executada": true,
+     "simulada": true,
+     "escorregamento_ticks": -0.5,
+     "usa_demo": true,
+     "rs": 72.57,
+     "conta": true
+    },
+    {
+     "data": "2026-12-17",
+     "ativo": "POMO4",
+     "lado": -1,
+     "modo": "real",
+     "gap_pct": 1.31,
+     "vrel": 2.344,
+     "lote": 1600,
+     "entrada": 3.05,
+     "saida": 3.05,
+     "ent_real": 3.05,
+     "saida_real": 3.05,
+     "motivo": "horário",
+     "liq_pct": -0.21,
+     "liq_real_pct": -0.046,
+     "rs_sombra": -10.24,
+     "rs_real": -2.24,
+     "executada": true,
+     "simulada": true,
+     "escorregamento_ticks": -0.0,
+     "usa_demo": true,
+     "rs": -2.24,
+     "conta": true
     }
    ],
    "decisoes_ultimo_dia": {
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "motivos": {
-     "volume": 65,
+     "volume": 63,
      "volatilidade": 10,
-     "venda (gap de alta)": 1
+     "venda (gap de alta)": 2,
+     "ordem recusada": 1
     }
    },
    "eventos": [
+    {
+     "quando": "2026.12.17 18:05:01",
+     "tipo": "FIM",
+     "msg": "pregão encerrado",
+     "estrategia": "orb5"
+    },
     {
      "quando": "2026.12.17 17:45:02",
      "tipo": "ZERADA",
@@ -1368,12 +1433,6 @@
      "tipo": "AQUECE",
      "msg": "barras de hoje: 41 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 10:02:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 34 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
     }
    ],
    "referencia": {
@@ -1523,16 +1582,23 @@
     "rs": -66.33,
     "orb5": -66.33,
     "acumulado": -427.35
+   },
+   {
+    "data": "2026-12-17",
+    "operacoes": 2,
+    "rs": 70.33,
+    "orb5": 70.33,
+    "acumulado": -357.02
    }
   ],
   "resumo": {
-   "dias": 9,
-   "operacoes": 23,
-   "resultado": -427.35,
+   "dias": 10,
+   "operacoes": 25,
+   "resultado": -357.02,
    "maior_queda": -606.72,
-   "dias_negativos_seguidos": 1,
-   "acerto_pct": 43.5,
-   "dias_positivos_pct": 22.2
+   "dias_negativos_seguidos": 0,
+   "acerto_pct": 44.0,
+   "dias_positivos_pct": 30.0
   }
  }
 }
