@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-17T14:24:03Z",
+ "gerado": "2026-12-17T14:27:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "orb5": 58
   },
   "memoria_mib": {
-   "fixa": 1005,
-   "total": 3066,
+   "fixa": 1006,
+   "total": 3067,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.17 11:23:35",
+    "atualizado": "2026.12.17 11:26:35",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
@@ -28,8 +28,8 @@
     "armadas": 1,
     "abertas": 1,
     "encerradas": 0,
-    "resultado_sombra": -67.45,
-    "resultado_real": -67.47,
+    "resultado_sombra": -72.45,
+    "resultado_real": -74.71,
     "operacoes": [
      {
       "ativo": "BRAV3",
@@ -76,8 +76,8 @@
       "saida": 0.0,
       "liq": 0.0,
       "motivo": "venda (gap de alta)",
-      "real": false,
-      "ent_real": 0.0
+      "real": true,
+      "ent_real": 3.05
      }
     ]
    },
@@ -896,6 +896,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.17 11:26:21",
+     "tipo": "STOP",
+     "msg": "POMO4 stop 3.18 (limite 3.20) com 1600 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.17 10:13:41",
      "tipo": "STOP",
      "msg": "BRAV3 stop 11.14 (limite 11.16) com 500 ações nossas",
@@ -1365,12 +1371,6 @@
     },
     {
      "quando": "2026.12.15 10:00:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 1 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 10:00:00",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 1 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
