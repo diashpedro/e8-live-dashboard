@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T20:42:02Z",
+ "gerado": "2026-12-17T20:45:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
@@ -7,7 +7,7 @@
   },
   "memoria_mib": {
    "fixa": 1010,
-   "total": 3009,
+   "total": 3010,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.17 17:41:35",
+    "atualizado": "2026.12.17 17:44:35",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (só saídas)",
@@ -28,8 +28,8 @@
     "armadas": 0,
     "abertas": 2,
     "encerradas": 0,
-    "resultado_sombra": 81.3,
-    "resultado_real": 81.32,
+    "resultado_sombra": 91.3,
+    "resultado_real": 91.33,
     "operacoes": [
      {
       "ativo": "BRAV3",
@@ -896,6 +896,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.17 17:45:02",
+     "tipo": "ZERADA",
+     "msg": "POMO4: 1600 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 17:45:02",
+     "tipo": "ZERADA",
+     "msg": "BRAV3: 500 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "BRAV3 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 17:45:02",
+     "tipo": "CANCELADA",
+     "msg": "POMO4 -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.17 11:26:21",
      "tipo": "STOP",
      "msg": "POMO4 stop 3.18 (limite 3.20) com 1600 ações nossas",
@@ -1349,30 +1373,6 @@
      "quando": "2026.12.15 10:02:30",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 34 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 10:02:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 33 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 10:01:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 26 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 10:01:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 20 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 10:00:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 1 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
