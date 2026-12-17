@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-17T12:57:02Z",
+ "gerado": "2026-12-17T13:00:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 118
+   "orb5": 58
   },
   "memoria_mib": {
-   "fixa": 726,
-   "total": 2840,
+   "fixa": 740,
+   "total": 2854,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.17 09:56:35",
+    "atualizado": "2026.12.17 09:59:35",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pré-abertura",
@@ -847,6 +847,42 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.17 10:00:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 09:59:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 09:59:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 09:58:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 09:58:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 09:57:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 1 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.17 09:57:01",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
@@ -1288,42 +1324,6 @@
      "quando": "2026.12.14 10:52:23",
      "tipo": "CANCELADA",
      "msg": "ASAI3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 10:15:01",
-     "tipo": "DECISOES",
-     "msg": "1 ações avaliadas em 90 ms, 1 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 10:15:01",
-     "tipo": "REJEITADA",
-     "msg": "YDUQ3 tentativa 2: retcode 10006 (rejected), envio 25 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 10:15:01",
-     "tipo": "REJEITADA",
-     "msg": "YDUQ3 tentativa 1: retcode 10006 (rejected), envio 60 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 10:10:01",
-     "tipo": "DECISOES",
-     "msg": "16 ações avaliadas em 0 ms, 0 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 10:05:01",
-     "tipo": "DECISOES",
-     "msg": "59 ações avaliadas em 216 ms, 1 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.14 10:05:01",
-     "tipo": "ARMADA",
-     "msg": "ASAI3 compra 500 ações, gatilho 9.89, limite 9.91, stop 9.44 em ordem separada depois da execução (envio 209 ms)",
      "estrategia": "orb5"
     }
    ],
