@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-17T13:09:02Z",
+ "gerado": "2026-12-17T13:12:04Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 57
+   "orb5": 59
   },
   "memoria_mib": {
-   "fixa": 998,
-   "total": 3060,
+   "fixa": 999,
+   "total": 3061,
    "teto": 3072
   }
  },
@@ -18,14 +18,14 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.17 10:08:35",
+    "atualizado": "2026.12.17 10:11:35",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 1,
+    "armadas": 3,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
@@ -39,6 +39,38 @@
       "rank": 0.803,
       "estado": "aguardando rompimento",
       "lote": 500,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "venda (gap de alta)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "CSNA3",
+      "lado": -1,
+      "gap": 0.01873,
+      "vrel": 2.05,
+      "rank": 0.961,
+      "estado": "aguardando rompimento",
+      "lote": 1900,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "ordem recusada",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "POMO4",
+      "lado": -1,
+      "gap": 0.01311,
+      "vrel": 2.34,
+      "rank": 0.75,
+      "estado": "aguardando rompimento",
+      "lote": 1600,
       "ent": 0.0,
       "stop": 0.0,
       "saida": 0.0,
@@ -864,6 +896,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.17 10:10:01",
+     "tipo": "DECISOES",
+     "msg": "21 ações avaliadas em 181 ms, 2 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 10:10:01",
+     "tipo": "ARMADA",
+     "msg": "POMO4 venda 1600 ações, gatilho 3.05, limite 3.03, stop 3.18 em ordem separada depois da execução (envio 37 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 10:10:01",
+     "tipo": "REJEITADA",
+     "msg": "CSNA3 tentativa 2: retcode 10006 (rejected), envio 57 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 10:10:01",
+     "tipo": "REJEITADA",
+     "msg": "CSNA3 tentativa 1: retcode 10006 (rejected), envio 84 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.17 10:05:01",
      "tipo": "DECISOES",
      "msg": "55 ações avaliadas em 93 ms, 1 com sinal (ordens enviadas na mesma passada)",
@@ -1315,30 +1371,6 @@
     },
     {
      "quando": "2026.12.15 09:59:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:59:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:58:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 2 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:58:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:57:30",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
