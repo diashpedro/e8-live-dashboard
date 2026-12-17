@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-17T13:03:01Z",
+ "gerado": "2026-12-17T13:06:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 57
+   "orb5": 58
   },
   "memoria_mib": {
-   "fixa": 1000,
-   "total": 3062,
+   "fixa": 997,
+   "total": 3059,
    "teto": 3072
   }
  },
@@ -18,19 +18,36 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.17 10:02:35",
+    "atualizado": "2026.12.17 10:05:35",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 0,
+    "armadas": 1,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
     "resultado_real": 0.0,
-    "operacoes": []
+    "operacoes": [
+     {
+      "ativo": "BRAV3",
+      "lado": -1,
+      "gap": 0.01134,
+      "vrel": 2.03,
+      "rank": 0.803,
+      "estado": "aguardando rompimento",
+      "lote": 500,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "venda (gap de alta)",
+      "real": false,
+      "ent_real": 0.0
+     }
+    ]
    },
    "resumo": {
     "dias": 9,
@@ -847,6 +864,36 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.17 10:05:01",
+     "tipo": "DECISOES",
+     "msg": "55 ações avaliadas em 93 ms, 1 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 10:05:01",
+     "tipo": "ARMADA",
+     "msg": "BRAV3 venda 500 ações, gatilho 10.66, limite 10.64, stop 11.14 em ordem separada depois da execução (envio 89 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 10:04:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 55 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 10:04:01",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 55 de 76 ações prontas, leitura em 270 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.17 10:03:31",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 29 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.17 10:03:01",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 25 de 76 ações prontas, leitura em 0 ms",
@@ -1294,36 +1341,6 @@
      "quando": "2026.12.15 09:57:30",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:57:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:56:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:56:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:55:30",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 09:55:00",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 121 ms",
      "estrategia": "orb5"
     }
    ],
