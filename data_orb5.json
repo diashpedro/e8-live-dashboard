@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-18T12:54:02Z",
+ "gerado": "2026-12-18T12:57:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 46
+   "orb5": 45
   },
   "memoria_mib": {
-   "fixa": 747,
-   "total": 3002,
+   "fixa": 758,
+   "total": 3013,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.18 09:53:47",
+    "atualizado": "2026.12.18 09:56:48",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pré-abertura",
@@ -906,6 +906,36 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.18 09:57:02",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 14 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 09:56:32",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 09:56:02",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 09:55:32",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 0 ms",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 09:55:12",
+     "tipo": "AQUECE",
+     "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 11141 ms",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.18 09:32:15",
      "tipo": "DIA",
      "msg": "pregão 2026.12.18 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
@@ -1353,36 +1383,6 @@
      "quando": "2026.12.16 09:55:13",
      "tipo": "AQUECE",
      "msg": "barras de hoje: 0 de 76 ações prontas, leitura em 12195 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 09:31:53",
-     "tipo": "DIA",
-     "msg": "pregão 2026.12.16 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 09:31:53",
-     "tipo": "TRAVAS",
-     "msg": "acumulado R$ -361, queda R$ -607, dias negativos seguidos 0, escorregamento: menos de 20 pregões na conta real",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 09:31:53",
-     "tipo": "CALL",
-     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 09:31:53",
-     "tipo": "FECHAMENTO",
-     "msg": "1 ações: o pregão anterior ficou fora da regra (abertura depois das 10h10)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 00:30:36",
-     "tipo": "INIT",
-     "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
      "estrategia": "orb5"
     }
    ],
