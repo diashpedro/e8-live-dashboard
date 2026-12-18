@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-18T13:09:02Z",
+ "gerado": "2026-12-18T13:12:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 104
+   "orb5": 105
   },
   "memoria_mib": {
-   "fixa": 1018,
-   "total": 3064,
+   "fixa": 1019,
+   "total": 3065,
    "teto": 3072
   }
  },
@@ -18,19 +18,52 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.18 10:08:48",
+    "atualizado": "2026.12.18 10:11:48",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão (entradas abertas)",
     "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
-    "armadas": 0,
+    "armadas": 2,
     "abertas": 0,
     "encerradas": 0,
     "resultado_sombra": 0.0,
-    "resultado_real": 0.0,
-    "operacoes": []
+    "resultado_real": -12.33,
+    "operacoes": [
+     {
+      "ativo": "CEAB3",
+      "lado": -1,
+      "gap": 0.02597,
+      "vrel": 7.64,
+      "rank": 0.868,
+      "estado": "aguardando rompimento",
+      "lote": 600,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "venda (gap de alta)",
+      "real": false,
+      "ent_real": 0.0
+     },
+     {
+      "ativo": "YDUQ3",
+      "lado": 1,
+      "gap": -0.07176,
+      "vrel": 2.16,
+      "rank": 0.882,
+      "estado": "aguardando rompimento",
+      "lote": 500,
+      "ent": 0.0,
+      "stop": 0.0,
+      "saida": 0.0,
+      "liq": 0.0,
+      "motivo": "compra (gap de baixa)",
+      "real": true,
+      "ent_real": 10.12
+     }
+    ]
    },
    "resumo": {
     "dias": 10,
@@ -906,6 +939,36 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.18 10:11:10",
+     "tipo": "STOP",
+     "msg": "YDUQ3 stop 9.61 (limite 9.59) com 500 ações nossas",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 10:10:02",
+     "tipo": "CANCELADA",
+     "msg": "CEAB3 -- rompeu o outro lado antes",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 10:10:00",
+     "tipo": "DECISOES",
+     "msg": "21 ações avaliadas em 276 ms, 2 com sinal (ordens enviadas na mesma passada)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 10:10:00",
+     "tipo": "ARMADA",
+     "msg": "YDUQ3 compra 500 ações, gatilho 10.12, limite 10.14, stop 9.61 em ordem separada depois da execução (envio 163 ms)",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 10:10:00",
+     "tipo": "ARMADA",
+     "msg": "CEAB3 venda 600 ações, gatilho 7.89, limite 7.87, stop 8.25 em ordem separada depois da execução (envio 88 ms)",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.18 10:05:00",
      "tipo": "DECISOES",
      "msg": "54 ações avaliadas em 5 ms, 0 com sinal (ordens enviadas na mesma passada)",
@@ -1353,36 +1416,6 @@
      "quando": "2026.12.16 10:10:02",
      "tipo": "ARMADA",
      "msg": "CSAN3 venda 1600 ações, gatilho 3.15, limite 3.13, stop 3.31 em ordem separada depois da execução (envio 211 ms)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 10:05:01",
-     "tipo": "DECISOES",
-     "msg": "60 ações avaliadas em 2 ms, 0 com sinal (ordens enviadas na mesma passada)",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 10:04:33",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 60 de 76 ações prontas, leitura em 1 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 10:04:03",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 60 de 76 ações prontas, leitura em 1 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 10:03:33",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 38 de 76 ações prontas, leitura em 0 ms",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.16 10:03:03",
-     "tipo": "AQUECE",
-     "msg": "barras de hoje: 35 de 76 ações prontas, leitura em 0 ms",
      "estrategia": "orb5"
     }
    ],
