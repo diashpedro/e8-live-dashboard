@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-18T12:30:06Z",
+ "gerado": "2026-12-18T12:33:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "orb5": 79
+   "orb5": 46
   },
   "memoria_mib": {
-   "fixa": 378,
-   "total": 2551,
+   "fixa": 742,
+   "total": 2997,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 1.500 no dia; para com queda de R$ 5 mil ou 10 dias negativos (o escorregamento só é registrado)",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.18 09:25:47",
+    "atualizado": "2026.12.18 09:32:47",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "parado_dia": false,
     "parado_estrategia": false,
     "armadas": 0,
@@ -906,6 +906,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.18 09:32:15",
+     "tipo": "DIA",
+     "msg": "pregão 2026.12.18 preparado: 76 ações, modo REAL (ordens), saída 10 min antes do call",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 09:32:15",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ -357, queda R$ -607, dias negativos seguidos 0, escorregamento: menos de 20 pregões na conta real",
+     "estrategia": "orb5"
+    },
+    {
+     "quando": "2026.12.18 09:32:15",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45, última entrada 17:25",
+     "estrategia": "orb5"
+    },
+    {
      "quando": "2026.12.18 00:30:45",
      "tipo": "INIT",
      "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
@@ -1365,24 +1383,6 @@
      "quando": "2026.12.16 00:30:36",
      "tipo": "INIT",
      "msg": "EA_ORB5 iniciada: modo REAL, 76 ações, magic 885005, negociação automática liberada",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 18:05:00",
-     "tipo": "FIM",
-     "msg": "pregão encerrado",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 10:27:18",
-     "tipo": "CANCELADA",
-     "msg": "ASAI3 -- rompeu o outro lado antes",
-     "estrategia": "orb5"
-    },
-    {
-     "quando": "2026.12.15 10:12:44",
-     "tipo": "CANCELADA",
-     "msg": "NATU3 -- rompeu o outro lado antes",
      "estrategia": "orb5"
     }
    ],
