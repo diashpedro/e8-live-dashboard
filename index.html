@@ -69,9 +69,12 @@
   <h2>Acumulado</h2>
   <div class="grade" id="acum"></div>
   <div class="duas" style="margin-top:10px">
-    <div class="cartao"><div class="rot">Curva de capital (R$), a partir de R$ 2.500</div><div class="legenda" id="legenda"></div><svg id="curva" width="100%" height="200" role="img" aria-label="Curva de capital"></svg></div>
+    <div class="cartao"><div class="rot">Resultado acumulado (R$)</div><div class="legenda" id="legenda"></div><svg id="curva" width="100%" height="200" role="img" aria-label="Curva de capital"></svg></div>
     <div class="cartao"><div class="rot" id="rot-barras">Resultado por dia (R$)</div><svg id="barras" width="100%" height="200" role="img" aria-label="Resultado por dia"></svg></div>
   </div>
+
+  <h2>Execução: conta real × simulação</h2>
+  <div class="rolagem"><table id="tab-tipos"></table></div>
 
   <h2>Decisões do último pregão</h2>
   <div id="decisoes"></div>
@@ -85,7 +88,7 @@
   <footer id="rodape"></footer>
 </main>
 <script>
-const CHAVES = ["orb5"], COR = {orb5: "var(--orb)", gaplim: "var(--gap)", total: "var(--total)"};   // 01/12/2026: só o ORB no painel
+const CHAVES = ["gaplim"], COR = {orb5: "var(--orb)", gaplim: "var(--gap)", total: "var(--total)"};   // 27/12/2026: só a GAPLIM no painel (o ORB saiu em 19/12)
 const R$ = v => (v < 0 ? "−" : "") + "R$ " + Math.abs(v).toLocaleString("pt-BR", {maximumFractionDigits: 0});
 const pct = (v, c = 2) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toLocaleString("pt-BR", {minimumFractionDigits: c, maximumFractionDigits: c}) + "%";
 const px = v => v ? v.toLocaleString("pt-BR", {minimumFractionDigits: 2, maximumFractionDigits: 2}) : "—";
@@ -96,7 +99,7 @@ const check = (estado, rot, txt) => `<div class="cartao"><div class="icone ${est
 const chave = k => `<i class="chave" style="background:${COR[k]}"></i>`;
 const medida = E => E && E.medida === "simulacao" ? "simulação" : E && E.medida === "real" ? "conta real" : "conta demo";
 const comOrdens = m => m === "demo" || m === "real", contaTxt = m => m === "real" ? "conta real" : "conta demo";
-let DADOS = null, SEL = "orb5";
+let DADOS = null, SEL = "gaplim";
 
 const htmlTabela = (cab, linhas, vazio) => linhas.length
   ? `<tr>${cab.map(([t, n]) => `<th class="${n ? "n" : ""}">${t}</th>`).join("")}</tr>` + linhas.map(l => `<tr>${l.map((v, i) => `<td class="${cab[i][1] ? "n" : ""}">${v}</td>`).join("")}</tr>`).join("")
@@ -144,32 +147,53 @@ function hojeOrb(E) {
       "nenhuma ação passou nos filtros hoje (ou o 1º candle ainda não fechou)") + `</table></div>`;
 }
 
+function stopGain(E) {
+  const st = E.status || {}, rc = E.regra_capital || {}, dec = rc.decisao, med = rc.mediana;
+  const decHoje = dec && dec.quando.slice(0, 10).replaceAll(".", "-") === rc.hoje;
+  const valor = decHoje ? dec.msg.match(/leilão: \S+ R\$ (-?\d+)/) : null, medDec = decHoje ? dec.msg.match(/mediana R\$ (\d+)/) : null;
+  const regra = med ? `valor executado no leilão até ${R$(med)} (mediana de ${rc.pregoes} pregões) → 15 bps; acima → 20 bps` : "sem histórico bastante: 20 bps";
+  if (st.ganho_dia) return cartao("Stop gain do dia", `${st.ganho_dia_bps} bps`, "disparou: posições zeradas", "pos");
+  if (valor && medDec) return cartao("Stop gain do dia", `${st.ganho_dia_bps} bps`, `valor no leilão ${R$(+valor[1])} ${+valor[1] <= +medDec[1] ? "≤" : ">"} mediana ${R$(+medDec[1])} · ainda não disparou`);
+  return cartao("Stop gain do dia", "15 ou 20 bps", `decidido depois dos leilões: ${regra}`);
+}
+
 function hojeGap(E) {
-  const st = E.status || {}, demo = st.modo === "demo", ops = st.operacoes || [];
+  const st = E.status || {}, demo = comOrdens(st.modo), ops = st.operacoes || [];
   return `<div class="grade">` +
-    cartao("Ordens executadas", st.sinais ?? 0, `simulação · ${st.ordens_enviadas || 0} ações com ordens no pré-leilão · ${st.leiloes || 0} leilões vistos · ${st.executadas || 0} executadas na demo`) +
+    cartao("Ordens executadas", demo ? st.executadas ?? 0 : st.sinais ?? 0, `${demo ? contaTxt(st.modo) + " · simulação " + (st.sinais ?? 0) : "simulação"} · ${st.ordens_enviadas || 0} ações com ordens no pré-leilão · ${st.leiloes || 0} leilões vistos`) +
     cartao("Mercado às 9h45", st.mercado_pct == null ? "—" : pct(st.mercado_pct), "WIN desde o leilão de fechamento das ações de ontem") +
-    cartao("Resultado do dia (simulação)", R$(st.resultado_sombra || 0), "a conta do backtest com a abertura do leilão", cls(st.resultado_sombra || 0)) +
-    cartao("Resultado do dia (conta demo)", demo ? R$(st.resultado_real || 0) : "—", demo ? "a demo não reproduz o leilão da B3" : "só no modo DEMO", demo ? cls(st.resultado_real || 0) : "") + `</div>` +
+    stopGain(E) +
+    cartao(`Resultado do dia (${demo ? contaTxt(st.modo) : "conta"})`, demo ? R$(st.resultado_real || 0) : "—", demo ? "líquido de taxas, no nosso magic" : "só com ordens", demo ? cls(st.resultado_real || 0) : "") +
+    cartao("Resultado do dia (simulação)", R$(st.resultado_sombra || 0), "a conta do backtest com a abertura do leilão", cls(st.resultado_sombra || 0)) + `</div>` +
     `<div class="rolagem" style="margin-top:10px"><table>` + htmlTabela([["Ação"], ["Lado"], ["Referência", 1], ["Compra", 1], ["Venda", 1], ["Abertura", 1], ["Situação"], ["Saída", 1], ["Resultado", 1]],
       ops.map(o => [esc(o.ativo), o.lado > 0 ? "compra" : o.lado < 0 ? "venda" : "—", px(o.ref), px(o.lim_c), px(o.lim_v), px(o.abertura),
-        esc(o.estado) + (o.real ? ` · executada na demo a ${px(o.ent_real)}` : ""), px(o.saida), o.estado === "encerrada" ? `<span class="${cls(o.liq)}">${pct(100 * o.liq)}</span>` : "—"]),
+        esc(o.estado) + (o.real ? ` · executada na ${contaTxt(st.modo)} a ${px(o.ent_real)}` : ""), px(o.saida), o.estado === "encerrada" ? `<span class="${cls(o.liq)}">${pct(100 * o.liq)}</span>` : "—"]),
       "nenhuma ordem executada hoje (ou o leilão de abertura ainda não aconteceu)") + `</table></div>`;
 }
 
 function cartoesEstrategia(E) {
-  const rs = E.resumo || {}, ref = E.referencia || {}, cap = E.capital_inicial || 2500, dias = E.dias || [];
-  const sim = dias.reduce((a, d) => a + (d.rs_sombra || 0), 0), hist = (E.simulacao_historico || []).reduce((a, h) => a + h.rs, 0);
-  return cartao(`Capital (${medida(E)})`, R$(cap + (rs.resultado || 0)), `R$ ${cap.toLocaleString("pt-BR")} iniciais + resultado`, cls(rs.resultado || 0)) +
-    cartao("Simulação no mesmo período", R$(sim), `a conta do backtest nos mesmos ${dias.length} dia(s) · antes da conta real (desde 28/10, R$ 5 mil por operação): ${R$(hist)}`, cls(sim)) +
-    cartao(`Resultado acumulado (${medida(E)})`, R$(rs.resultado || 0), `${rs.dias || 0} dias · ${rs.operacoes || 0} operações (${rs.operacoes_por_dia || 0}/dia)`, cls(rs.resultado || 0)) +
-    cartao("Acerto", rs.acerto_pct == null ? "—" : rs.acerto_pct.toLocaleString("pt-BR") + "%", "operações com resultado positivo") +
-    cartao("Ganho por operação", rs.por_operacao_pct == null ? "—" : pct(rs.por_operacao_pct, 3), `backtest: ${pct(ref.por_operacao_pct || 0, 2)}`, cls(rs.por_operacao_pct || 0)) +
+  const rs = E.resumo || {}, ref = E.referencia || {}, dias = E.dias || [], n = rs.dias || 0;
+  const sim = dias.reduce((a, d) => a + (d.rs_sombra || 0), 0), pos = n ? 100 * (rs.dias_positivos || 0) / n : null;
+  const num1 = v => v.toLocaleString("pt-BR", {maximumFractionDigits: 1});
+  return cartao(`Resultado acumulado (${medida(E)})`, R$(rs.resultado || 0), `${n} pregões · ${rs.operacoes || 0} operações (${(rs.operacoes_por_dia || 0).toLocaleString("pt-BR")} por pregão)`, cls(rs.resultado || 0)) +
+    cartao("Simulação nos mesmos pregões", R$(sim), "a conta do backtest com a abertura do leilão; a diferença mede a execução", cls(sim)) +
+    cartao("Média por pregão", rs.por_pregao == null ? "—" : R$(rs.por_pregao), `backtest 2024–26: ${R$(ref.por_pregao_rs || 0)} · fora da amostra: ${R$(ref.fora_por_pregao_rs || 0)}`, cls(rs.por_pregao || 0)) +
+    cartao("Pregões positivos", pos == null ? "—" : num1(pos) + "%", `${rs.dias_positivos || 0} de ${n} · backtest ${num1(100 - (ref.dias_negativos_pct || 0))}%, fora da amostra ${num1(100 - (ref.fora_dias_negativos_pct || 0))}%`) +
+    cartao("Acerto por operação", rs.acerto_pct == null ? "—" : rs.acerto_pct.toLocaleString("pt-BR") + "%", "operações da conta com resultado positivo") +
     cartao("Maior queda", R$(rs.maior_queda || 0), esc(E.travas || ""), (rs.maior_queda || 0) < 0 ? "neg" : "") +
-    cartao("Dias negativos seguidos", rs.dias_negativos_seguidos ?? 0, "trava em 10") +
-    cartao("Conta × simulação", rs.escorregamento_ticks == null ? "—" : rs.escorregamento_ticks.toLocaleString("pt-BR", {maximumFractionDigits: 2}) + " tick",
-      rs.operacoes_demo ? `por ordem; ${R$(rs.escorregamento_rs)} por operação, em ${rs.operacoes_demo} operações · ${rs.perdidas || 0} só na simulação, ${rs.so_na_demo || 0} só na conta` : "medido nas operações com ordens",
-      (rs.escorregamento_ticks || 0) > 0.5 ? "neg" : "");
+    cartao("Dias negativos seguidos", rs.dias_negativos_seguidos ?? 0, "trava em 15");
+}
+
+const TIPOS = {"no leilão": "executou no leilão, com a abertura passando o limite: a mesma operação da simulação",
+  "empate no limite": "abertura igual ao limite: a corretora executou, a simulação não conta",
+  "depois da abertura": "executou depois do leilão, antes do cancelamento chegar (o backtest não tem)",
+  "só na simulação": "a simulação executou e a conta não (ex.: venda recusada pela corretora)"};
+function tabelaTipos(E) {
+  tabela("tab-tipos", [["Execução"], ["Operações", 1], ["Acerto", 1], ["R$ (conta)", 1], ["R$ (simulação)", 1], ["O que é"]],
+    (E.por_tipo || []).map(t => [esc(t.tipo), t.operacoes, t.operacoes ? Math.round(100 * t.ganhos / t.operacoes) + "%" : "—",
+      t.tipo === "só na simulação" ? "—" : `<span class="${cls(t.rs_real)}">${R$(t.rs_real)}</span>`,
+      t.tipo === "empate no limite" ? "—" : `<span class="${cls(t.rs_sombra)}">${R$(t.rs_sombra)}</span>`, esc(TIPOS[t.tipo] || "")]),
+    "sem operações na conta ainda");
 }
 
 function render() {
@@ -206,12 +230,13 @@ function render() {
   } else {
     const E = ests[SEL] || {};
     document.getElementById("acum").innerHTML = cartoesEstrategia(E);
-    const cap = E.capital_inicial || 2500, hist = Object.fromEntries((E.simulacao_historico || []).map(h => [h.data, h.rs])), md = Object.fromEntries((E.dias || []).map(d => [d.data, d]));
+    tabelaTipos(E);
+    const cap = E.capital_inicial || 0, hist = Object.fromEntries((E.simulacao_historico || []).map(h => [h.data, h.rs])), md = Object.fromEntries((E.dias || []).map(d => [d.data, d]));
     const datas = [...new Set([...Object.keys(hist), ...Object.keys(md)])].sort();
     let s = cap, c = null;
     const pSim = [], pConta = [];
     datas.forEach(dt => { const d = md[dt]; s += (hist[dt] || 0) + (d ? d.rs_sombra : 0); pSim.push({data: dt, v: s}); if (d) c = (c ?? cap) + d.rs; pConta.push({data: dt, v: c}); });
-    curva([{nome: "Simulação (desde 28/10, R$ 5 mil por operação)", cor: COR.total, pontos: pSim}, {nome: medida(E) === "conta real" ? "Conta real" : medida(E), cor: COR.orb5, pontos: pConta}], cap);
+    curva([{nome: "Simulação (mesmos pregões)", cor: COR.total, pontos: pSim}, {nome: medida(E) === "conta real" ? "Conta real" : medida(E), cor: COR.orb5, pontos: pConta}], cap);
     document.getElementById("rot-barras").textContent = "Resultado por dia (R$)";
     barras(E.dias || []);
   }
@@ -221,21 +246,22 @@ function render() {
           Object.entries(mot).sort((p, q) => q[1] - p[1]).map(([t, v]) => `<div class="linha" style="margin-top:6px"><span style="min-width:240px">${esc(t)}</span><b>${v}</b></div>`).join("")
         : `<div class="vazio">as decisões do dia são gravadas depois do call de fechamento</div>`) + `</div>`; }).join("");
   const ops = sel.flatMap(k => (ests[k]?.operacoes || []).map(o => ({...o, k}))).sort((p, q) => p.data < q.data ? 1 : p.data > q.data ? -1 : 0).slice(0, 60);
-  tabela("tab-ops", [["Data"], ...(SEL === "todas" ? [["Estratégia"]] : []), ["Ação"], ["Lado"], ["Modo"], ["Gap", 1], ["Entrada", 1], ["Saída", 1], ["Motivo"], ["Resultado", 1], ["R$ (simulação)", 1], ["R$ (conta)", 1]],
-    ops.map(o => [o.data, ...(SEL === "todas" ? [`${chave(o.k)}${nome(o.k)}`] : []), esc(o.ativo), o.lado > 0 ? "compra" : "venda", esc(o.modo), pct(o.gap_pct),
-      px(o.entrada), px(o.saida), esc(o.motivo), `<span class="${cls(o.liq_pct)}">${pct(o.liq_pct, 3)}</span>`,
-      `<span class="${cls(o.rs_sombra)}">${R$(o.rs_sombra)}</span>`, !comOrdens(o.modo) ? "—" : o.executada ? `<span class="${cls(o.rs_real)}">${R$(o.rs_real)}</span>` : "não executada"]),
+  tabela("tab-ops", [["Data"], ["Ação"], ["Lado"], ["Execução"], ["Gap", 1], ["Abertura", 1], ["Entrada na conta", 1], ["Saída na conta", 1], ["Saída da simulação"], ["R$ (conta)", 1], ["R$ (simulação)", 1]],
+    ops.map(o => [o.data, esc(o.ativo), o.lado > 0 ? "compra" : "venda", esc(o.tipo || "—"), pct(o.gap_pct), px(o.abertura),
+      px(o.ent_real), px(o.saida_real), o.simulada ? esc(o.motivo) : "—",
+      !comOrdens(o.modo) ? "—" : o.executada ? `<span class="${cls(o.rs_real)}">${R$(o.rs_real)}</span>` : "não executada",
+      o.simulada ? `<span class="${cls(o.rs_sombra)}">${R$(o.rs_sombra)}</span>` : "—"]),
     "nenhuma operação registrada ainda");
   const evs = sel.flatMap(k => ests[k]?.eventos || []).sort((p, q) => p.quando < q.quando ? 1 : p.quando > q.quando ? -1 : 0).slice(0, 60);
   tabela("tab-eventos", [["Quando"], ...(SEL === "todas" ? [["Estratégia"]] : []), ["Tipo"], ["Mensagem"]],
     evs.map(e => [esc(e.quando), ...(SEL === "todas" ? [`${chave(e.estrategia)}${nome(e.estrategia)}`] : []), esc(e.tipo), esc(e.msg)]), "sem eventos");
   document.getElementById("rodape").innerHTML = sel.map(k => { const ref = ests[k]?.referencia || {};
-      return `<p>${chave(k)} <b>${nome(k)}</b> — referência do backtest: ${esc(ref.nota || "")} — ${pct(ref.ao_ano_pct || 0, 1)} ao ano${ref.fora_da_amostra_ao_ano_pct == null ? "" : `, ${pct(ref.fora_da_amostra_ao_ano_pct, 1)} fora da amostra`}.</p>`; }).join("") +
-    `<p>"Simulação" é a conta do backtest feita pela EA sobre os dados do dia; a diferença para a conta real mede a execução. Resultados em R$ da conta real a partir de 01/12/2026, com capital inicial de R$ 2.500; antes disso, a simulação da conta demo, refeita com R$ 5 mil por operação. O painel não mostra saldo nem número da conta.</p>`;
+      return `<p>${chave(k)} <b>${nome(k)}</b> — referência: ${esc(ref.nota || "")}.</p>`; }).join("") +
+    `<p>"Simulação" é a conta do backtest feita pela EA sobre os dados do dia (só as execuções no leilão que passam o limite); a diferença para a conta real mede a execução. Resultados em R$ da conta real a partir de 18/12/2026, lote de 100 ações por ordem, líquidos de taxas. Stop gain do dia de 20 bps desde 18/12; regra de capital (15 bps em dia de pouco capital) desde 28/12. O painel não mostra saldo nem número da conta.</p>`;
 }
 
 function escolhe(s) {
-  SEL = "orb5";
+  SEL = "gaplim";
   if (location.hash.slice(1) !== SEL) history.replaceState(null, "", "#" + SEL);
   if (DADOS) render();
 }
