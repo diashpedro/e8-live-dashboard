@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-28T13:00:03Z",
+ "gerado": "2026-12-28T13:03:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "gaplim": 26
   },
   "memoria_mib": {
-   "fixa": 639,
-   "total": 3066,
+   "fixa": 662,
+   "total": 3067,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.28 09:59:56",
+    "atualizado": "2026.12.28 10:02:56",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "pré-leilão (ordens no livro)",
+    "fase": "pregão",
     "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
@@ -29,7 +29,7 @@
     "parado_estrategia": false,
     "mercado_pct": -0.84,
     "ordens_enviadas": 76,
-    "leiloes": 0,
+    "leiloes": 1,
     "sinais": 0,
     "executadas": 0,
     "resultado_sombra": 0.0,
@@ -4168,6 +4168,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.28 10:03:01",
+     "tipo": "LEILAO",
+     "msg": "AZZA3 abriu 13.85 às 10:03 (limites 13.53 / 13.80): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 10:03:01",
+     "tipo": "LEILAO",
+     "msg": "GGBR4 abriu 24.47 às 10:03 (limites 24.53 / 24.87): simulação compra",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 10:03:01",
+     "tipo": "LEILAO",
+     "msg": "EMBJ3 abriu 114.50 às 10:03 (limites 114.50 / 116.06): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.28 09:45:09",
      "tipo": "ORDENS",
      "msg": "73 de 76 ações com as duas ordens no livro (8497 ms)",
@@ -4627,24 +4645,6 @@
      "quando": "2026.12.23 10:03:45",
      "tipo": "LEILAO",
      "msg": "PETR3 abriu 45.58 às 10:03 (limites 45.76 / 46.65): simulação compra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:42",
-     "tipo": "LEILAO",
-     "msg": "COGN3 abriu 1.75 às 10:03 (limites 1.71 / 1.74): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:37",
-     "tipo": "LEILAO",
-     "msg": "BBSE3 abriu 36.00 às 10:03 (limites 35.65 / 35.93): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:36",
-     "tipo": "LEILAO",
-     "msg": "PETR4 abriu 40.26 às 10:03 (limites 40.29 / 41.22): simulação compra",
      "estrategia": "gaplim"
     }
    ],
