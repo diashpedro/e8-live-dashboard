@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-27T12:30:04Z",
+ "gerado": "2026-12-28T12:00:04Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 91
+   "gaplim": 27
   },
   "memoria_mib": {
-   "fixa": 341,
-   "total": 2731,
+   "fixa": 348,
+   "total": 2738,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.27 09:25:33",
+    "atualizado": "2026.12.28 08:55:32",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "fim de semana",
+    "fase": "antes da preparação",
     "call": "16:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
@@ -4168,6 +4168,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.28 00:30:32",
+     "tipo": "INIT",
+     "msg": "EA_GAPLIM iniciada: modo REAL, 76 ações, magic 885099, WIN WIN$, 100 R$ por ordem, negociação automática liberada",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.27 00:30:33",
      "tipo": "INIT",
      "msg": "EA_GAPLIM iniciada: modo REAL, 76 ações, magic 885099, WIN WIN$, 100 R$ por ordem, negociação automática liberada",
@@ -4640,12 +4646,6 @@
      "tipo": "LEILAO",
      "msg": "ALOS3 abriu 27.12 às 10:03 (limites 26.71 / 27.12): simulação nada",
      "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:01:01",
-     "tipo": "LEILAO",
-     "msg": "MULT3 abriu 27.87 às 10:01 (limites 27.46 / 27.87): simulação nada",
-     "estrategia": "gaplim"
     }
    ],
    "referencia": {
@@ -4689,7 +4689,7 @@
     "mediana": 60853.0,
     "pregoes": 59,
     "decisao": null,
-    "hoje": "2026-12-27"
+    "hoje": "2026-12-28"
    }
   }
  },
