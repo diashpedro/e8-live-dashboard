@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-28T13:06:02Z",
+ "gerado": "2026-12-28T13:09:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 26
+   "gaplim": 25
   },
   "memoria_mib": {
-   "fixa": 664,
+   "fixa": 665,
    "total": 3069,
    "teto": 3072
   }
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.28 10:05:56",
+    "atualizado": "2026.12.28 10:08:56",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -29,11 +29,11 @@
     "parado_estrategia": false,
     "mercado_pct": -0.84,
     "ordens_enviadas": 76,
-    "leiloes": 60,
-    "sinais": 16,
-    "executadas": 22,
-    "resultado_sombra": 151.83,
-    "resultado_real": 178.01,
+    "leiloes": 76,
+    "sinais": 20,
+    "executadas": 28,
+    "resultado_sombra": 202.33,
+    "resultado_real": 238.6,
     "operacoes": [
      {
       "ativo": "ALOS3",
@@ -62,6 +62,20 @@
       "liq": 0.0,
       "real": true,
       "ent_real": 13.85
+     },
+     {
+      "ativo": "B3SA3",
+      "lado": 0,
+      "ref": 15.09,
+      "lim_c": 14.97,
+      "lim_v": 15.21,
+      "abertura": 15.19,
+      "lote": 100,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 15.21
      },
      {
       "ativo": "BBAS3",
@@ -146,6 +160,20 @@
       "liq": 0.0,
       "real": true,
       "ent_real": 10.86
+     },
+     {
+      "ativo": "CMIN3",
+      "lado": 0,
+      "ref": 4.82,
+      "lim_c": 4.78,
+      "lim_v": 4.85,
+      "abertura": 4.78,
+      "lote": 100,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 4.78
      },
      {
       "ativo": "CSAN3",
@@ -246,6 +274,20 @@
       "ent_real": 11.08
      },
      {
+      "ativo": "HAPV3",
+      "lado": -1,
+      "ref": 5.09,
+      "lim_c": 5.04,
+      "lim_v": 5.14,
+      "abertura": 5.17,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 5.17
+     },
+     {
       "ativo": "LREN3",
       "lado": 0,
       "ref": 8.51,
@@ -286,6 +328,20 @@
       "liq": 0.0,
       "real": true,
       "ent_real": 27.95
+     },
+     {
+      "ativo": "PRIO3",
+      "lado": -1,
+      "ref": 56.37,
+      "lim_c": 55.72,
+      "lim_v": 57.02,
+      "abertura": 57.88,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 57.88
      },
      {
       "ativo": "SMFT3",
@@ -342,6 +398,34 @@
       "liq": 0.0,
       "real": true,
       "ent_real": 35.78
+     },
+     {
+      "ativo": "WEGE3",
+      "lado": 1,
+      "ref": 47.0,
+      "lim_c": 46.8,
+      "lim_v": 47.2,
+      "abertura": 46.7,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 46.7
+     },
+     {
+      "ativo": "YDUQ3",
+      "lado": -1,
+      "ref": 9.82,
+      "lim_c": 9.75,
+      "lim_v": 9.89,
+      "abertura": 9.94,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 9.94
      }
     ]
    },
@@ -4477,6 +4561,48 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.28 10:07:20",
+     "tipo": "LEILOES",
+     "msg": "leilões encerrados: simulação 4 compras e 16 vendas",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 10:07:20",
+     "tipo": "LEILAO",
+     "msg": "WEGE3 abriu 46.70 às 10:07 (limites 46.80 / 47.20): simulação compra",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 10:07:20",
+     "tipo": "LEILAO",
+     "msg": "HAPV3 abriu 5.17 às 10:07 (limites 5.04 / 5.14): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 10:07:20",
+     "tipo": "LEILAO",
+     "msg": "B3SA3 abriu 15.19 às 10:07 (limites 14.97 / 15.21): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 10:07:20",
+     "tipo": "LEILAO",
+     "msg": "PRIO3 abriu 57.88 às 10:07 (limites 55.72 / 57.02): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 10:07:20",
+     "tipo": "LEILAO",
+     "msg": "YDUQ3 abriu 9.94 às 10:07 (limites 9.75 / 9.89): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 10:07:20",
+     "tipo": "LEILAO",
+     "msg": "CMIN3 abriu 4.78 às 10:07 (limites 4.78 / 4.85): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.28 10:05:01",
      "tipo": "LEILAO",
      "msg": "LREN3 abriu 8.55 às 10:05 (limites 8.42 / 8.59): simulação nada",
@@ -4912,48 +5038,6 @@
      "quando": "2026.12.23 10:20:00",
      "tipo": "ZERADA",
      "msg": "COGN3: 100 ações nossas -- stop gain do dia",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:20:00",
-     "tipo": "ZERADA",
-     "msg": "CMIG4: 100 ações nossas -- stop gain do dia",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:20:00",
-     "tipo": "ZERADA",
-     "msg": "CEAB3: 100 ações nossas -- stop gain do dia",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:20:00",
-     "tipo": "ZERADA",
-     "msg": "BPAC11: 100 ações nossas -- stop gain do dia",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:20:00",
-     "tipo": "ZERADA",
-     "msg": "BBSE3: 100 ações nossas -- stop gain do dia",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:20:00",
-     "tipo": "ZERADA",
-     "msg": "BBDC4: 100 ações nossas -- stop gain do dia",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:20:00",
-     "tipo": "ZERADA",
-     "msg": "BBAS3: 100 ações nossas -- stop gain do dia",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:20:00",
-     "tipo": "ZERADA",
-     "msg": "B3SA3: 100 ações nossas -- stop gain do dia",
      "estrategia": "gaplim"
     }
    ],
