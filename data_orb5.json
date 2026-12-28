@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-28T12:30:02Z",
+ "gerado": "2026-12-28T12:33:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 85
+   "gaplim": 86
   },
   "memoria_mib": {
-   "fixa": 358,
-   "total": 2748,
+   "fixa": 603,
+   "total": 3037,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.28 09:25:32",
+    "atualizado": "2026.12.28 09:32:56",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
     "parado_dia": false,
@@ -4168,6 +4168,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.28 09:31:26",
+     "tipo": "DIA",
+     "msg": "pregão 2026.12.28 preparado: 76 de 76 ações com histórico, 283 pregões de WIN até 2026.12.23, modo REAL (ordens), saída 10 min antes do call",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 09:31:26",
+     "tipo": "CAPITAL",
+     "msg": "mediana do valor executado no leilão nos 59 pregões anteriores: R$ 60853 (até ela, stop gain do dia de 15 bps",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 09:31:26",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ 698, queda R$ -83, dias negativos seguidos 0",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 09:31:26",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.28 00:30:32",
      "tipo": "INIT",
      "msg": "EA_GAPLIM iniciada: modo REAL, 76 ações, magic 885099, WIN WIN$, 100 R$ por ordem, negociação automática liberada",
@@ -4621,30 +4645,6 @@
      "quando": "2026.12.23 10:03:02",
      "tipo": "LEILAO",
      "msg": "HYPE3 abriu 22.65 às 10:03 (limites 22.34 / 22.65): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:01",
-     "tipo": "LEILAO",
-     "msg": "DIRR3 abriu 9.24 às 10:03 (limites 9.11 / 9.28): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:00",
-     "tipo": "LEILAO",
-     "msg": "BPAC11 abriu 54.54 às 10:03 (limites 53.70 / 54.47): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:00",
-     "tipo": "LEILAO",
-     "msg": "B3SA3 abriu 15.37 às 10:03 (limites 15.14 / 15.37): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:00",
-     "tipo": "LEILAO",
-     "msg": "ALOS3 abriu 27.12 às 10:03 (limites 26.71 / 27.12): simulação nada",
      "estrategia": "gaplim"
     }
    ],
