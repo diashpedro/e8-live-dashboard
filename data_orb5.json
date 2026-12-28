@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-28T21:21:01Z",
+ "gerado": "2026-12-28T21:24:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 81
+   "gaplim": 82
   },
   "memoria_mib": {
-   "fixa": 672,
-   "total": 2999,
+   "fixa": 665,
+   "total": 2993,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.28 18:19:59",
+    "atualizado": "2026.12.28 18:23:34",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "encerrado",
@@ -5439,6 +5439,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.28 18:21:04",
+     "tipo": "FECHAMENTOS",
+     "msg": "último negócio de 76 de 76 ações gravado (0 diferente da barra de 5 min)",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.28 18:05:00",
      "tipo": "FIM",
      "msg": "pregão encerrado",
@@ -5910,12 +5916,6 @@
      "quando": "2026.12.25 09:31:14",
      "tipo": "CALL",
      "msg": "call de fechamento previsto às 17:55: saída 17:45",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.25 00:30:39",
-     "tipo": "INIT",
-     "msg": "EA_GAPLIM iniciada: modo REAL, 76 ações, magic 885099, WIN WIN$, 100 R$ por ordem, negociação automática liberada",
      "estrategia": "gaplim"
     }
    ],
