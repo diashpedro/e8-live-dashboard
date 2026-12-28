@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-28T12:45:03Z",
+ "gerado": "2026-12-28T12:48:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 86
+   "gaplim": 25
   },
   "memoria_mib": {
-   "fixa": 608,
-   "total": 3042,
+   "fixa": 611,
+   "total": 3045,
    "teto": 3072
   }
  },
@@ -18,17 +18,17 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.28 09:44:56",
+    "atualizado": "2026.12.28 09:47:56",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "pré-abertura",
+    "fase": "pré-leilão (ordens no livro)",
     "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
     "parado_dia": false,
     "parado_estrategia": false,
-    "mercado_pct": null,
-    "ordens_enviadas": 0,
+    "mercado_pct": -0.84,
+    "ordens_enviadas": 76,
     "leiloes": 0,
     "sinais": 0,
     "executadas": 0,
@@ -4168,6 +4168,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.28 09:45:09",
+     "tipo": "ORDENS",
+     "msg": "73 de 76 ações com as duas ordens no livro (8497 ms)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 09:45:04",
+     "tipo": "REJEITADA",
+     "msg": "CSNA3 venda 100 a 2.98: retcode 10006 (rejected)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 09:45:04",
+     "tipo": "REJEITADA",
+     "msg": "CSMG3 venda 100 a 57.55: retcode 10006 (rejected)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.28 09:45:03",
+     "tipo": "REJEITADA",
+     "msg": "CMIN3 venda 100 a 4.85: retcode 10006 (rejected)",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.28 09:45:00",
      "tipo": "SINAL",
      "msg": "WIN às 9h45 168300, no fechamento das ações de ontem 169725: mercado -0.84%",
@@ -4621,30 +4645,6 @@
      "quando": "2026.12.23 10:03:36",
      "tipo": "LEILAO",
      "msg": "PETR4 abriu 40.26 às 10:03 (limites 40.29 / 41.22): simulação compra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:34",
-     "tipo": "LEILAO",
-     "msg": "ITUB4 abriu 39.00 às 10:03 (limites 38.64 / 38.98): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:32",
-     "tipo": "LEILAO",
-     "msg": "PRIO3 abriu 55.95 às 10:03 (limites 56.06 / 57.37): simulação compra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:31",
-     "tipo": "LEILAO",
-     "msg": "HAPV3 abriu 5.41 às 10:03 (limites 5.29 / 5.40): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.23 10:03:02",
-     "tipo": "LEILAO",
-     "msg": "ISAE4 abriu 26.03 às 10:03 (limites 25.81 / 26.03): simulação nada",
      "estrategia": "gaplim"
     }
    ],
