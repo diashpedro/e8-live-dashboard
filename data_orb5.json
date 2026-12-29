@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-29T13:03:02Z",
+ "gerado": "2026-12-29T13:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 20
+   "gaplim": 21
   },
   "memoria_mib": {
-   "fixa": 688,
-   "total": 3067,
+   "fixa": 689,
+   "total": 3068,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.29 10:02:40",
+    "atualizado": "2026.12.29 10:05:40",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -29,12 +29,26 @@
     "parado_estrategia": false,
     "mercado_pct": 0.024,
     "ordens_enviadas": 76,
-    "leiloes": 27,
+    "leiloes": 58,
     "sinais": 1,
-    "executadas": 2,
-    "resultado_sombra": -0.87,
-    "resultado_real": 5.43,
+    "executadas": 3,
+    "resultado_sombra": -2.87,
+    "resultado_real": -7.21,
     "operacoes": [
+     {
+      "ativo": "KLBN11",
+      "lado": 0,
+      "ref": 13.9,
+      "lim_c": 13.85,
+      "lim_v": 13.95,
+      "abertura": 13.9,
+      "lote": 100,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 13.95
+     },
      {
       "ativo": "PSSA3",
       "lado": -1,
@@ -5075,6 +5089,18 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.29 10:06:01",
+     "tipo": "LEILAO",
+     "msg": "VIVT3 abriu 35.95 às 10:06 (limites 35.57 / 35.86): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 10:06:01",
+     "tipo": "LEILAO",
+     "msg": "NATU3 abriu 3.90 às 10:06 (limites 3.84 / 3.90): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.29 10:03:01",
      "tipo": "LEILAO",
      "msg": "KLBN11 abriu 13.90 às 10:03 (limites 13.85 / 13.95): simulação nada",
@@ -5540,18 +5566,6 @@
      "quando": "2026.12.28 10:03:33",
      "tipo": "LEILAO",
      "msg": "MBRF3 abriu 18.26 às 10:03 (limites 18.30 / 18.49): simulação compra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:32",
-     "tipo": "LEILAO",
-     "msg": "CMIG4 abriu 10.86 às 10:03 (limites 10.77 / 10.84): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:32",
-     "tipo": "LEILAO",
-     "msg": "GOAU4 abriu 11.08 às 10:03 (limites 11.08 / 11.20): simulação nada",
      "estrategia": "gaplim"
     }
    ],
