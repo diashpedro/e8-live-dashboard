@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-29T13:09:02Z",
+ "gerado": "2026-12-29T13:12:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 80
+   "gaplim": 81
   },
   "memoria_mib": {
-   "fixa": 690,
-   "total": 3069,
+   "fixa": 686,
+   "total": 3062,
    "teto": 3072
   }
  },
@@ -18,22 +18,22 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.29 10:08:41",
+    "atualizado": "2026.12.29 10:11:41",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
     "call": "17:55",
-    "ganho_dia_bps": 20,
+    "ganho_dia_bps": 15,
     "ganho_dia": false,
     "parado_dia": false,
     "parado_estrategia": false,
     "mercado_pct": 0.024,
     "ordens_enviadas": 76,
-    "leiloes": 75,
-    "sinais": 9,
-    "executadas": 13,
-    "resultado_sombra": 45.52,
-    "resultado_real": 36.54,
+    "leiloes": 76,
+    "sinais": 10,
+    "executadas": 14,
+    "resultado_sombra": 42.09,
+    "resultado_real": 3.11,
     "operacoes": [
      {
       "ativo": "BBDC3",
@@ -43,9 +43,9 @@
       "lim_v": 12.94,
       "abertura": 13.0,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 12.95,
+      "liq": 0.003771,
       "real": true,
       "ent_real": 13.0
      },
@@ -57,9 +57,9 @@
       "lim_v": 14.07,
       "abertura": 14.09,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 14.1,
+      "liq": -0.000815,
       "real": true,
       "ent_real": 14.09
      },
@@ -71,9 +71,9 @@
       "lim_v": 21.75,
       "abertura": 21.78,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 21.7,
+      "liq": 0.003443,
       "real": true,
       "ent_real": 21.78
      },
@@ -85,9 +85,9 @@
       "lim_v": 21.95,
       "abertura": 21.97,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 21.9,
+      "liq": 0.002499,
       "real": true,
       "ent_real": 21.97
      },
@@ -106,6 +106,20 @@
       "ent_real": 13.95
      },
      {
+      "ativo": "MGLU3",
+      "lado": 1,
+      "ref": 10.07,
+      "lim_c": 9.91,
+      "lim_v": 10.24,
+      "abertura": 9.42,
+      "lote": 100,
+      "estado": "encerrada",
+      "saida": 9.41,
+      "liq": -0.000991,
+      "real": true,
+      "ent_real": 9.42
+     },
+     {
       "ativo": "MULT3",
       "lado": -1,
       "ref": 27.53,
@@ -113,9 +127,9 @@
       "lim_v": 27.74,
       "abertura": 27.76,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 27.72,
+      "liq": 0.000801,
       "real": true,
       "ent_real": 27.76
      },
@@ -141,9 +155,9 @@
       "lim_v": 40.7,
       "abertura": 40.76,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 40.73,
+      "liq": 0.000153,
       "real": true,
       "ent_real": 40.76
      },
@@ -169,9 +183,9 @@
       "lim_v": 27.89,
       "abertura": 27.99,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 27.86,
+      "liq": 0.004006,
       "real": true,
       "ent_real": 27.99
      },
@@ -197,9 +211,9 @@
       "lim_v": 2.69,
       "abertura": 2.73,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 2.73,
+      "liq": -0.002292,
       "real": true,
       "ent_real": 2.73
      },
@@ -211,9 +225,9 @@
       "lim_v": 35.86,
       "abertura": 35.95,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 35.8,
+      "liq": 0.003573,
       "real": true,
       "ent_real": 35.95
      }
@@ -5229,6 +5243,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.29 10:10:05",
+     "tipo": "GANHO_DIA",
+     "msg": "simulação: R$ 40 = 19 bps de R$ 21545 no fechamento das 10:10 -- sai na abertura desta barra",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 10:10:05",
+     "tipo": "CAPITAL",
+     "msg": "valor executado no leilão: real R$ 25621, simulação R$ 21545",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 10:10:05",
+     "tipo": "LEILOES",
+     "msg": "leilões encerrados: simulação 1 compras e 9 vendas",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 10:10:05",
+     "tipo": "LEILAO",
+     "msg": "MGLU3 abriu 9.42 às 10:10 (limites 9.91 / 10.24): simulação compra",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.29 10:07:27",
      "tipo": "LEILAO",
      "msg": "UGPA3 abriu 32.07 às 10:07 (limites 31.76 / 32.12): simulação nada",
@@ -5683,30 +5721,6 @@
      "tipo": "LEILAO",
      "msg": "CURY3 abriu 26.70 às 10:03 (limites 26.12 / 26.61): simulação venda",
      "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:56",
-     "tipo": "LEILAO",
-     "msg": "BBDC4 abriu 14.20 às 10:03 (limites 13.98 / 14.16): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:56",
-     "tipo": "LEILAO",
-     "msg": "CYRE3 abriu 20.10 às 10:03 (limites 19.85 / 20.12): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:51",
-     "tipo": "LEILAO",
-     "msg": "BPAC11 abriu 54.66 às 10:03 (limites 53.64 / 54.43): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:51",
-     "tipo": "LEILAO",
-     "msg": "BBDC3 abriu 13.07 às 10:03 (limites 12.85 / 13.07): simulação nada",
-     "estrategia": "gaplim"
     }
    ],
    "referencia": {
@@ -5750,9 +5764,9 @@
     "mediana": 61112.5,
     "pregoes": 60,
     "decisao": {
-     "quando": "2026.12.28 10:10:00",
+     "quando": "2026.12.29 10:10:05",
      "tipo": "CAPITAL",
-     "msg": "valor executado no leilão: real R$ 61766, simulação R$ 47114",
+     "msg": "valor executado no leilão: real R$ 25621, simulação R$ 21545",
      "estrategia": "gaplim"
     },
     "hoje": "2026-12-29"
