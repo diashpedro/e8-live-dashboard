@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-29T20:42:02Z",
+ "gerado": "2026-12-29T20:45:05Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 78
+   "gaplim": 81
   },
   "memoria_mib": {
    "fixa": 1275,
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.29 17:41:46",
+    "atualizado": "2026.12.29 17:44:46",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -33,7 +33,7 @@
     "sinais": 10,
     "executadas": 14,
     "resultado_sombra": 42.09,
-    "resultado_real": -306.91,
+    "resultado_real": -321.91,
     "operacoes": [
      {
       "ativo": "BBDC3",
@@ -5243,6 +5243,90 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.29 17:45:01",
+     "tipo": "ZERADA",
+     "msg": "VIVT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:01",
+     "tipo": "ZERADA",
+     "msg": "VAMO3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "UGPA3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "RENT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "RDOR3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "PSSA3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "NATU3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "MULT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "MGLU3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "KLBN11: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "HYPE3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "FLRY3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "BBDC4: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 17:45:00",
+     "tipo": "ZERADA",
+     "msg": "BBDC3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.29 10:10:05",
      "tipo": "GANHO_DIA",
      "msg": "simulação: R$ 40 = 19 bps de R$ 21545 no fechamento das 10:10 -- sai na abertura desta barra",
@@ -5636,90 +5720,6 @@
      "quando": "2026.12.28 10:10:00",
      "tipo": "GANHO_DIA",
      "msg": "conta: R$ 239 = 36 bps de R$ 66158 no fechamento das 10:10 -- zerando o nosso volume",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:10:00",
-     "tipo": "GANHO_DIA",
-     "msg": "simulação: R$ 210 = 45 bps de R$ 47114 no fechamento das 10:10 -- sai na abertura desta barra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:10:00",
-     "tipo": "CAPITAL",
-     "msg": "valor executado no leilão: real R$ 61766, simulação R$ 47114",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:07:20",
-     "tipo": "LEILOES",
-     "msg": "leilões encerrados: simulação 4 compras e 16 vendas",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:07:20",
-     "tipo": "LEILAO",
-     "msg": "WEGE3 abriu 46.70 às 10:07 (limites 46.80 / 47.20): simulação compra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:07:20",
-     "tipo": "LEILAO",
-     "msg": "HAPV3 abriu 5.17 às 10:07 (limites 5.04 / 5.14): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:07:20",
-     "tipo": "LEILAO",
-     "msg": "B3SA3 abriu 15.19 às 10:07 (limites 14.97 / 15.21): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:07:20",
-     "tipo": "LEILAO",
-     "msg": "PRIO3 abriu 57.88 às 10:07 (limites 55.72 / 57.02): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:07:20",
-     "tipo": "LEILAO",
-     "msg": "YDUQ3 abriu 9.94 às 10:07 (limites 9.75 / 9.89): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:07:20",
-     "tipo": "LEILAO",
-     "msg": "CMIN3 abriu 4.78 às 10:07 (limites 4.78 / 4.85): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:05:01",
-     "tipo": "LEILAO",
-     "msg": "LREN3 abriu 8.55 às 10:05 (limites 8.42 / 8.59): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:04:01",
-     "tipo": "LEILAO",
-     "msg": "VIVT3 abriu 35.78 às 10:04 (limites 35.83 / 36.11): simulação compra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:59",
-     "tipo": "LEILAO",
-     "msg": "TEND3 abriu 16.04 às 10:03 (limites 15.72 / 15.94): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:58",
-     "tipo": "LEILAO",
-     "msg": "BBAS3 abriu 14.42 às 10:03 (limites 14.18 / 14.33): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:57",
-     "tipo": "LEILAO",
-     "msg": "CURY3 abriu 26.70 às 10:03 (limites 26.12 / 26.61): simulação venda",
      "estrategia": "gaplim"
     }
    ],
