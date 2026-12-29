@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-29T13:00:04Z",
+ "gerado": "2026-12-29T13:03:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 22
+   "gaplim": 20
   },
   "memoria_mib": {
-   "fixa": 636,
-   "total": 3072,
+   "fixa": 688,
+   "total": 3067,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.29 09:59:40",
+    "atualizado": "2026.12.29 10:02:40",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "pré-leilão (ordens no livro)",
+    "fase": "pregão",
     "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
@@ -29,12 +29,41 @@
     "parado_estrategia": false,
     "mercado_pct": 0.024,
     "ordens_enviadas": 76,
-    "leiloes": 0,
-    "sinais": 0,
-    "executadas": 0,
-    "resultado_sombra": 0.0,
-    "resultado_real": 0.0,
-    "operacoes": []
+    "leiloes": 27,
+    "sinais": 1,
+    "executadas": 2,
+    "resultado_sombra": -0.87,
+    "resultado_real": 5.43,
+    "operacoes": [
+     {
+      "ativo": "PSSA3",
+      "lado": -1,
+      "ref": 40.51,
+      "lim_c": 40.32,
+      "lim_v": 40.7,
+      "abertura": 40.76,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 40.76
+     },
+     {
+      "ativo": "RDOR3",
+      "lado": 0,
+      "ref": 36.63,
+      "lim_c": 36.41,
+      "lim_v": 36.86,
+      "abertura": 36.86,
+      "lote": 100,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 36.86
+     }
+    ]
    },
    "resumo": {
     "dias": 5,
@@ -5046,6 +5075,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.29 10:03:01",
+     "tipo": "LEILAO",
+     "msg": "KLBN11 abriu 13.90 às 10:03 (limites 13.85 / 13.95): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 10:01:01",
+     "tipo": "LEILAO",
+     "msg": "RDOR3 abriu 36.86 às 10:01 (limites 36.41 / 36.86): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.29 10:00:10",
+     "tipo": "LEILAO",
+     "msg": "PSSA3 abriu 40.76 às 10:00 (limites 40.32 / 40.70): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.29 09:45:10",
      "tipo": "ORDENS",
      "msg": "73 de 76 ações com as duas ordens no livro (9020 ms)",
@@ -5505,24 +5552,6 @@
      "quando": "2026.12.28 10:03:32",
      "tipo": "LEILAO",
      "msg": "GOAU4 abriu 11.08 às 10:03 (limites 11.08 / 11.20): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:01",
-     "tipo": "LEILAO",
-     "msg": "AZZA3 abriu 13.85 às 10:03 (limites 13.53 / 13.80): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:01",
-     "tipo": "LEILAO",
-     "msg": "GGBR4 abriu 24.47 às 10:03 (limites 24.53 / 24.87): simulação compra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 10:03:01",
-     "tipo": "LEILAO",
-     "msg": "EMBJ3 abriu 114.50 às 10:03 (limites 114.50 / 116.06): simulação nada",
      "estrategia": "gaplim"
     }
    ],
