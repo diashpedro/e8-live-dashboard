@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-29T12:42:02Z",
+ "gerado": "2026-12-29T12:45:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "gaplim": 81
   },
   "memoria_mib": {
-   "fixa": 605,
-   "total": 3064,
+   "fixa": 606,
+   "total": 3061,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 2.000 no dia; para com queda de R$ 5 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.29 09:41:36",
+    "atualizado": "2026.12.29 09:44:36",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pré-abertura",
@@ -5046,6 +5046,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.29 09:45:01",
+     "tipo": "SINAL",
+     "msg": "WIN às 9h45 169615, no fechamento das ações de ontem 169575: mercado +0.02%",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.29 09:31:35",
      "tipo": "DIA",
      "msg": "pregão 2026.12.29 preparado: 76 de 76 ações com histórico, 283 pregões de WIN até 2026.12.28, modo REAL (ordens), saída 10 min antes do call",
@@ -5517,12 +5523,6 @@
      "quando": "2026.12.28 09:45:03",
      "tipo": "REJEITADA",
      "msg": "CMIN3 venda 100 a 4.85: retcode 10006 (rejected)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.28 09:45:00",
-     "tipo": "SINAL",
-     "msg": "WIN às 9h45 168300, no fechamento das ações de ontem 169725: mercado -0.84%",
      "estrategia": "gaplim"
     }
    ],
