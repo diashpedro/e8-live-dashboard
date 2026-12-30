@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T13:15:03Z",
+ "gerado": "2026-12-30T13:18:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 92
+   "gaplim": 90
   },
   "memoria_mib": {
    "fixa": 656,
-   "total": 3067,
+   "total": 3061,
    "teto": 3072
   }
  },
@@ -18,13 +18,13 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.30 10:14:48",
+    "atualizado": "2026.12.30 10:17:48",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
     "call": "17:55",
     "ganho_dia_bps": 15,
-    "ganho_dia": false,
+    "ganho_dia": true,
     "parado_dia": false,
     "parado_estrategia": false,
     "mercado_pct": 0.181,
@@ -32,8 +32,8 @@
     "leiloes": 76,
     "sinais": 9,
     "executadas": 13,
-    "resultado_sombra": 94.36,
-    "resultado_real": 162.04,
+    "resultado_sombra": 80.86,
+    "resultado_real": 164.05,
     "operacoes": [
      {
       "ativo": "AXIA3",
@@ -57,9 +57,9 @@
       "lim_v": 15.04,
       "abertura": 15.07,
       "lote": 300,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 14.93,
+      "liq": 0.009162,
       "real": true,
       "ent_real": 15.07
      },
@@ -71,9 +71,9 @@
       "lim_v": 37.7,
       "abertura": 37.78,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 37.72,
+      "liq": 0.00126,
       "real": true,
       "ent_real": 37.78
      },
@@ -85,9 +85,9 @@
       "lim_v": 10.94,
       "abertura": 10.96,
       "lote": 500,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 10.93,
+      "liq": 0.002733,
       "real": true,
       "ent_real": 10.96
      },
@@ -99,9 +99,9 @@
       "lim_v": 19.31,
       "abertura": 19.38,
       "lote": 300,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 19.31,
+      "liq": 0.002894,
       "real": true,
       "ent_real": 19.38
      },
@@ -141,9 +141,9 @@
       "lim_v": 39.55,
       "abertura": 39.59,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 39.48,
+      "liq": 0.002192,
       "real": true,
       "ent_real": 39.59
      },
@@ -169,9 +169,9 @@
       "lim_v": 48.08,
       "abertura": 46.89,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 46.91,
+      "liq": 7.3e-05,
       "real": true,
       "ent_real": 46.89
      },
@@ -183,9 +183,9 @@
       "lim_v": 39.18,
       "abertura": 39.29,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 39.19,
+      "liq": 0.002212,
       "real": true,
       "ent_real": 39.29
      },
@@ -197,9 +197,9 @@
       "lim_v": 35.95,
       "abertura": 35.96,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 35.98,
+      "liq": -0.001155,
       "real": true,
       "ent_real": 35.96
      },
@@ -211,9 +211,9 @@
       "lim_v": 47.51,
       "abertura": 47.54,
       "lote": 100,
-      "estado": "aberta",
-      "saida": 0.0,
-      "liq": 0.0,
+      "estado": "encerrada",
+      "saida": 47.62,
+      "liq": -0.002248,
       "real": true,
       "ent_real": 47.54
      }
@@ -5673,6 +5673,48 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.30 10:15:04",
+     "tipo": "ZERADA",
+     "msg": "WEGE3: 100 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:04",
+     "tipo": "ZERADA",
+     "msg": "VIVT3: 100 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:04",
+     "tipo": "ZERADA",
+     "msg": "TAEE11: 100 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:04",
+     "tipo": "ZERADA",
+     "msg": "PETR3: 100 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:04",
+     "tipo": "ZERADA",
+     "msg": "KLBN11: 400 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:04",
+     "tipo": "ZERADA",
+     "msg": "ITUB4: 100 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:04",
+     "tipo": "ZERADA",
+     "msg": "FLRY3: 200 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.30 10:15:02",
      "tipo": "ZERADA",
      "msg": "EGIE3: 200 ações nossas -- stop gain do dia",
@@ -6108,48 +6150,6 @@
      "quando": "2026.12.29 19:29:43",
      "tipo": "PROVENTO",
      "msg": "BBDC4: data-ex, último negócio de ontem 14.34 - provento 0.3660 = 13.97 (histórico da corretora 14.04, já ajustado)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 19:29:42",
-     "tipo": "PROVENTO",
-     "msg": "BBDC3: data-ex, último negócio de ontem 13.16 - provento 0.3327 = 12.83 (histórico da corretora 12.89, já ajustado)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 19:29:36",
-     "tipo": "INIT",
-     "msg": "EA_GAPLIM 1.32 iniciada: modo REAL, 76 ações, magic 885099, WIN WIN$, R$ 5000 por ordem (lote de 100 mais próximo), preço mínimo R$ 10.00, trava do dia R$ 4000, trava da estratégia R$ 10000 / 15 dias negativos, negociação automática liberada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 18:21:10",
-     "tipo": "FECHAMENTOS",
-     "msg": "último negócio de 76 de 76 ações gravado (0 diferente da barra de 5 min)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 18:05:00",
-     "tipo": "FIM",
-     "msg": "pregão encerrado",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:01",
-     "tipo": "ZERADA",
-     "msg": "VIVT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:01",
-     "tipo": "ZERADA",
-     "msg": "VAMO3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "UGPA3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
      "estrategia": "gaplim"
     }
    ],
