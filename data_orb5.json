@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T13:03:02Z",
+ "gerado": "2026-12-30T13:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 30
+   "gaplim": 31
   },
   "memoria_mib": {
-   "fixa": 655,
-   "total": 3066,
+   "fixa": 654,
+   "total": 3065,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.30 10:02:47",
+    "atualizado": "2026.12.30 10:05:48",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -29,12 +29,68 @@
     "parado_estrategia": false,
     "mercado_pct": 0.181,
     "ordens_enviadas": 61,
-    "leiloes": 11,
-    "sinais": 1,
-    "executadas": 3,
-    "resultado_sombra": 17.19,
-    "resultado_real": 40.16,
+    "leiloes": 66,
+    "sinais": 7,
+    "executadas": 11,
+    "resultado_sombra": -16.4,
+    "resultado_real": 38.25,
     "operacoes": [
+     {
+      "ativo": "AXIA3",
+      "lado": 0,
+      "ref": 49.76,
+      "lim_c": 49.48,
+      "lim_v": 50.03,
+      "abertura": 50.03,
+      "lote": 100,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 50.03
+     },
+     {
+      "ativo": "BBSE3",
+      "lado": -1,
+      "ref": 37.55,
+      "lim_c": 37.4,
+      "lim_v": 37.7,
+      "abertura": 37.78,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 37.78
+     },
+     {
+      "ativo": "CMIG4",
+      "lado": -1,
+      "ref": 10.9,
+      "lim_c": 10.87,
+      "lim_v": 10.94,
+      "abertura": 10.96,
+      "lote": 500,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 10.96
+     },
+     {
+      "ativo": "CXSE3",
+      "lado": -1,
+      "ref": 19.26,
+      "lim_c": 19.22,
+      "lim_v": 19.31,
+      "abertura": 19.38,
+      "lote": 300,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 19.38
+     },
      {
       "ativo": "EGIE3",
       "lado": 0,
@@ -48,6 +104,34 @@
       "liq": 0.0,
       "real": true,
       "ent_real": 26.43
+     },
+     {
+      "ativo": "FLRY3",
+      "lado": 0,
+      "ref": 21.73,
+      "lim_c": 21.6,
+      "lim_v": 21.85,
+      "abertura": 21.85,
+      "lote": 200,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 21.85
+     },
+     {
+      "ativo": "ITUB4",
+      "lado": -1,
+      "ref": 39.38,
+      "lim_c": 39.2,
+      "lim_v": 39.55,
+      "abertura": 39.59,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 39.59
      },
      {
       "ativo": "KLBN11",
@@ -76,6 +160,34 @@
       "liq": 0.0,
       "real": true,
       "ent_real": 39.29
+     },
+     {
+      "ativo": "VIVT3",
+      "lado": -1,
+      "ref": 35.81,
+      "lim_c": 35.66,
+      "lim_v": 35.95,
+      "abertura": 35.96,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 35.96
+     },
+     {
+      "ativo": "WEGE3",
+      "lado": -1,
+      "ref": 47.31,
+      "lim_c": 47.11,
+      "lim_v": 47.51,
+      "abertura": 47.54,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 47.54
      }
     ]
    },
@@ -5533,6 +5645,48 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.30 10:05:01",
+     "tipo": "LEILAO",
+     "msg": "FLRY3 abriu 21.85 às 10:05 (limites 21.60 / 21.85): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:03:48",
+     "tipo": "LEILAO",
+     "msg": "AXIA3 abriu 50.03 às 10:03 (limites 49.48 / 50.03): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:03:43",
+     "tipo": "LEILAO",
+     "msg": "VIVT3 abriu 35.96 às 10:03 (limites 35.66 / 35.95): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:03:42",
+     "tipo": "LEILAO",
+     "msg": "WEGE3 abriu 47.54 às 10:03 (limites 47.11 / 47.51): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:03:38",
+     "tipo": "LEILAO",
+     "msg": "CXSE3 abriu 19.38 às 10:03 (limites 19.22 / 19.31): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:03:37",
+     "tipo": "LEILAO",
+     "msg": "ITUB4 abriu 39.59 às 10:03 (limites 39.20 / 39.55): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:03:32",
+     "tipo": "LEILAO",
+     "msg": "CMIG4 abriu 10.96 às 10:03 (limites 10.87 / 10.94): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.30 10:03:01",
      "tipo": "LEILAO",
      "msg": "BBSE3 abriu 37.78 às 10:03 (limites 37.40 / 37.70): simulação venda",
@@ -5968,48 +6122,6 @@
      "quando": "2026.12.29 10:10:05",
      "tipo": "GANHO_DIA",
      "msg": "simulação: R$ 40 = 19 bps de R$ 21545 no fechamento das 10:10 -- sai na abertura desta barra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:10:05",
-     "tipo": "CAPITAL",
-     "msg": "valor executado no leilão: real R$ 25621, simulação R$ 21545",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:10:05",
-     "tipo": "LEILOES",
-     "msg": "leilões encerrados: simulação 1 compras e 9 vendas",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:10:05",
-     "tipo": "LEILAO",
-     "msg": "MGLU3 abriu 9.42 às 10:10 (limites 9.91 / 10.24): simulação compra",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:07:27",
-     "tipo": "LEILAO",
-     "msg": "UGPA3 abriu 32.07 às 10:07 (limites 31.76 / 32.12): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:07:27",
-     "tipo": "LEILAO",
-     "msg": "BBDC3 abriu 13.00 às 10:07 (limites 12.72 / 12.94): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:07:27",
-     "tipo": "LEILAO",
-     "msg": "BBDC4 abriu 14.09 às 10:07 (limites 13.89 / 14.07): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:07:27",
-     "tipo": "LEILAO",
-     "msg": "RENT3 abriu 27.99 às 10:07 (limites 27.41 / 27.89): simulação venda",
      "estrategia": "gaplim"
     }
    ],
