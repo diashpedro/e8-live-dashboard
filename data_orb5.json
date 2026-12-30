@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T12:30:02Z",
+ "gerado": "2026-12-30T12:33:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
    "gaplim": 90
   },
   "memoria_mib": {
-   "fixa": 336,
-   "total": 2722,
+   "fixa": 574,
+   "total": 2966,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.30 09:25:30",
+    "atualizado": "2026.12.30 09:32:47",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
     "parado_dia": false,
@@ -5490,6 +5490,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.30 09:31:17",
+     "tipo": "DIA",
+     "msg": "pregão 2026.12.30 preparado: 76 de 76 ações com histórico, 283 pregões de WIN até 2026.12.29, modo REAL (ordens), saída 10 min antes do call",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 09:31:17",
+     "tipo": "CAPITAL",
+     "msg": "mediana do valor executado no leilão nos 60 pregões anteriores: R$ 97101 (até ela, stop gain do dia de 15 bps",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 09:31:17",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ 602, queda R$ -330, dias negativos seguidos 1",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 09:31:17",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.30 00:30:30",
      "tipo": "INIT",
      "msg": "EA_GAPLIM 1.32 iniciada: modo REAL, 76 ações, magic 885099, WIN WIN$, R$ 5000 por ordem (lote de 100 mais próximo), preço mínimo R$ 10.00, trava do dia R$ 4000, trava da estratégia R$ 10000 / 15 dias negativos, negociação automática liberada",
@@ -5943,30 +5967,6 @@
      "quando": "2026.12.29 10:03:01",
      "tipo": "LEILAO",
      "msg": "KLBN11 abriu 13.90 às 10:03 (limites 13.85 / 13.95): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:01:01",
-     "tipo": "LEILAO",
-     "msg": "RDOR3 abriu 36.86 às 10:01 (limites 36.41 / 36.86): simulação nada",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:00:10",
-     "tipo": "LEILAO",
-     "msg": "PSSA3 abriu 40.76 às 10:00 (limites 40.32 / 40.70): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 09:45:10",
-     "tipo": "ORDENS",
-     "msg": "73 de 76 ações com as duas ordens no livro (9020 ms)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 09:45:06",
-     "tipo": "REJEITADA",
-     "msg": "CSNA3 venda 100 a 3.18: retcode 10006 (rejected)",
      "estrategia": "gaplim"
     }
    ],
