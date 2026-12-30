@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T13:06:03Z",
+ "gerado": "2026-12-30T13:09:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 31
+   "gaplim": 30
   },
   "memoria_mib": {
-   "fixa": 654,
-   "total": 3065,
+   "fixa": 655,
+   "total": 3066,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.30 10:05:48",
+    "atualizado": "2026.12.30 10:08:48",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -29,11 +29,11 @@
     "parado_estrategia": false,
     "mercado_pct": 0.181,
     "ordens_enviadas": 61,
-    "leiloes": 66,
-    "sinais": 7,
-    "executadas": 11,
-    "resultado_sombra": -16.4,
-    "resultado_real": 38.25,
+    "leiloes": 76,
+    "sinais": 9,
+    "executadas": 13,
+    "resultado_sombra": 17.36,
+    "resultado_real": 35.01,
     "operacoes": [
      {
       "ativo": "AXIA3",
@@ -48,6 +48,20 @@
       "liq": 0.0,
       "real": true,
       "ent_real": 50.03
+     },
+     {
+      "ativo": "BBAS3",
+      "lado": -1,
+      "ref": 14.96,
+      "lim_c": 14.89,
+      "lim_v": 15.04,
+      "abertura": 15.07,
+      "lote": 300,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 15.07
      },
      {
       "ativo": "BBSE3",
@@ -146,6 +160,20 @@
       "liq": 0.0,
       "real": true,
       "ent_real": 14.21
+     },
+     {
+      "ativo": "PETR3",
+      "lado": 1,
+      "ref": 47.62,
+      "lim_c": 47.16,
+      "lim_v": 48.08,
+      "abertura": 46.89,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 46.89
      },
      {
       "ativo": "TAEE11",
@@ -5645,6 +5673,24 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.30 10:07:21",
+     "tipo": "LEILOES",
+     "msg": "leilões encerrados: simulação 1 compras e 8 vendas",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:07:21",
+     "tipo": "LEILAO",
+     "msg": "BBAS3 abriu 15.07 às 10:07 (limites 14.89 / 15.04): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:07:21",
+     "tipo": "LEILAO",
+     "msg": "PETR3 abriu 46.89 às 10:07 (limites 47.16 / 48.08): simulação compra",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.30 10:05:01",
      "tipo": "LEILAO",
      "msg": "FLRY3 abriu 21.85 às 10:05 (limites 21.60 / 21.85): simulação nada",
@@ -6104,24 +6150,6 @@
      "quando": "2026.12.29 17:45:00",
      "tipo": "ZERADA",
      "msg": "FLRY3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "BBDC4: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "BBDC3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:10:05",
-     "tipo": "GANHO_DIA",
-     "msg": "simulação: R$ 40 = 19 bps de R$ 21545 no fechamento das 10:10 -- sai na abertura desta barra",
      "estrategia": "gaplim"
     }
    ],
