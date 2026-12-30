@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T13:00:03Z",
+ "gerado": "2026-12-30T13:03:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 31
+   "gaplim": 30
   },
   "memoria_mib": {
-   "fixa": 618,
-   "total": 3048,
+   "fixa": 655,
+   "total": 3066,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.30 09:59:47",
+    "atualizado": "2026.12.30 10:02:47",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "pré-leilão (ordens no livro)",
+    "fase": "pregão",
     "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
@@ -29,12 +29,55 @@
     "parado_estrategia": false,
     "mercado_pct": 0.181,
     "ordens_enviadas": 61,
-    "leiloes": 0,
-    "sinais": 0,
-    "executadas": 0,
-    "resultado_sombra": 0.0,
-    "resultado_real": 0.0,
-    "operacoes": []
+    "leiloes": 11,
+    "sinais": 1,
+    "executadas": 3,
+    "resultado_sombra": 17.19,
+    "resultado_real": 40.16,
+    "operacoes": [
+     {
+      "ativo": "EGIE3",
+      "lado": 0,
+      "ref": 26.29,
+      "lim_c": 26.14,
+      "lim_v": 26.43,
+      "abertura": 26.41,
+      "lote": 200,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 26.43
+     },
+     {
+      "ativo": "KLBN11",
+      "lado": 0,
+      "ref": 14.16,
+      "lim_c": 14.1,
+      "lim_v": 14.21,
+      "abertura": 14.21,
+      "lote": 400,
+      "estado": "só na demo",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 14.21
+     },
+     {
+      "ativo": "TAEE11",
+      "lado": -1,
+      "ref": 39.03,
+      "lim_c": 38.89,
+      "lim_v": 39.18,
+      "abertura": 39.29,
+      "lote": 100,
+      "estado": "aberta",
+      "saida": 0.0,
+      "liq": 0.0,
+      "real": true,
+      "ent_real": 39.29
+     }
+    ]
    },
    "resumo": {
     "dias": 6,
@@ -5490,6 +5533,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.30 10:03:01",
+     "tipo": "LEILAO",
+     "msg": "BBSE3 abriu 37.78 às 10:03 (limites 37.40 / 37.70): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:02:01",
+     "tipo": "LEILAO",
+     "msg": "EGIE3 abriu 26.41 às 10:02 (limites 26.14 / 26.43): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:02:01",
+     "tipo": "LEILAO",
+     "msg": "TAEE11 abriu 39.29 às 10:02 (limites 38.89 / 39.18): simulação venda",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:02:01",
+     "tipo": "LEILAO",
+     "msg": "KLBN11 abriu 14.21 às 10:02 (limites 14.10 / 14.21): simulação nada",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.30 09:45:07",
      "tipo": "ORDENS",
      "msg": "60 de 61 ações com as duas ordens no livro (6965 ms)",
@@ -5943,30 +6010,6 @@
      "quando": "2026.12.29 10:07:27",
      "tipo": "LEILAO",
      "msg": "RENT3 abriu 27.99 às 10:07 (limites 27.41 / 27.89): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:07:27",
-     "tipo": "LEILAO",
-     "msg": "MULT3 abriu 27.76 às 10:07 (limites 27.32 / 27.74): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:07:27",
-     "tipo": "LEILAO",
-     "msg": "VAMO3 abriu 2.73 às 10:07 (limites 2.60 / 2.69): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:07:27",
-     "tipo": "LEILAO",
-     "msg": "HYPE3 abriu 21.97 às 10:07 (limites 21.64 / 21.95): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 10:07:27",
-     "tipo": "LEILAO",
-     "msg": "FLRY3 abriu 21.78 às 10:07 (limites 21.52 / 21.75): simulação venda",
      "estrategia": "gaplim"
     }
    ],
