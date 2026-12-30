@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-30T13:12:03Z",
+ "gerado": "2026-12-30T13:15:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 31
+   "gaplim": 92
   },
   "memoria_mib": {
-   "fixa": 655,
-   "total": 3066,
+   "fixa": 656,
+   "total": 3067,
    "teto": 3072
   }
  },
@@ -18,7 +18,7 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.30 10:11:48",
+    "atualizado": "2026.12.30 10:14:48",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
@@ -32,8 +32,8 @@
     "leiloes": 76,
     "sinais": 9,
     "executadas": 13,
-    "resultado_sombra": 9.36,
-    "resultado_real": 46.02,
+    "resultado_sombra": 94.36,
+    "resultado_real": 162.04,
     "operacoes": [
      {
       "ativo": "AXIA3",
@@ -5673,6 +5673,54 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.30 10:15:02",
+     "tipo": "ZERADA",
+     "msg": "EGIE3: 200 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:01",
+     "tipo": "ZERADA",
+     "msg": "CXSE3: 300 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:01",
+     "tipo": "ZERADA",
+     "msg": "CMIG4: 500 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:01",
+     "tipo": "ZERADA",
+     "msg": "BBSE3: 100 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:01",
+     "tipo": "ZERADA",
+     "msg": "BBAS3: 300 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:01",
+     "tipo": "ZERADA",
+     "msg": "AXIA3: 100 ações nossas -- stop gain do dia",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:01",
+     "tipo": "GANHO_DIA",
+     "msg": "conta: R$ 161 = 26 bps de R$ 60863 no fechamento das 10:15 -- zerando o nosso volume",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.30 10:15:01",
+     "tipo": "GANHO_DIA",
+     "msg": "simulação: R$ 93 = 23 bps de R$ 40520 no fechamento das 10:15 -- sai na abertura desta barra",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.30 10:10:00",
      "tipo": "CAPITAL",
      "msg": "valor executado no leilão: real R$ 55577, simulação R$ 40520",
@@ -6102,54 +6150,6 @@
      "quando": "2026.12.29 17:45:00",
      "tipo": "ZERADA",
      "msg": "UGPA3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "RENT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "RDOR3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "PSSA3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "NATU3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "MULT3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "MGLU3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "KLBN11: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "HYPE3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
      "estrategia": "gaplim"
     }
    ],
