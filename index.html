@@ -257,7 +257,7 @@ function render() {
     evs.map(e => [esc(e.quando), ...(SEL === "todas" ? [`${chave(e.estrategia)}${nome(e.estrategia)}`] : []), esc(e.tipo), esc(e.msg)]), "sem eventos");
   document.getElementById("rodape").innerHTML = sel.map(k => { const ref = ests[k]?.referencia || {};
       return `<p>${chave(k)} <b>${nome(k)}</b> — referência: ${esc(ref.nota || "")}.</p>`; }).join("") +
-    `<p>"Simulação" é a conta do backtest feita pela EA sobre os dados do dia (só as execuções no leilão que passam o limite); a diferença para a conta real mede a execução. Resultados em R$ da conta real a partir de 18/12/2026, lote de 100 ações por ordem, líquidos de taxas. Stop gain do dia de 20 bps desde 18/12; regra de capital (15 bps em dia de pouco capital) desde 28/12. O painel não mostra saldo nem número da conta.</p>`;
+    `<p>"Simulação" é a conta do backtest feita pela EA sobre os dados do dia (só as execuções no leilão que passam o limite); a diferença para a conta real mede a execução. Resultados em R$ da conta real a partir de 18/12/2026, líquidos de taxas: lote de 100 ações por ordem até 29/12; desde 30/12, R$ 5 mil por ordem (lote de 100 mais próximo) e sem as ações abaixo de R$ 10. Stop gain do dia de 20 bps desde 18/12; regra de capital (15 bps em dia de pouco capital) desde 28/12. O painel não mostra saldo nem número da conta.</p>`;
 }
 
 function escolhe(s) {
