@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-30T13:09:02Z",
+ "gerado": "2026-12-30T13:12:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 30
+   "gaplim": 31
   },
   "memoria_mib": {
    "fixa": 655,
@@ -18,12 +18,12 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.30 10:08:48",
+    "atualizado": "2026.12.30 10:11:48",
     "modo": "real",
     "saida": "10 min antes do call",
     "fase": "pregão",
     "call": "17:55",
-    "ganho_dia_bps": 20,
+    "ganho_dia_bps": 15,
     "ganho_dia": false,
     "parado_dia": false,
     "parado_estrategia": false,
@@ -32,8 +32,8 @@
     "leiloes": 76,
     "sinais": 9,
     "executadas": 13,
-    "resultado_sombra": 17.36,
-    "resultado_real": 35.01,
+    "resultado_sombra": 9.36,
+    "resultado_real": 46.02,
     "operacoes": [
      {
       "ativo": "AXIA3",
@@ -5673,6 +5673,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.30 10:10:00",
+     "tipo": "CAPITAL",
+     "msg": "valor executado no leilão: real R$ 55577, simulação R$ 40520",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.30 10:07:21",
      "tipo": "LEILOES",
      "msg": "leilões encerrados: simulação 1 compras e 8 vendas",
@@ -6145,12 +6151,6 @@
      "tipo": "ZERADA",
      "msg": "HYPE3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
      "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 17:45:00",
-     "tipo": "ZERADA",
-     "msg": "FLRY3: 100 ações nossas -- saída 10 min antes do call (tentativa 1)",
-     "estrategia": "gaplim"
     }
    ],
    "referencia": {
@@ -6194,9 +6194,9 @@
     "mediana": 97101.0,
     "pregoes": 60,
     "decisao": {
-     "quando": "2026.12.29 10:10:05",
+     "quando": "2026.12.30 10:10:00",
      "tipo": "CAPITAL",
-     "msg": "valor executado no leilão: real R$ 25621, simulação R$ 21545",
+     "msg": "valor executado no leilão: real R$ 55577, simulação R$ 40520",
      "estrategia": "gaplim"
     },
     "hoje": "2026-12-30"
