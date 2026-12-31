@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-31T21:03:02Z",
+ "gerado": "2026-12-31T21:06:03Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 28
+   "gaplim": 29
   },
   "memoria_mib": {
    "fixa": 585,
-   "total": 2939,
+   "total": 2940,
    "teto": 3072
   }
  },
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.31 18:02:49",
+    "atualizado": "2026.12.31 18:05:49",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "saída",
+    "fase": "encerrado",
     "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
@@ -5918,6 +5918,12 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.31 18:05:00",
+     "tipo": "FIM",
+     "msg": "sem pregão hoje (nenhum leilão de abertura visto)",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.31 09:58:00",
      "tipo": "SINAL",
      "msg": "barra das 9h30 do WIN não chegou até 9h58 -- sem ordens hoje",
@@ -6389,12 +6395,6 @@
      "quando": "2026.12.29 19:30:50",
      "tipo": "CAPITAL",
      "msg": "mediana do valor executado no leilão nos 60 pregões anteriores: R$ 100200 (até ela, stop gain do dia de 15 bps",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 19:30:50",
-     "tipo": "TRAVAS",
-     "msg": "acumulado R$ 602, queda R$ -330, dias negativos seguidos 1",
      "estrategia": "gaplim"
     }
    ],
