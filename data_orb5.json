@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-31T12:30:03Z",
+ "gerado": "2026-12-31T12:33:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
-   "gaplim": 92
+   "gaplim": 91
   },
   "memoria_mib": {
-   "fixa": 331,
-   "total": 2672,
+   "fixa": 583,
+   "total": 2931,
    "teto": 3072
   }
  },
@@ -18,11 +18,11 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2026.12.31 09:25:31",
+    "atualizado": "2026.12.31 09:32:40",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "antes da preparação",
-    "call": "16:55",
+    "fase": "pré-abertura",
+    "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
     "parado_dia": false,
@@ -5918,6 +5918,30 @@
    },
    "eventos": [
     {
+     "quando": "2026.12.31 09:31:10",
+     "tipo": "DIA",
+     "msg": "pregão 2026.12.31 preparado: 76 de 76 ações com histórico, 283 pregões de WIN até 2026.12.30, modo REAL (ordens), saída 10 min antes do call",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.31 09:31:10",
+     "tipo": "CAPITAL",
+     "msg": "mediana do valor executado no leilão nos 60 pregões anteriores: R$ 97101 (até ela, stop gain do dia de 15 bps",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.31 09:31:10",
+     "tipo": "TRAVAS",
+     "msg": "acumulado R$ 766, queda R$ -330, dias negativos seguidos 0",
+     "estrategia": "gaplim"
+    },
+    {
+     "quando": "2026.12.31 09:31:10",
+     "tipo": "CALL",
+     "msg": "call de fechamento previsto às 17:55: saída 17:45",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2026.12.31 00:30:30",
      "tipo": "INIT",
      "msg": "EA_GAPLIM 1.32 iniciada: modo REAL, 76 ações, magic 885099, WIN WIN$, R$ 5000 por ordem (lote de 100 mais próximo), preço mínimo R$ 10.00, trava do dia R$ 4000, trava da estratégia R$ 10000 / 15 dias negativos, negociação automática liberada",
@@ -6371,30 +6395,6 @@
      "quando": "2026.12.29 19:30:50",
      "tipo": "CALL",
      "msg": "call de fechamento previsto às 17:55: saída 17:45",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 19:30:48",
-     "tipo": "PROVENTO",
-     "msg": "VIVT3: data-ex, último negócio de ontem 35.93 - provento 0.2194 = 35.71 (histórico da corretora 35.75, já ajustado)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 19:30:45",
-     "tipo": "PROVENTO",
-     "msg": "VAMO3: data-ex, último negócio de ontem 2.84 - provento 0.1964 = 2.64 (histórico da corretora 2.68, já ajustado)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 19:30:34",
-     "tipo": "PROVENTO",
-     "msg": "RENT3: data-ex, último negócio de ontem 28.22 - provento 0.5810 = 27.64 (histórico da corretora 27.74, já ajustado)",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 19:30:26",
-     "tipo": "PROVENTO",
-     "msg": "MULT3: data-ex, último negócio de ontem 28.05 - provento 0.5332 = 27.52 (histórico da corretora 27.61, já ajustado)",
      "estrategia": "gaplim"
     }
    ],
