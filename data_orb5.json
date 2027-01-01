@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01T21:03:02Z",
+ "gerado": "2027-01-01T21:06:02Z",
  "saude": {
   "terminal": true,
   "heartbeat_s": {
@@ -18,10 +18,10 @@
    "travas": "zera a −R$ 4.000 no dia; para com queda de R$ 10 mil ou 15 dias negativos seguidos",
    "medida": "real",
    "status": {
-    "atualizado": "2027.01.01 18:02:39",
+    "atualizado": "2027.01.01 18:05:39",
     "modo": "real",
     "saida": "10 min antes do call",
-    "fase": "saída",
+    "fase": "encerrado",
     "call": "17:55",
     "ganho_dia_bps": 20,
     "ganho_dia": false,
@@ -5918,6 +5918,12 @@
    },
    "eventos": [
     {
+     "quando": "2027.01.01 18:05:00",
+     "tipo": "FIM",
+     "msg": "sem pregão hoje (nenhum leilão de abertura visto)",
+     "estrategia": "gaplim"
+    },
+    {
      "quando": "2027.01.01 09:58:00",
      "tipo": "SINAL",
      "msg": "barra das 9h30 do WIN não chegou até 9h58 -- sem ordens hoje",
@@ -6389,12 +6395,6 @@
      "quando": "2026.12.29 19:30:53",
      "tipo": "LEILAO",
      "msg": "HYPE3 abriu 21.97 às 10:07 (limites 21.64 / 21.95): simulação venda",
-     "estrategia": "gaplim"
-    },
-    {
-     "quando": "2026.12.29 19:30:53",
-     "tipo": "LEILAO",
-     "msg": "FLRY3 abriu 21.78 às 10:07 (limites 21.52 / 21.75): simulação venda",
      "estrategia": "gaplim"
     }
    ],
